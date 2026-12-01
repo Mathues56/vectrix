@@ -1897,6 +1897,36 @@
       "name": "Savings Rate KPI",
       "manifest": "012-savings-rate-kpi/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "012-kpi-sparkline",
+      "name": "KPI Sparkline",
+      "manifest": "012-kpi-sparkline/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-prism-savings-chart",
+      "name": "Prism Savings Chart",
+      "manifest": "012-prism-savings-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-savings-period-tabs",
+      "name": "Savings Period Tabs",
+      "manifest": "012-savings-period-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-savings-tooltip",
+      "name": "Savings Tooltip",
+      "manifest": "012-savings-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-savings-bar-selection",
+      "name": "Savings Bar Selection",
+      "manifest": "012-savings-bar-selection/component.json",
+      "status": "extracted"
     }
   ]
 }
