@@ -31,6 +31,12 @@
       "name": "Balance Card",
       "manifest": "001-balance-card/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-portfolio-income",
+      "name": "Portfolio Income",
+      "manifest": "001-portfolio-income/component.json",
+      "status": "extracted"
     }
   ]
 }
