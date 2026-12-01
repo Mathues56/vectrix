@@ -1,0 +1,13 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     fill="none"
+     role="img"
+     aria-label="Vectrix">
+  <path
+    d="M5 7L32 57L59 7M20 7L32 30L44 7"
+    stroke="#BAFC66"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

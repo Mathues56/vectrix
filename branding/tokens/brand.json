@@ -1,0 +1,29 @@
+﻿{
+  "name": "Vectrix",
+  "version": "1.0.0",
+  "colors": {
+    "brand": "#BAFC66",
+    "carbon": "#090909",
+    "surface": "#141414",
+    "white": "#FFFFFF",
+    "muted": "#919191",
+    "border": "#262626"
+  },
+  "typography": {
+    "primary": "Manrope",
+    "monospace": "IBM Plex Mono",
+    "fallback": "Arial, sans-serif"
+  },
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 16,
+    "xl": 24
+  },
+  "motion": {
+    "fast": 120,
+    "normal": 240,
+    "slow": 480,
+    "easing": "cubic-bezier(0.22,1,0.36,1)"
+  }
+}
