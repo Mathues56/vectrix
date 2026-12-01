@@ -2107,6 +2107,186 @@
       "name": "Motion Replay & Feedback",
       "manifest": "013-motion-replay-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "020-prism-brand-logo",
+      "name": "Prism Brand Logo",
+      "manifest": "020-prism-brand-logo/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-compact-sidebar",
+      "name": "Compact Sidebar",
+      "manifest": "020-compact-sidebar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-glowing-navigation-indicator",
+      "name": "Glowing Navigation Indicator",
+      "manifest": "020-glowing-navigation-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-profile-chip",
+      "name": "Profile Chip",
+      "manifest": "020-profile-chip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-global-search",
+      "name": "Global Search",
+      "manifest": "020-global-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-voice-search-button",
+      "name": "Voice Search Button",
+      "manifest": "020-voice-search-button/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-animated-theme-switch",
+      "name": "Animated Theme Switch",
+      "manifest": "020-animated-theme-switch/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-iridescent-bank-card",
+      "name": "Iridescent Bank Card",
+      "manifest": "020-iridescent-bank-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-card-reflection-engine",
+      "name": "Card Reflection Engine",
+      "manifest": "020-card-reflection-engine/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-draggable-card-carousel",
+      "name": "Draggable Card Carousel",
+      "manifest": "020-draggable-card-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-card-navigation-controls",
+      "name": "Card Navigation Controls",
+      "manifest": "020-card-navigation-controls/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-card-network-indicator",
+      "name": "Card Network Indicator",
+      "manifest": "020-card-network-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-balance-summary",
+      "name": "Balance Summary",
+      "manifest": "020-balance-summary/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-gradient-action-buttons",
+      "name": "Gradient Action Buttons",
+      "manifest": "020-gradient-action-buttons/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-contact-search",
+      "name": "Contact Search",
+      "manifest": "020-contact-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-contact-list",
+      "name": "Contact List",
+      "manifest": "020-contact-list/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-contact-list-item",
+      "name": "Contact List Item",
+      "manifest": "020-contact-list-item/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-gradient-line-chart",
+      "name": "Gradient Line Chart",
+      "manifest": "020-gradient-line-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-chart-period-selector",
+      "name": "Chart Period Selector",
+      "manifest": "020-chart-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-interactive-chart-tooltip",
+      "name": "Interactive Chart Tooltip",
+      "manifest": "020-interactive-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-transaction-list",
+      "name": "Transaction List",
+      "manifest": "020-transaction-list/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-floating-transaction-card",
+      "name": "Floating Transaction Card",
+      "manifest": "020-floating-transaction-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-merchant-icon",
+      "name": "Merchant Icon",
+      "manifest": "020-merchant-icon/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-transfer-source-selector",
+      "name": "Transfer Source Selector",
+      "manifest": "020-transfer-source-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-recipient-card",
+      "name": "Recipient Card",
+      "manifest": "020-recipient-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-currency-dropdown",
+      "name": "Currency Dropdown",
+      "manifest": "020-currency-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-currency-amount-input",
+      "name": "Currency Amount Input",
+      "manifest": "020-currency-amount-input/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-gradient-confirmation-button",
+      "name": "Gradient Confirmation Button",
+      "manifest": "020-gradient-confirmation-button/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-detail-dialog",
+      "name": "Detail Dialog",
+      "manifest": "020-detail-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "020-toast-notification",
+      "name": "Toast Notification",
+      "manifest": "020-toast-notification/component.json",
+      "status": "extracted"
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "020-recipient-card",
+  "name": "Recipient Card",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "dashboard": "020",
+    "version": "V1",
+    "commit": "83b62c2c1109d20eef12ddf5278124b862b6f786",
+    "path": "dashboards/020-prism-financial-intelligence/",
+    "selector": ".recipient",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Pointer Events"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [
+    "selected",
+    "empty"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 650
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
