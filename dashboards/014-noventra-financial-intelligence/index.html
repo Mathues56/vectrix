@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Noventra Financial Intelligence V1</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head><body>
+<div class="stage" id="noventra">
+<main class="app">
+<aside class="sidebar">
+<div class="brand"><svg class="logo" viewBox="0 0 30 30"><path d="M3 3h8l4 8 4-8h8v8l-8 4 8 4v8h-8l-4-8-4 8H3v-8l8-4-8-4Z" fill="#131313"/><path d="m15 5 10 10-10 10L5 15Z" fill="#BAFC66"/></svg><span>Noventra</span></div>
+<div class="section-label">MAIN MENU</div><nav class="navgroup" id="navigation"><span class="nav-indicator" id="nav-indicator"></span></nav>
+<div class="section-label">TOOLS</div><nav id="tools"></nav>
+<div class="sidebar-bottom"><div class="section-label">SETTINGS</div><nav id="settings"></nav><article class="upgrade"><div class="upgrade-title"><i data-icon="sparkles"></i><strong>Explore Pro</strong></div><p>Discover the extended workspace design and analytical experience.</p><button id="upgrade">View preview</button></article></div>
+</aside>
+<div class="shell">
+<header class="topbar"><button class="search" id="search"><i data-icon="search"></i><span>Search anything...</span><kbd>Ctrl K</kbd></button><div class="header-actions"><button class="header-button" id="messages" data-icon="mail" aria-label="Messages"></button><button class="header-button" id="notifications" aria-label="Notifications"><i data-icon="bell"></i><span class="notification-dot"></span></button><button class="profile" id="profile" aria-label="Workspace profile"><span class="avatar">JD</span><i data-icon="chevron"></i></button></div></header>
+<section class="main" id="dashboard">
+<section class="metrics" id="metrics" aria-label="Financial overview"></section>
+<section class="workspace">
+<article class="panel profit-panel" id="analytics"><header class="panel-header"><h2>Profit And Loss</h2><div class="chart-controls"><div class="legend"><span><i class="profit-color"></i>Profit</span><span><i class="loss-color"></i>Loss</span></div><button class="small-button" id="year-filter"><span id="year-label">This Year</span><i data-icon="chevron"></i></button></div></header><div class="chartbox" id="chartbox"><svg id="profit-chart" viewBox="0 0 620 285" aria-label="Illustrative profit and loss chart"></svg><div class="chart-tooltip" id="chart-tooltip" hidden></div></div><footer class="chart-footer"><span><i class="status-dot"></i>Sample financial performance</span><span id="selected-month">September</span></footer></article>
+<article class="panel spending-panel" id="spending"><header class="panel-header"><h2>Spending Breakdown</h2><button class="small-button" id="month-filter"><span id="month-label">This Month</span><i data-icon="chevron"></i></button></header><div class="spending-layout"><div class="donut-container"><svg id="donut" viewBox="0 0 160 160" aria-label="Sample spending categories"></svg><div class="donut-content"><strong id="donut-value">$16,830</strong><span id="donut-label">Total spending</span></div></div><div class="categories" id="categories"></div></div><footer class="chart-footer"><span>4 spending categories</span><button class="text-button" id="reset-category">Reset selection</button></footer></article>
+<article class="panel wallet-panel" id="wallet"><header class="panel-header"><h2>My Wallet</h2><button class="small-button" id="add-wallet"><i data-icon="plus"></i>Wallet preview</button></header><div class="wallet-grid" id="wallet-grid"></div></article>
+<article class="panel transaction-panel" id="transactions"><header class="panel-header"><h2>Recent Transactions</h2><button class="small-button" id="view-all"><span id="view-all-label">View All</span><i data-icon="arrow"></i></button></header><div class="table-wrapper"><table class="transaction-table"><thead><tr><th>Transaction</th><th>Amount</th><th>Date</th></tr></thead><tbody id="transaction-rows"></tbody></table></div><footer class="table-footer"><span id="transaction-count">4 sample transactions</span><button class="text-button" id="export"><i data-icon="download"></i>Export CSV</button></footer></article>
+</section>
+<footer class="footer"><span>NOVENTRA / 014 V1 · LIME PRECISION</span><span>Synthetic demonstration data</span><button id="replay"><i data-icon="refresh"></i>Replay motion</button></footer>
+</section></div></main>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation"></nav>
+<dialog id="dialog" aria-labelledby="dialog-title"><header class="dialog-header"><h2 id="dialog-title"></h2><button id="close-dialog" data-icon="close" aria-label="Close"></button></header><div id="dialog-body"></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+</div></body></html>
