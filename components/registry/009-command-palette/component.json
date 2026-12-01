@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "009-command-palette",
+  "name": "Command Palette",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "009",
+    "version": "V1",
+    "commit": "1ab065e53feb5e97aa7ba8379dc11e9450de86a9",
+    "path": "dashboards/009-insighta-ai-intelligence/",
+    "selector": "#command-dialog",
+    "functions": [
+      "renderSearch",
+      "chooseResult",
+      "openSearch"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "ResizeObserver",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "closed",
+    "open",
+    "matching",
+    "empty",
+    "keyboard-selected"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "draw-line",
+      "area-in",
+      "horizontal-in",
+      "cell-in",
+      "segment-in",
+      "menu-in",
+      "dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

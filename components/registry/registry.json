@@ -1429,6 +1429,30 @@
       "name": "Neural Particle Engine",
       "manifest": "009-neural-particle-engine/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "009-insight-carousel",
+      "name": "Insight Carousel",
+      "manifest": "009-insight-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-period-dropdown",
+      "name": "Period Dropdown",
+      "manifest": "009-period-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-command-palette",
+      "name": "Command Palette",
+      "manifest": "009-command-palette/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-report-motion-feedback",
+      "name": "Report, Motion & Feedback",
+      "manifest": "009-report-motion-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
