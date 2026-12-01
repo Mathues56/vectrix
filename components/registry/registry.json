@@ -649,6 +649,36 @@
       "name": "Toast Feedback",
       "manifest": "004-toast-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "005-liquid-wave-hero",
+      "name": "Liquid Wave Hero",
+      "manifest": "005-liquid-wave-hero/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-capsule-navigation",
+      "name": "Capsule Navigation",
+      "manifest": "005-capsule-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-animated-balance",
+      "name": "Animated Balance",
+      "manifest": "005-animated-balance/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-hero-kpi-grid",
+      "name": "Hero KPI Grid",
+      "manifest": "005-hero-kpi-grid/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-chargebacks-chart",
+      "name": "Chargebacks Chart",
+      "manifest": "005-chargebacks-chart/component.json",
+      "status": "extracted"
     }
   ]
 }
