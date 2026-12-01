@@ -1981,6 +1981,36 @@
       "name": "Motion Replay & Feedback",
       "manifest": "012-motion-replay-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "013-rail-navigation",
+      "name": "Rail Navigation",
+      "manifest": "013-rail-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-mobile-navigation",
+      "name": "Mobile Navigation",
+      "manifest": "013-mobile-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-carbon-kpi-grid",
+      "name": "Carbon KPI Grid",
+      "manifest": "013-carbon-kpi-grid/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-balance-kpi",
+      "name": "Balance KPI",
+      "manifest": "013-balance-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-expenses-kpi",
+      "name": "Expenses KPI",
+      "manifest": "013-expenses-kpi/component.json",
+      "status": "extracted"
     }
   ]
 }
