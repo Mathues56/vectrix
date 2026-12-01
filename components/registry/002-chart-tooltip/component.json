@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "002-chart-tooltip",
+  "name": "Chart Tooltip",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "002",
+    "version": "V4",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/002-workflow-intelligence/",
+    "selector": ".wf-chart-tooltip",
+    "functions": [
+      "getData",
+      "renderChart",
+      "bindChartInteractions"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [
+    "hidden",
+    "visible",
+    "missing-data",
+    "keyboard-focused"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "wf-bar-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

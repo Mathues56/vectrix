@@ -301,6 +301,30 @@
       "name": "Period Selector",
       "manifest": "002-period-selector/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "002-year-selector",
+      "name": "Year Selector",
+      "manifest": "002-year-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-chart-tooltip",
+      "name": "Chart Tooltip",
+      "manifest": "002-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-refresh-control",
+      "name": "Refresh Control",
+      "manifest": "002-refresh-control/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-toast-feedback",
+      "name": "Toast Feedback",
+      "manifest": "002-toast-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }

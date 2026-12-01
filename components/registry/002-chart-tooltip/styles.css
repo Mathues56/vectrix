@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap');
+:root{font-family:"Manrope",sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;padding:38px 24px;display:grid;align-content:center;background:#aab9af}
+button,input{font:inherit}
+button{border:0;background:none;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s ease,color .2s ease,transform .25s cubic-bezier(.22,1,.36,1)}
+button:active{transform:scale(.97)}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid #718e4b;outline-offset:3px}
+[hidden]{display:none!important}
+[data-icon]{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+[data-icon] svg{display:block;width:17px;height:17px}
+.wf-app{--shell:#f4f5f3;--surface:#e7ede8;--surface-hover:#dce4de;--raised:#ffffff;--text:#17181a;--muted:#68736b;--line:#d5ddd6;--carbon:#17181a;--chart-carbon:#17181a;--lime:#edff9a;--radius:25px;--ease:cubic-bezier(.22,1,.36,1);width:min(1320px,100%);margin:auto;padding:12px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;background:var(--shell);color:var(--text);border-radius:34px;box-shadow:0 25px 60px -45px #294438b0;transition:background .3s,color .3s}
+.wf-app[data-theme="dark"]{--shell:#171a18;--surface:#222823;--surface-hover:#303a32;--raised:#303732;--text:#f4f5f3;--muted:#a0aca2;--line:#38433b;--chart-carbon:#b7c5bc}
+@media(prefers-reduced-motion:reduce){.wf-app *,.wf-app *::before,.wf-app *::after{animation:none!important;transition:none!important}}
+.wf-status{display:inline-block;width:6px;height:6px;border-radius:50%;background:#75a16c;flex-shrink:0}
+.wf-chart-toolbar{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:14px;margin:17px 0 15px}
+.wf-chart{position:relative;width:100%;min-width:0;flex:1}
+.wf-chart>svg{display:block;width:100%;height:auto;overflow:hidden;touch-action:pan-y}
+.wf-chart text{font-family:"Manrope",sans-serif;font-variant-numeric:tabular-nums}
+.wf-capsule{transform-box:fill-box;transform-origin:bottom;animation:wf-bar-in .8s var(--ease) backwards}
+.wf-hit{cursor:crosshair}
+.wf-chart-tooltip{position:absolute;z-index:45;pointer-events:none;padding:12px;min-width:130px;border-radius:12px;background:#17181a;color:#fff;font-size:11px;line-height:1.7;opacity:0;transform:translate(-50%,-110%);transition:opacity .15s ease}
+.wf-chart-tooltip.visible{opacity:1}
+.wf-chart-tooltip strong{display:block;font-size:12px;margin-bottom:5px}
+.wf-chart-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;color:var(--muted);font-size:10px}
+.wf-chart-footer>span,.wf-chart-footer button{display:flex;align-items:center;gap:6px}
+.wf-chart-footer button{padding:5px;font-size:10px}
+.wf-chart-footer button svg{width:13px;height:13px}
+.wf-chart-footer button.refreshing svg{animation:wf-spin .7s ease}
+@keyframes wf-bar-in{from{transform:scaleY(0)}}
+@keyframes wf-spin{to{transform:rotate(360deg)}}
+body{display:block;padding:0;min-height:100dvh}.wf-app{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;justify-items:center;gap:20px;width:100%;min-height:100dvh;margin:0;padding:24px;border-radius:0;box-shadow:none}.preview-tools{display:flex;justify-content:flex-end;width:min(100%,720px)}.preview-label{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}.preview-label select{font:inherit;color:var(--text);background:var(--raised);border:1px solid var(--line);border-radius:9px;padding:8px}.preview-stage{width:min(100%,720px);min-width:0}.demo-surface{background:var(--surface);border-radius:25px;padding:18px;display:grid;gap:16px}.demo-row{display:flex;align-items:center;justify-content:space-between;gap:10px}.demo-label,.preview-output{font-size:12px;color:var(--muted)}.preview-note{font-size:10px;color:var(--muted);margin:0;text-align:center}@media(max-width:600px){.wf-app{padding:14px;gap:12px}.preview-tools,.preview-stage{width:100%}.preview-label select{min-height:44px}.demo-surface{padding:13px;border-radius:22px}.wf-toast{bottom:14px;left:14px;right:14px}.wf-menu button,.wf-button,.wf-year-trigger,.wf-chart-footer button{min-height:44px}}
