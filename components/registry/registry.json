@@ -1375,6 +1375,36 @@
       "name": "Engagement Time KPI",
       "manifest": "009-engagement-time-kpi/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "009-luminous-trend-chart",
+      "name": "Luminous Trend Chart",
+      "manifest": "009-luminous-trend-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-trend-tooltip",
+      "name": "Trend Tooltip",
+      "manifest": "009-trend-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-ai-comparison-meter",
+      "name": "AI Comparison Meter",
+      "manifest": "009-ai-comparison-meter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-activity-heatmap",
+      "name": "Activity Heatmap",
+      "manifest": "009-activity-heatmap/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-time-distribution",
+      "name": "Time Distribution",
+      "manifest": "009-time-distribution/component.json",
+      "status": "extracted"
     }
   ]
 }
