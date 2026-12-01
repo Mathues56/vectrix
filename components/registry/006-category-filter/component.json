@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "006-category-filter",
+  "name": "Category Filter",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "006",
+    "version": "V2",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/006-quantix-spatial-intelligence/",
+    "selector": "#category-filters",
+    "functions": [
+      "filteredRows",
+      "renderTable",
+      "showCategory"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "all",
+    "goods",
+    "services",
+    "empty"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "draw-line"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

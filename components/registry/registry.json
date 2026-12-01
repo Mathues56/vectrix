@@ -937,6 +937,36 @@
       "name": "Spend Category Table",
       "manifest": "006-spend-category-table/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "006-category-filter",
+      "name": "Category Filter",
+      "manifest": "006-category-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-category-search",
+      "name": "Category Search",
+      "manifest": "006-category-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-table-sort",
+      "name": "Table Sort",
+      "manifest": "006-table-sort/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-invoice-discount-chart",
+      "name": "Invoice Discount Chart",
+      "manifest": "006-invoice-discount-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-intelligence-banner",
+      "name": "Intelligence Banner",
+      "manifest": "006-intelligence-banner/component.json",
+      "status": "extracted"
     }
   ]
 }
