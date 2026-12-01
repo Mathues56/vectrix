@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "005-virtual-card-carousel",
+  "name": "Virtual Card Carousel",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "dashboard": "005",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/005-payxel-intelligence/",
+    "selector": ".px-wallet",
+    "functions": [
+      "renderCard"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "Web Animations API"
+    ]
+  },
+  "variants": [
+    "blue",
+    "purple",
+    "teal"
+  ],
+  "states": [
+    "card-1",
+    "card-2",
+    "card-3",
+    "pointer-tilt",
+    "reduced-motion"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

@@ -709,6 +709,30 @@
       "name": "Transaction List",
       "manifest": "005-transaction-list/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "005-virtual-card-carousel",
+      "name": "Virtual Card Carousel",
+      "manifest": "005-virtual-card-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-quick-actions",
+      "name": "Quick Actions",
+      "manifest": "005-quick-actions/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-period-filter",
+      "name": "Period Filter",
+      "manifest": "005-period-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-motion-controls-feedback",
+      "name": "Motion Controls & Feedback",
+      "manifest": "005-motion-controls-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
