@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "007-dialog-motion-feedback",
+  "name": "Dialog & Motion Feedback",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "feedback",
+  "origin": {
+    "dashboard": "007",
+    "version": "V1",
+    "commit": "52b0c3f7a9b687e4d2883970a81f75cde127321c",
+    "path": "dashboards/007-pulse-commerce-intelligence/",
+    "selector": "#detail",
+    "functions": [
+      "openDialog",
+      "detail",
+      "toast",
+      "renderDashboard"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "dialog-open",
+    "dialog-closed",
+    "replay",
+    "toast-visible",
+    "toast-hidden"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

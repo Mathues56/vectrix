@@ -1051,6 +1051,36 @@
       "name": "Comparison Switch",
       "manifest": "007-comparison-switch/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "007-metric-tabs",
+      "name": "Metric Tabs",
+      "manifest": "007-metric-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-chart-tooltip",
+      "name": "Chart Tooltip",
+      "manifest": "007-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-command-palette",
+      "name": "Command Palette",
+      "manifest": "007-command-palette/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-csv-export",
+      "name": "CSV Export",
+      "manifest": "007-csv-export/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-dialog-motion-feedback",
+      "name": "Dialog & Motion Feedback",
+      "manifest": "007-dialog-motion-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }

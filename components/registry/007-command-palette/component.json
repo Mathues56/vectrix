@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "007-command-palette",
+  "name": "Command Palette",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "007",
+    "version": "V1",
+    "commit": "52b0c3f7a9b687e4d2883970a81f75cde127321c",
+    "path": "dashboards/007-pulse-commerce-intelligence/",
+    "selector": "#command",
+    "functions": [
+      "renderCommand",
+      "chooseResult",
+      "openSearch",
+      "openModule"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "closed",
+    "open",
+    "matching",
+    "empty",
+    "keyboard-selected"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
