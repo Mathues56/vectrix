@@ -1453,6 +1453,36 @@
       "name": "Report, Motion & Feedback",
       "manifest": "009-report-motion-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "010-capsule-navigation",
+      "name": "Capsule Navigation",
+      "manifest": "010-capsule-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-kpi-grid",
+      "name": "KPI Grid",
+      "manifest": "010-kpi-grid/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-active-users-kpi",
+      "name": "Active Users KPI",
+      "manifest": "010-active-users-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-new-signups-kpi",
+      "name": "New Signups KPI",
+      "manifest": "010-new-signups-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-session-duration-kpi",
+      "name": "Session Duration KPI",
+      "manifest": "010-session-duration-kpi/component.json",
+      "status": "extracted"
     }
   ]
 }
