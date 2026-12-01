@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "002-segmented-usage-meter",
+  "name": "Segmented Usage Meter",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "002",
+    "version": "V4",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/002-workflow-intelligence/",
+    "selector": ".wf-usage",
+    "functions": [
+      "getData",
+      "renderMeter",
+      "renderMetrics",
+      "downloadCsv",
+      "openDialog"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "HTMLDialogElement",
+      "setTimeout",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light",
+    "1-day",
+    "7-day",
+    "15-day",
+    "30-day",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "states": [
+    "default",
+    "menu-open",
+    "detail-dialog",
+    "csv-export"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "wf-enter",
+      "wf-meter-in",
+      "wf-menu-in",
+      "wf-dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

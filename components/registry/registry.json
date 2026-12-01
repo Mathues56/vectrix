@@ -229,6 +229,30 @@
       "name": "Toast Notification",
       "manifest": "015-toast-notification/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "002-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "002-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-workspace-tabs",
+      "name": "Workspace Tabs",
+      "manifest": "002-workspace-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-segmented-usage-meter",
+      "name": "Segmented Usage Meter",
+      "manifest": "002-segmented-usage-meter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-data-transfer-card",
+      "name": "Data Transfer Card",
+      "manifest": "002-data-transfer-card/component.json",
+      "status": "extracted"
     }
   ]
 }
