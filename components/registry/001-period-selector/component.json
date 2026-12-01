@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "001-period-selector",
+  "name": "Period Selector",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "001",
+    "version": "V2",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/001-financial-intelligence/",
+    "selector": ".fi-filters",
+    "functions": [
+      "moveFilterIndicator",
+      "selectRange"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "ResizeObserver",
+      "CustomEvent"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light",
+    "desktop",
+    "mobile"
+  ],
+  "states": [
+    "1",
+    "7",
+    "15",
+    "30"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

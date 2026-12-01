@@ -7,6 +7,12 @@
       "name": "Portfolio Health",
       "manifest": "001-portfolio-health/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-period-selector",
+      "name": "Period Selector",
+      "manifest": "001-period-selector/component.json",
+      "status": "extracted"
     }
   ]
 }
