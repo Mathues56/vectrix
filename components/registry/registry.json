@@ -907,6 +907,36 @@
       "name": "Sidebar Navigation",
       "manifest": "006-sidebar-navigation/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "006-overview-kpi-card",
+      "name": "Overview KPI Card",
+      "manifest": "006-overview-kpi-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-purchase-order-metric",
+      "name": "Purchase Order Metric",
+      "manifest": "006-purchase-order-metric/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-purchase-request-metric",
+      "name": "Purchase Request Metric",
+      "manifest": "006-purchase-request-metric/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-supplier-distribution-chart",
+      "name": "Supplier Distribution Chart",
+      "manifest": "006-supplier-distribution-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-spend-category-table",
+      "name": "Spend Category Table",
+      "manifest": "006-spend-category-table/component.json",
+      "status": "extracted"
     }
   ]
 }

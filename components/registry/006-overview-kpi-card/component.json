@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "006-overview-kpi-card",
+  "name": "Overview KPI Card",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "006",
+    "version": "V2",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/006-quantix-spatial-intelligence/",
+    "selector": ".overview-values",
+    "functions": [
+      "animateNumber"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark",
+    "1-day",
+    "7-day",
+    "15-day",
+    "30-day"
+  ],
+  "states": [
+    "counting",
+    "settled",
+    "period-changed",
+    "detail"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
