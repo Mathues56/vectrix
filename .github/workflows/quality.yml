@@ -1,0 +1,139 @@
+﻿name: Vectrix Quality Gate
+
+on:
+  push:
+    branches:
+      - main
+      - 'foundation/**'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  static-quality:
+
+    name: Registry and Source Integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Configure Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Verify environment
+        run: |
+          python --version
+          node --version
+          git --version
+
+      - name: Validate Quality Engine
+        run: |
+          python -m py_compile scripts/quality/engine.py
+          python -m unittest discover -s tests/quality -v
+
+      - name: Audit component registry
+        run: |
+          python scripts/quality/engine.py
+
+      - name: Upload quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vectrix-quality-report
+          path: reports/quality/latest.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  developer-tools:
+
+    name: Developer Tools
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Validate CLI syntax
+        run: python -m py_compile packages/cli/vectrix.py
+
+      - name: Verify CLI commands
+        run: |
+          python packages/cli/vectrix.py version
+          python packages/cli/vectrix.py info
+          python packages/cli/vectrix.py doctor
+          python packages/cli/vectrix.py categories
+          python packages/cli/vectrix.py search chart --limit 5
+
+      - name: Inspect registered component
+        run: |
+          python packages/cli/vectrix.py inspect travel-horizontal-calendar
+
+      - name: Test component export
+        run: |
+          python packages/cli/vectrix.py add travel-horizontal-calendar --output "$RUNNER_TEMP/vectrix-export"
+
+          python -c "import os; from pathlib import Path; p = Path(os.environ['RUNNER_TEMP']) / 'vectrix-export' / 'travel-horizontal-calendar'; assert all((p / f).is_file() for f in ['index.html', 'styles.css', 'script.js', 'component.json', 'README.md']); print('Export integrity: PASS')"
+
+  explorer:
+
+    name: Explorer and Documentation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Configure Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Validate applications
+        run: |
+          node --check apps/explorer/script.js
+          node --check apps/docs/script.js
+
+      - name: Build component catalog
+        run: |
+          python scripts/build_catalog.py
+          git diff --exit-code -- apps/explorer/catalog.json
+
+      - name: Validate catalog structure
+        run: |
+          python -c "import json; from pathlib import Path; d = json.loads(Path('apps/explorer/catalog.json').read_text(encoding='utf-8-sig')); ids = [x['id'] for x in d['items']]; assert ids; assert len(ids) == len(set(ids)); print('Catalog entries:', len(ids))"

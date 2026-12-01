@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv-quality/
+node_modules/
+reports/browser/
+reports/quality/latest.json
+apps/explorer/archives/
+apps/explorer/studio/archives.json
+.env
+.env.*
+!.env.example
