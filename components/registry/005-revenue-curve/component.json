@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "005-revenue-curve",
+  "name": "Revenue Curve",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "005",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/005-payxel-intelligence/",
+    "selector": ".px-revenue-chart",
+    "functions": [
+      "smoothPath",
+      "renderRevenue",
+      "animateNumber"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Intl.NumberFormat",
+      "matchMedia",
+      "HTMLDialogElement",
+      "requestAnimationFrame",
+      "setTimeout"
+    ]
+  },
+  "variants": [
+    "7-day",
+    "15-day",
+    "30-day"
+  ],
+  "states": [
+    "drawing",
+    "period-changed",
+    "detail"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "draw-chart"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

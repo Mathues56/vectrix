@@ -679,6 +679,36 @@
       "name": "Chargebacks Chart",
       "manifest": "005-chargebacks-chart/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "005-refund-gauge",
+      "name": "Refund Gauge",
+      "manifest": "005-refund-gauge/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-revenue-curve",
+      "name": "Revenue Curve",
+      "manifest": "005-revenue-curve/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-transaction-donut",
+      "name": "Transaction Donut",
+      "manifest": "005-transaction-donut/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-transaction-legend",
+      "name": "Transaction Legend",
+      "manifest": "005-transaction-legend/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "005-transaction-list",
+      "name": "Transaction List",
+      "manifest": "005-transaction-list/component.json",
+      "status": "extracted"
     }
   ]
 }
