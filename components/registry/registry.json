@@ -13,6 +13,12 @@
       "name": "Period Selector",
       "manifest": "001-period-selector/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-performance-deviation",
+      "name": "Performance Deviation",
+      "manifest": "001-performance-deviation/component.json",
+      "status": "extracted"
     }
   ]
 }
