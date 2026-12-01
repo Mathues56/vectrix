@@ -1,101 +1,110 @@
 ﻿<div align="center">
-  <img src="./branding/banners/github-banner.svg" alt="Vectrix" width="100%">
-  <br>
-  <br>
-  <strong>Designed with precision. Built for developers.</strong>
-  <br>
-  <br>
-  <a href="#component-registry">Components</a> |
-  <a href="#dashboards">Dashboards</a> |
-  <a href="#architecture">Architecture</a> |
-  <a href="#getting-started">Getting Started</a>
+
+<img src="./branding/banners/github-banner.svg" width="100%" alt="Vectrix Interface Engineering">
+
+<h2>Interfaces, engineered.</h2>
+
+<p>
+A collection of reusable interfaces, interactive dashboards,
+visual systems and purposeful motion.
+</p>
+
+<p>
+<a href="#showcase">Showcase</a> &nbsp; / &nbsp;
+<a href="#registry">Registry</a> &nbsp; / &nbsp;
+<a href="#explorer">Explorer</a> &nbsp; / &nbsp;
+<a href="#quick-start">Quick Start</a> &nbsp; / &nbsp;
+<a href="./ARCHITECTURE.md">Architecture</a>
+</p>
+
+<br>
+
+<img src="https://img.shields.io/badge/Components-416-BAFC66?style=flat-square&labelColor=111111" alt="416 registered components">
+<img src="https://img.shields.io/badge/Dashboards-20-BAFC66?style=flat-square&labelColor=111111" alt="20 dashboards">
+<img src="https://img.shields.io/badge/Status-Development-222222?style=flat-square" alt="Development status">
+
 </div>
 
 ---
 
-## Overview
+## Showcase
 
-Vectrix is an interface engineering library focused on reusable components, interactive dashboards, visual systems and purposeful motion.
+Visual precision meets native web engineering.
 
-Built with native web technologies, Vectrix organizes visual experiences into reusable and independently testable interfaces.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Project Inventory
+<img src="./branding/showcase/portfolio-analytics.svg" width="100%" alt="Portfolio analytics illustration">
 
-| Category | Registered |
-| :--- | ---: |
-| UI Components | 416 |
-| Dashboards | 20 |
-| Independent Collections | 1 |
-| Public Release | Pending |
+<strong>Portfolio Analytics</strong>
 
-## Core Principles
+Financial visualization and data composition.
 
-- Visual precision and intentional composition.
-- Reusable component architecture.
-- Purposeful motion and microinteractions.
-- Responsive interface engineering.
-- Native web technologies.
-- Transparent quality validation.
+</td>
+<td width="50%" valign="top">
 
-## Component Registry
+<img src="./branding/showcase/revenue-intelligence.svg" width="100%" alt="Revenue intelligence illustration">
 
-Explore reusable interface components with structured manifests, documented origins, interactive previews and source implementations.
+<strong>Revenue Intelligence</strong>
 
-[Browse Components](./components/registry/)
+Revenue distribution and visual hierarchy.
 
-[Registry Index](./components/registry/registry.json)
+</td>
+</tr>
+</table>
 
-### Component Categories
+These original SVG illustrations demonstrate the visual direction
+of Vectrix. They are not screenshots or verified runtime previews.
 
-- Navigation Systems
-- Financial Interfaces
-- Data Visualization
-- Interactive Charts
-- Motion Systems
-- Cards and Surfaces
-- Forms and Controls
-- Search and Filtering
-- Feedback Systems
-- Data Tables
-- Calendar Interfaces
-- Travel Interfaces
+## What is Vectrix?
 
-## Dashboards
+Vectrix is an interface engineering library built around native
+web technologies.
 
-A collection of complete visual systems covering financial, product, market, commerce, workflow and healthcare interfaces.
+It organizes complete visual systems into reusable components,
+preserving their structure, styling and interaction logic where
+possible.
 
-[Explore Dashboards](./dashboards/)
+| System | Description |
+| :--- | :--- |
+| Component Registry | 416 registered interface components |
+| Dashboard Library | 20 complete visual systems |
+| Collections | Independent groups of related components |
+| Component Explorer | Search, filters and live previews |
+| Motion | Native transitions and microinteractions |
 
-## Collections
+## Registry
 
-Independent collections of related interface components.
+The registry provides structured component identities,
+source implementations, origins and validation metadata.
 
-| Collection | Components |
-| :--- | ---: |
-| [Travel Amber Edition](./collections/travel-amber-edition/) | 11 |
+<a href="./components/registry/">Browse the component registry</a>
 
-## Architecture
+Each component follows a source-oriented structure:
 
-    vectrix/
-    |-- branding/
-    |-- components/
-    |   |-- registry/
-    |-- dashboards/
-    |-- collections/
-    |-- docs/
-    |-- scripts/
-    |-- tests/
-
-### Component Structure
-
-    component-name/
+    component/
     |-- index.html
     |-- styles.css
     |-- script.js
     |-- component.json
     |-- README.md
 
-## Getting Started
+## Explorer
+
+Explore the library through a dedicated interface.
+
+- Search by name, identifier or category.
+- Filter and sort components.
+- Open live component previews.
+- Inspect desktop and mobile widths.
+- View and copy HTML, CSS and JavaScript.
+- Switch between light and dark themes.
+
+The Explorer is implemented using native HTML, CSS
+and JavaScript.
+
+## Quick Start
 
 Repository access is required during private development.
 
@@ -104,69 +113,97 @@ Clone the repository:
     git clone https://github.com/Mathues56/vectrix.git
     cd vectrix
 
-Start the local preview server:
+Generate the catalog:
 
-    python -m http.server 8000
+    python scripts/build_catalog.py
 
-Open http://localhost:8000 in your browser.
+Start the local server:
+
+    python -m http.server 8000 --bind 127.0.0.1
+
+Open the Component Explorer:
+
+    http://localhost:8000/apps/explorer/
+
+No additional frontend framework is required.
+
+## Architecture
+
+    vectrix/
+    |-- apps/
+    |   |-- explorer/
+    |-- branding/
+    |-- components/
+    |   |-- registry/
+    |-- dashboards/
+    |-- collections/
+    |-- docs/
+    |-- scripts/
+
+[Read the architecture specification](./ARCHITECTURE.md)
+
+## Engineering Principles
+
+- Visual precision over decoration.
+- Component independence.
+- Purposeful motion.
+- Explicit dependencies.
+- Responsive interfaces.
+- Native web engineering.
+- Transparent validation.
 
 ## Technology
 
-| Technology | Purpose |
-| :--- | :--- |
-| HTML | Interface structure |
-| CSS | Visual architecture |
-| JavaScript | Interactions and state |
-| SVG | Vector graphics |
-| Web APIs | Native browser capabilities |
+HTML / CSS / JavaScript / SVG / Web APIs
 
-## Quality Status
+Python is used for development utilities and
+registry generation.
+
+## Project Status
 
 Vectrix is under active development.
 
-Registered components are not yet fully validated or production-certified.
+Registered components are not automatically certified
+as production-ready.
 
-The planned Quality Gate includes:
+The project is undergoing dependency, portability,
+accessibility, security and licensing review.
 
-- Source integrity
-- HTML and JavaScript validation
-- Responsive testing
-- Accessibility
-- Interaction testing
-- Visual consistency
-- Reduced motion
-- Security review
+All example financial, medical and travel information
+is illustrative demonstration data.
 
 ## Roadmap
 
+- [x] Component registry
 - [x] Dashboard library
-- [x] Component extraction
-- [x] Component Registry
-- [x] Independent collections
-- [ ] Brand foundation review
-- [ ] Architecture documentation
-- [ ] Automated Quality Gate
-- [ ] Interactive component catalog
+- [x] Visual identity
+- [x] Component Explorer
+- [ ] Source Studio validation
 - [ ] Developer CLI
+- [ ] Dependency and portability review
 - [ ] Licensing and attribution review
 - [ ] Public release
 
-## Demonstration Data
-
-All financial, medical, travel and personal data used in the interface previews is illustrative.
-
 ## Licensing
 
-Currently in private development.
+The intended open-source license is MIT, subject to
+source ownership and third-party attribution review.
 
-The intended open-source license is MIT, subject to source ownership and third-party attribution review.
+The project remains in private development until
+the release requirements are satisfied.
 
 ---
 
 <div align="center">
-  <img src="./branding/logos/symbol.svg" width="34" alt="Vectrix">
-  <br>
-  <strong>VECTRIX</strong>
-  <br>
-  <sub>Interface Engineering Library</sub>
+
+<img src="./branding/logos/symbol.svg" width="36" alt="Vectrix">
+
+<br>
+
+<strong>VECTRIX</strong>
+
+<br>
+
+<sub>Designed with precision. Built for developers.</sub>
+
 </div>

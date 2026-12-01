@@ -1,0 +1,81 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+     width="560" height="350"
+     viewBox="0 0 560 350"
+     role="img" aria-labelledby="title">
+
+  <title id="title">Revenue Intelligence - illustrative component</title>
+
+  <rect width="560" height="350"
+        rx="20" fill="#141414"/>
+
+  <g font-family="Arial,sans-serif">
+
+    <text x="30" y="42"
+          font-size="13" fill="#999999">
+      REVENUE INTELLIGENCE
+    </text>
+
+    <text x="30" y="100"
+          font-size="38"
+          font-weight="600"
+          fill="#FFFFFF">
+      $32,840
+    </text>
+
+    <text x="30" y="135"
+          font-size="12" fill="#888888">
+      Monthly revenue distribution
+    </text>
+
+    <rect x="447" y="30"
+          width="83" height="30"
+          rx="8" fill="#242424"/>
+
+    <text x="488" y="49"
+          font-size="11"
+          text-anchor="middle"
+          fill="#BAFC66">
+      +8.42%
+    </text>
+
+    <g stroke="#282828" stroke-dasharray="4 5">
+      <path d="M30 165H530"/>
+      <path d="M30 205H530"/>
+      <path d="M30 245H530"/>
+      <path d="M30 285H530"/>
+    </g>
+
+    <g fill="#37432E">
+
+      <rect x="39" y="238" width="37" height="55" rx="12"/>
+      <rect x="102" y="202" width="37" height="91" rx="12"/>
+      <rect x="165" y="218" width="37" height="75" rx="12"/>
+      <rect x="228" y="180" width="37" height="113" rx="12"/>
+      <rect x="291" y="195" width="37" height="98" rx="12"/>
+
+      <rect x="354" y="151" width="37" height="142"
+            rx="12" fill="#BAFC66"/>
+
+      <rect x="417" y="183" width="37" height="110" rx="12"/>
+      <rect x="480" y="167" width="37" height="126" rx="12"/>
+
+    </g>
+
+    <g fill="#888888"
+       font-size="10"
+       text-anchor="middle">
+
+      <text x="57" y="322">JAN</text>
+      <text x="120" y="322">FEB</text>
+      <text x="183" y="322">MAR</text>
+      <text x="246" y="322">APR</text>
+      <text x="309" y="322">MAY</text>
+      <text x="372" y="322" fill="#BAFC66">JUN</text>
+      <text x="435" y="322">JUL</text>
+      <text x="498" y="322">AUG</text>
+
+    </g>
+
+  </g>
+
+</svg>
