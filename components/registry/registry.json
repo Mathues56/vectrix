@@ -2011,6 +2011,30 @@
       "name": "Expenses KPI",
       "manifest": "013-expenses-kpi/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "013-income-kpi",
+      "name": "Income KPI",
+      "manifest": "013-income-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-savings-kpi",
+      "name": "Savings KPI",
+      "manifest": "013-savings-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-emerald-precision-chart",
+      "name": "Emerald Precision Chart",
+      "manifest": "013-emerald-precision-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-chart-period-tabs",
+      "name": "Chart Period Tabs",
+      "manifest": "013-chart-period-tabs/component.json",
+      "status": "extracted"
     }
   ]
 }
