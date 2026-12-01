@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "019-contact-card",
+  "name": "Contact Card",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "financial",
+  "origin": {
+    "dashboard": "019",
+    "version": "V1.1",
+    "commit": "b36e1cd43126de550a861b04f538159f896a425d",
+    "path": "dashboards/019-ginko-financial-intelligence/",
+    "selector": ".contact",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Pointer Events"
+    ]
+  },
+  "variants": [
+    "dark"
+  ],
+  "states": [
+    "hover"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 560
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
