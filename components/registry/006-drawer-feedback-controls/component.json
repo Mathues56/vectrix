@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "006-drawer-feedback-controls",
+  "name": "Drawer & Feedback Controls",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "feedback",
+  "origin": {
+    "dashboard": "006",
+    "version": "V2",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/006-quantix-spatial-intelligence/",
+    "selector": "#drawer",
+    "functions": [
+      "openDrawer",
+      "closeDrawer",
+      "toast",
+      "replaySections"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "drawer-open",
+    "drawer-closing",
+    "refresh",
+    "replay",
+    "toast-visible"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "drawer-in",
+      "drawer-out",
+      "spin"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

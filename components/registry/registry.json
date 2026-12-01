@@ -967,6 +967,30 @@
       "name": "Intelligence Banner",
       "manifest": "006-intelligence-banner/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "006-period-dropdown",
+      "name": "Period Dropdown",
+      "manifest": "006-period-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-command-palette",
+      "name": "Command Palette",
+      "manifest": "006-command-palette/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-theme-switcher",
+      "name": "Theme Switcher",
+      "manifest": "006-theme-switcher/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-drawer-feedback-controls",
+      "name": "Drawer & Feedback Controls",
+      "manifest": "006-drawer-feedback-controls/component.json",
+      "status": "extracted"
     }
   ]
 }

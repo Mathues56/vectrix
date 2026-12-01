@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "006-command-palette",
+  "name": "Command Palette",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "006",
+    "version": "V2",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/006-quantix-spatial-intelligence/",
+    "selector": "#command",
+    "functions": [
+      "renderSearch",
+      "chooseResult",
+      "openSearch",
+      "openModule",
+      "showCategory"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "closed",
+    "open",
+    "matching",
+    "empty",
+    "keyboard-selected"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "menu-in",
+      "drawer-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
