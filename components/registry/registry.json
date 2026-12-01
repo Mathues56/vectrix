@@ -565,6 +565,36 @@
       "name": "Toast Feedback",
       "manifest": "003-toast-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "004-gradient-banking-hero",
+      "name": "Gradient Banking Hero",
+      "manifest": "004-gradient-banking-hero/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-capsule-navigation",
+      "name": "Capsule Navigation",
+      "manifest": "004-capsule-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-virtual-wallet-card",
+      "name": "Virtual Wallet Card",
+      "manifest": "004-virtual-wallet-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-balance-privacy-toggle",
+      "name": "Balance Privacy Toggle",
+      "manifest": "004-balance-privacy-toggle/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-financial-action-dialog",
+      "name": "Financial Action Dialog",
+      "manifest": "004-financial-action-dialog/component.json",
+      "status": "extracted"
     }
   ]
 }
