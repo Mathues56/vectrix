@@ -991,6 +991,36 @@
       "name": "Drawer & Feedback Controls",
       "manifest": "006-drawer-feedback-controls/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "007-capsule-navigation",
+      "name": "Capsule Navigation",
+      "manifest": "007-capsule-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-total-revenue-card",
+      "name": "Total Revenue Card",
+      "manifest": "007-total-revenue-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-orders-bar-card",
+      "name": "Orders Bar Card",
+      "manifest": "007-orders-bar-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-conversion-dot-matrix",
+      "name": "Conversion Dot Matrix",
+      "manifest": "007-conversion-dot-matrix/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-revenue-trend-chart",
+      "name": "Revenue Trend Chart",
+      "manifest": "007-revenue-trend-chart/component.json",
+      "status": "extracted"
     }
   ]
 }

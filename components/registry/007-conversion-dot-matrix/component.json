@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "007-conversion-dot-matrix",
+  "name": "Conversion Dot Matrix",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "007",
+    "version": "V1",
+    "commit": "52b0c3f7a9b687e4d2883970a81f75cde127321c",
+    "path": "dashboards/007-pulse-commerce-intelligence/",
+    "selector": ".pl-conversion-card",
+    "functions": [
+      "renderConversion",
+      "animateNumber",
+      "totals"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "7-day",
+    "15-day",
+    "30-day"
+  ],
+  "states": [
+    "default",
+    "partial-dot",
+    "period-changed",
+    "compare-disabled"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "dot-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
