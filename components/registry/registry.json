@@ -1345,6 +1345,36 @@
       "name": "Motion, Dialog & Feedback",
       "manifest": "008-motion-dialog-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "009-capsule-navigation",
+      "name": "Capsule Navigation",
+      "manifest": "009-capsule-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-kpi-grid",
+      "name": "KPI Grid",
+      "manifest": "009-kpi-grid/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-active-users-kpi",
+      "name": "Active Users KPI",
+      "manifest": "009-active-users-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-new-users-kpi",
+      "name": "New Users KPI",
+      "manifest": "009-new-users-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-engagement-time-kpi",
+      "name": "Engagement Time KPI",
+      "manifest": "009-engagement-time-kpi/component.json",
+      "status": "extracted"
     }
   ]
 }
