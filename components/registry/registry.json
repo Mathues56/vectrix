@@ -1285,6 +1285,36 @@
       "name": "Conversion Bar Chart",
       "manifest": "008-conversion-bar-chart/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "008-conversion-grouping",
+      "name": "Conversion Grouping",
+      "manifest": "008-conversion-grouping/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-consultation-mix",
+      "name": "Consultation Mix",
+      "manifest": "008-consultation-mix/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-mix-segment-legend",
+      "name": "Mix Segment & Legend",
+      "manifest": "008-mix-segment-legend/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-procedure-revenue-table",
+      "name": "Procedure Revenue Table",
+      "manifest": "008-procedure-revenue-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-hexagonal-conversion-funnel",
+      "name": "Hexagonal Conversion Funnel",
+      "manifest": "008-hexagonal-conversion-funnel/component.json",
+      "status": "extracted"
     }
   ]
 }
