@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap');
+:root{font-family:"Manrope",sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}body{margin:0;background:#090909}
+.fi-app{--canvas:#090909;--surface:#151414;--surface-raised:#1c1b1b;--panel:#252525;--hover:#2b2a2a;--border:#ffffff12;--text:#f7f7f7;--muted:#999797;--secondary:#c4c2c2;--track:#ffffff0b;--grid-line:#ffffff0d;--orange:#ff5027;--blue:#1976f5;--yellow:#ffd32e;--green:#50d39a;--radius:24px;color:var(--text);background:var(--canvas);min-height:100dvh;padding:40px max(24px,calc((100% - 1160px)/2));color-scheme:dark;transition:background .3s ease,color .3s ease}
+.fi-app[data-theme="light"]{--canvas:#f3f4f3;--surface:#ffffff;--surface-raised:#f7f7f7;--panel:#f0f1f0;--hover:#e7e9e7;--border:#00000012;--text:#171717;--muted:#6f746f;--secondary:#545954;--track:#00000009;--grid-line:#00000010;color-scheme:light}
+button{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button,.fi-dropdown-menu{transition:background .18s ease,color .18s ease,opacity .18s ease,transform .18s ease}
+button:active{transform:scale(.96)}button:focus-visible,.chart-hit:focus-visible{outline:2px solid #4d97ff;outline-offset:3px}
+[hidden]{display:none!important}[data-icon]{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}[data-icon] svg{width:16px;height:16px;display:block}
+.fi-icon-button{width:36px;height:36px;display:inline-grid;place-items:center;border-radius:11px;color:var(--secondary);background:var(--surface-raised);border:1px solid var(--border);flex-shrink:0}
+.fi-icon-button:hover{background:var(--hover);color:var(--text)}
+.fi-card-header{display:flex;justify-content:space-between;align-items:center;min-height:32px;gap:8px;color:var(--secondary);font-size:11px;font-weight:500}.fi-card-header>span:first-child{min-width:0}
+.fi-value{font-size:clamp(25px,2.6vw,36px);line-height:1.13;font-weight:500;letter-spacing:-1.6px;font-variant-numeric:tabular-nums;margin:10px 0}
+.fi-value-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.fi-muted{color:var(--muted);margin:0;font-size:11px}
+.fi-pill{display:inline-flex;align-items:center;justify-content:center;gap:3px;padding:4px 8px;font-size:9px;font-weight:650;border-radius:30px;white-space:nowrap;line-height:1.2}
+.fi-pill svg{width:11px;height:11px}.fi-positive{background:var(--green);color:#073722}.fi-negative{background:var(--orange);color:#fff}
+.fi-balance{background:var(--yellow);border-radius:var(--radius);border:1px solid var(--border);min-width:0;animation:fi-enter .65s .21s cubic-bezier(.22,1,.36,1) backwards}
+.fi-balance-surface{background:var(--surface);border-radius:23px;border-bottom:1px solid var(--border);padding:16px}.fi-balance-surface .fi-icon-button{width:29px;height:29px;border:0;background:transparent}.fi-balance-surface .fi-value{font-size:clamp(24px,2.6vw,33px)}
+.fi-balance-actions{display:grid;grid-template-columns:1fr 34px 1fr;gap:6px;margin-top:20px}.fi-balance-actions button{display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 5px;min-height:34px;border:1px solid var(--border);border-radius:22px;background:var(--surface-raised);font-size:11px;color:var(--secondary)}
+.fi-balance-actions svg{width:13px;height:13px}.fi-balance-actions button:hover{background:var(--hover);color:var(--text)}.fi-balance-actions button.active{background:var(--hover);color:var(--text);border-color:#99999950}
+.fi-balance-footer{display:flex;align-items:center;justify-content:space-between;color:#17140b;padding:8px 18px;font-size:10px;font-weight:650}.fi-balance-footer strong{font-weight:800;font-style:italic;font-size:18px;letter-spacing:-.9px}
+@keyframes fi-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.fi-app *,.fi-app *::before,.fi-app *::after{animation:none!important;transition:none!important}}
+/* Standalone preview layout; original surface and controls retained. */
+.fi-app{display:grid;align-content:start;justify-items:center;gap:16px;padding:24px}
+.fi-balance,.preview-tools{width:min(100%,400px)}
+.preview-tools{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;color:var(--secondary)}
+.preview-tools select{font:inherit;color:inherit;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:7px}
+.preview-note{margin:0;color:var(--muted);font-size:10px;text-align:center}
+@media(max-width:600px){.fi-app{padding:24px 14px;gap:12px}.fi-balance,.preview-tools{width:100%;max-width:440px}.preview-tools{display:grid;grid-template-columns:1fr}.preview-tools label{display:flex;justify-content:space-between;align-items:center}.preview-tools select{min-height:44px}.fi-card-header{font-size:12px}.fi-balance-surface .fi-value{font-size:32px}.fi-balance-actions{grid-template-columns:1fr 44px 1fr}.fi-balance-actions button,.fi-balance-surface #privacy-toggle{min-height:44px}.fi-balance-surface #privacy-toggle{width:44px}}
+@media(max-width:360px){.fi-balance-surface .fi-value{font-size:28px}}

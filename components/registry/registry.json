@@ -25,6 +25,12 @@
       "name": "Asset Performance",
       "manifest": "001-asset-performance/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-balance-card",
+      "name": "Balance Card",
+      "manifest": "001-balance-card/component.json",
+      "status": "extracted"
     }
   ]
 }
