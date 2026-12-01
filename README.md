@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="./branding/banners/github-banner.svg" width="100%" alt="Vectrix Interface Engineering">
 
@@ -26,6 +26,24 @@ visual systems and purposeful motion.
 </div>
 
 ---
+
+
+## Featured Dashboard
+
+<div align="center">
+  <img src="./branding/showcase/geniq-showcase.png"
+       width="100%"
+       alt="Geniq Healthcare Interface Showcase">
+</div>
+
+### Geniq Health Intelligence
+
+Healthcare interface concept featuring anatomical visualization,
+interactive charts, vital metrics and modular interface systems.
+
+Edited design reference. Not a runtime screenshot.
+
+[Explore dashboard implementation](./dashboards/016-geniq-health-intelligence/)
 
 ## Showcase
 
