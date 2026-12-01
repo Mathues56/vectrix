@@ -73,6 +73,18 @@
       "name": "Balance Privacy",
       "manifest": "001-balance-privacy/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-theme-switcher",
+      "name": "Theme Switcher",
+      "manifest": "001-theme-switcher/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "001-refresh-control",
+      "name": "Refresh Control",
+      "manifest": "001-refresh-control/component.json",
+      "status": "extracted"
     }
   ]
 }
