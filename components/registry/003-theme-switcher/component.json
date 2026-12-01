@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "003-theme-switcher",
+  "name": "Theme Switcher",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "003",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/003-payflow-financial-intelligence/",
+    "selector": "#theme",
+    "functions": [
+      "icon"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "Web Animations API"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "light",
+    "dark"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

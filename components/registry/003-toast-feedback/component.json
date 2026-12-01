@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "003-toast-feedback",
+  "name": "Toast Feedback",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "feedback",
+  "origin": {
+    "dashboard": "003",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/003-payflow-financial-intelligence/",
+    "selector": "#toast",
+    "functions": [
+      "toast"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "HTMLDialogElement",
+      "Intl.NumberFormat",
+      "requestAnimationFrame",
+      "setTimeout"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "hidden",
+    "visible",
+    "retriggered"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

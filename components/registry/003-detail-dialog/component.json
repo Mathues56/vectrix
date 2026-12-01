@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "003-detail-dialog",
+  "name": "Detail Dialog",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "feedback",
+  "origin": {
+    "dashboard": "003",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/003-payflow-financial-intelligence/",
+    "selector": "#detail",
+    "functions": [
+      "openDialog",
+      "detail",
+      "escapeHTML"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "HTMLDialogElement",
+      "Intl.NumberFormat",
+      "requestAnimationFrame",
+      "setTimeout"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "closed",
+    "open",
+    "dismissed"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

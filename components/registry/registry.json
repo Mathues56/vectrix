@@ -535,6 +535,36 @@
       "name": "Silver Income Chart",
       "manifest": "003-silver-income-chart/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "003-exchange-simulator",
+      "name": "Exchange Simulator",
+      "manifest": "003-exchange-simulator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-command-search",
+      "name": "Command Search",
+      "manifest": "003-command-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-theme-switcher",
+      "name": "Theme Switcher",
+      "manifest": "003-theme-switcher/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-detail-dialog",
+      "name": "Detail Dialog",
+      "manifest": "003-detail-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-toast-feedback",
+      "name": "Toast Feedback",
+      "manifest": "003-toast-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
