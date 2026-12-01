@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "018-circular-goal-progress",
+  "name": "Circular Goal Progress",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "dashboard": "018",
+    "version": "V2",
+    "commit": "e04ccdc599b10f961e5ad859e713268d69606cdc",
+    "path": "dashboards/018-lordbank-financial-intelligence/",
+    "selector": ".goal-ring",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "requestAnimationFrame",
+      "IntersectionObserver",
+      "ResizeObserver",
+      "MutationObserver"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [
+    "progress"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 560
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

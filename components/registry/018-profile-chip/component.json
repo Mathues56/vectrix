@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "018-profile-chip",
+  "name": "Profile Chip",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "navigation",
+  "origin": {
+    "dashboard": "018",
+    "version": "V2",
+    "commit": "e04ccdc599b10f961e5ad859e713268d69606cdc",
+    "path": "dashboards/018-lordbank-financial-intelligence/",
+    "selector": ".profile",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "requestAnimationFrame",
+      "IntersectionObserver",
+      "ResizeObserver",
+      "MutationObserver"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 560
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

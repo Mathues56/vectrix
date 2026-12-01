@@ -1081,6 +1081,150 @@
       "name": "Dialog & Motion Feedback",
       "manifest": "007-dialog-motion-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "018-brand-logo",
+      "name": "Brand Logo",
+      "manifest": "018-brand-logo/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "018-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-expandable-submenu",
+      "name": "Expandable Submenu",
+      "manifest": "018-expandable-submenu/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-active-navigation-indicator",
+      "name": "Active Navigation Indicator",
+      "manifest": "018-active-navigation-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-upgrade-plan-card",
+      "name": "Upgrade Plan Card",
+      "manifest": "018-upgrade-plan-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-theme-switch",
+      "name": "Theme Switch",
+      "manifest": "018-theme-switch/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-welcome-header",
+      "name": "Welcome Header",
+      "manifest": "018-welcome-header/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-search-dialog",
+      "name": "Search Dialog",
+      "manifest": "018-search-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-notification-button",
+      "name": "Notification Button",
+      "manifest": "018-notification-button/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-profile-chip",
+      "name": "Profile Chip",
+      "manifest": "018-profile-chip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-income-card",
+      "name": "Income Card",
+      "manifest": "018-income-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-outcome-card",
+      "name": "Outcome Card",
+      "manifest": "018-outcome-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-growth-indicator",
+      "name": "Growth Indicator",
+      "manifest": "018-growth-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-layered-bar-chart",
+      "name": "Layered Bar Chart",
+      "manifest": "018-layered-bar-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-chart-legend-filter",
+      "name": "Chart Legend Filter",
+      "manifest": "018-chart-legend-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-chart-tooltip",
+      "name": "Chart Tooltip",
+      "manifest": "018-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-circular-goal-progress",
+      "name": "Circular Goal Progress",
+      "manifest": "018-circular-goal-progress/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-new-goal-dialog",
+      "name": "New Goal Dialog",
+      "manifest": "018-new-goal-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-recipient-card",
+      "name": "Recipient Card",
+      "manifest": "018-recipient-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-contact-selector",
+      "name": "Contact Selector",
+      "manifest": "018-contact-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-pocket-balance-card",
+      "name": "Pocket Balance Card",
+      "manifest": "018-pocket-balance-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-pocket-ribbon-illustration",
+      "name": "Pocket Ribbon Illustration",
+      "manifest": "018-pocket-ribbon-illustration/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-pocket-transaction-card",
+      "name": "Pocket Transaction Card",
+      "manifest": "018-pocket-transaction-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "018-scrollable-transaction-list",
+      "name": "Scrollable Transaction List",
+      "manifest": "018-scrollable-transaction-list/component.json",
+      "status": "extracted"
     }
   ]
 }
