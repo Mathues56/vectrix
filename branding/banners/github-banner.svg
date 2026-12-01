@@ -1,0 +1,131 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="440"
+     viewBox="0 0 1280 440"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">Vectrix</title>
+
+  <desc id="description">
+    Interface engineering library
+  </desc>
+
+  <defs>
+
+    <pattern id="grid"
+             width="40"
+             height="40"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M40 0H0V40"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-opacity=".045"/>
+
+    </pattern>
+
+    <radialGradient id="ambient">
+
+      <stop offset="0"
+            stop-color="#BAFC66"
+            stop-opacity=".08"/>
+
+      <stop offset="1"
+            stop-color="#BAFC66"
+            stop-opacity="0"/>
+
+    </radialGradient>
+
+  </defs>
+
+  <rect width="1280"
+        height="440"
+        rx="20"
+        fill="#090909"/>
+
+  <rect width="1280"
+        height="440"
+        rx="20"
+        fill="url(#grid)"/>
+
+  <ellipse cx="1100"
+           cy="220"
+           rx="400"
+           ry="300"
+           fill="url(#ambient)"/>
+
+  <g transform="translate(76 90)"
+     fill="none"
+     stroke="#BAFC66"
+     stroke-width="7"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M0 0L38 74L76 0"/>
+    <path d="M21 0L38 33L55 0"/>
+
+  </g>
+
+  <text x="180"
+        y="151"
+        fill="#FFFFFF"
+        font-family="Arial,sans-serif"
+        font-size="76"
+        font-weight="700"
+        letter-spacing="9">
+    VECTRIX
+  </text>
+
+  <text x="76"
+        y="225"
+        fill="#BAFC66"
+        font-family="monospace"
+        font-size="15"
+        letter-spacing="4">
+    INTERFACE ENGINEERING LIBRARY
+  </text>
+
+  <text x="76"
+        y="267"
+        fill="#999999"
+        font-family="Arial,sans-serif"
+        font-size="22">
+    Designed with precision. Built for developers.
+  </text>
+
+  <path d="M76 315H1204"
+        stroke="#292929"/>
+
+  <g font-family="monospace"
+     font-size="14"
+     fill="#999999">
+
+    <text x="76" y="365">HTML / CSS / JAVASCRIPT / SVG</text>
+
+    <text x="1204"
+          y="365"
+          text-anchor="end"
+          fill="#BAFC66">
+      FOUNDATION / V1
+    </text>
+
+  </g>
+
+  <g transform="translate(1040 95)"
+     fill="none"
+     stroke="#BAFC66"
+     stroke-width="1"
+     opacity=".24">
+
+    <path d="M0 0L75 140L150 0Z"/>
+    <path d="M20 0L75 105L130 0Z"/>
+    <path d="M40 0L75 70L110 0Z"/>
+
+    <circle cx="75" cy="140" r="5"/>
+    <circle cx="75" cy="105" r="4"/>
+    <circle cx="75" cy="70" r="3"/>
+
+  </g>
+
+</svg>
