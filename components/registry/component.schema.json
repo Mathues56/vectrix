@@ -1,0 +1,308 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UI Component Lab Manifest V1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]{3}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "kind": {
+      "enum": [
+        "primitive",
+        "composite",
+        "engine"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "type": "object",
+      "properties": {
+        "dashboard": {
+          "type": "string",
+          "pattern": "^[0-9]{3}$"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selector": {
+          "type": "string",
+          "minLength": 1
+        },
+        "functions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "dashboard",
+        "version",
+        "commit",
+        "path",
+        "selector",
+        "functions"
+      ],
+      "additionalProperties": false
+    },
+    "entry": {
+      "type": "object",
+      "properties": {
+        "html": {
+          "const": "index.html"
+        },
+        "css": {
+          "const": "styles.css"
+        },
+        "javascript": {
+          "const": "script.js"
+        }
+      },
+      "required": [
+        "html",
+        "css",
+        "javascript"
+      ],
+      "additionalProperties": false
+    },
+    "dependencies": {
+      "type": "object",
+      "properties": {
+        "libraries": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "fonts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "browserAPIs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "libraries",
+        "fonts",
+        "browserAPIs"
+      ],
+      "additionalProperties": false
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "states": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "responsive": {
+      "type": "object",
+      "properties": {
+        "desktop": {
+          "type": "object",
+          "properties": {
+            "viewport": {
+              "type": "integer",
+              "minimum": 320
+            }
+          },
+          "required": [
+            "viewport"
+          ],
+          "additionalProperties": false
+        },
+        "mobile": {
+          "type": "object",
+          "properties": {
+            "viewport": {
+              "type": "integer",
+              "minimum": 320
+            }
+          },
+          "required": [
+            "viewport"
+          ],
+          "additionalProperties": false
+        },
+        "breakpoint": {
+          "type": "integer",
+          "minimum": 320
+        }
+      },
+      "required": [
+        "desktop",
+        "mobile",
+        "breakpoint"
+      ],
+      "additionalProperties": false
+    },
+    "motion": {
+      "type": "object",
+      "properties": {
+        "keyframes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "reducedMotion": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "keyframes",
+        "reducedMotion"
+      ],
+      "additionalProperties": false
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "staticReview": {
+          "type": "boolean"
+        },
+        "browserTested": {
+          "type": "boolean"
+        },
+        "visualParity": {
+          "type": "boolean"
+        },
+        "approved": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "staticReview",
+        "browserTested",
+        "visualParity",
+        "approved"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "enum": [
+        "extracted",
+        "validated",
+        "approved"
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "version",
+    "kind",
+    "category",
+    "origin",
+    "entry",
+    "dependencies",
+    "variants",
+    "states",
+    "responsive",
+    "motion",
+    "validation",
+    "status"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "validated",
+              "approved"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "validation": {
+            "properties": {
+              "staticReview": {
+                "const": true
+              },
+              "browserTested": {
+                "const": true
+              },
+              "visualParity": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "validation": {
+            "properties": {
+              "approved": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
