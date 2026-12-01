@@ -1,0 +1,3 @@
+# Portfolio Health
+
+Source: [Dashboard 001 V2](https://github.com/matheusguilhermes20026-tech/ui-component-lab/tree/b2044b955a9fb8a71fe871374f586d1b9567f0cc/dashboards/001-financial-intelligence/). Source card markup, ring geometry, score formulas, detail toggle and animations retained. Open index.html via a static HTTP server. Preview-only theme and sample-period selectors are adapters, not original card UI. Desktop centered 400px card; mobile independent stacked controls, 44px targets and source-derived 255px card height. Data fictional; score is not financial advice. Optional Manrope. No external JS. Browser, visual parity and accessibility tests pending; extracted is not approved. Original dashboard untouched.

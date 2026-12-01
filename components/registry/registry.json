@@ -1,5 +1,12 @@
 {
   "schemaVersion": 1,
   "sourceCommit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
-  "components": []
+  "components": [
+    {
+      "id": "001-portfolio-health",
+      "name": "Portfolio Health",
+      "manifest": "001-portfolio-health/component.json",
+      "status": "extracted"
+    }
+  ]
 }
