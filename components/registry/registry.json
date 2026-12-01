@@ -1867,6 +1867,36 @@
       "name": "Card Expand Control",
       "manifest": "012-card-expand-control/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "012-financial-kpi-grid",
+      "name": "Financial KPI Grid",
+      "manifest": "012-financial-kpi-grid/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-net-worth-kpi",
+      "name": "Net Worth KPI",
+      "manifest": "012-net-worth-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-income-kpi",
+      "name": "Income KPI",
+      "manifest": "012-income-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-expenses-kpi",
+      "name": "Expenses KPI",
+      "manifest": "012-expenses-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-savings-rate-kpi",
+      "name": "Savings Rate KPI",
+      "manifest": "012-savings-rate-kpi/component.json",
+      "status": "extracted"
     }
   ]
 }
