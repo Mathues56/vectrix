@@ -49,6 +49,18 @@
       "name": "Asset Status Tags",
       "manifest": "001-asset-status-tags/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-income-breakdown",
+      "name": "Income Breakdown",
+      "manifest": "001-income-breakdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "001-performance-badge",
+      "name": "Performance Badge",
+      "manifest": "001-performance-badge/component.json",
+      "status": "extracted"
     }
   ]
 }
