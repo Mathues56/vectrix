@@ -1483,6 +1483,36 @@
       "name": "Session Duration KPI",
       "manifest": "010-session-duration-kpi/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "010-trial-paid-kpi",
+      "name": "Trial to Paid KPI",
+      "manifest": "010-trial-paid-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-ember-trend-chart",
+      "name": "Ember Trend Chart",
+      "manifest": "010-ember-trend-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-trend-tooltip",
+      "name": "Trend Tooltip",
+      "manifest": "010-trend-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-interval-selector",
+      "name": "Interval Selector",
+      "manifest": "010-interval-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-retention-cohort-grid",
+      "name": "Retention Cohort Grid",
+      "manifest": "010-retention-cohort-grid/component.json",
+      "status": "extracted"
     }
   ]
 }
