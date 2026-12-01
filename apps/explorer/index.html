@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vectrix — Component Explorer</title>
+  <meta name="description" content="Explore the Vectrix interface engineering library.">
+  <link rel="icon" href="../../branding/icons/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="./">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M5 7L32 57L59 7M20 7L32 30L44 7"
+        fill="none" stroke="currentColor"
+        stroke-width="5" stroke-linecap="round"
+        stroke-linejoin="round"/>
+    </svg>
+    <span>VECTRIX</span>
+  </a>
+
+  <div class="top-actions">
+    <button id="theme-toggle" aria-label="Toggle theme">
+      <span data-icon="sun"></span>
+    </button>
+    <a href="https://github.com/Mathues56/vectrix"
+       target="_blank" rel="noopener noreferrer">
+      <span data-icon="github"></span>
+      <span class="github-label">GitHub</span>
+    </a>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="sidebar-label">WORKSPACE</div>
+
+    <nav id="library-navigation" aria-label="Library">
+      <button data-type="component" class="active">
+        <span data-icon="layers"></span>
+        Components
+        <small id="component-count"></small>
+      </button>
+      <button data-type="dashboard">
+        <span data-icon="dashboard"></span>
+        Dashboards
+        <small id="dashboard-count"></small>
+      </button>
+      <button data-type="collection">
+        <span data-icon="grid"></span>
+        Collections
+        <small id="collection-count"></small>
+      </button>
+    </nav>
+
+    <div class="sidebar-label category-label">CATEGORIES</div>
+
+    <nav id="categories" aria-label="Categories"></nav>
+
+    <footer class="sidebar-footer">
+      <span class="status-dot"></span>
+      Development build
+    </footer>
+  </aside>
+
+  <main class="workspace">
+
+    <section class="page-heading">
+      <div class="eyebrow">VECTRIX / LIBRARY</div>
+      <h1 id="page-title">Components</h1>
+      <p id="page-description">
+        Explore reusable interfaces and interactive visual systems.
+      </p>
+    </section>
+
+    <div class="toolbar">
+      <label class="search">
+        <span data-icon="search"></span>
+        <input id="search"
+          placeholder="Search the library..."
+          aria-label="Search library">
+        <kbd>/</kbd>
+      </label>
+
+      <select id="sort" aria-label="Sort components">
+        <option value="default">Default order</option>
+        <option value="name">Name A-Z</option>
+        <option value="reverse">Name Z-A</option>
+      </select>
+
+      <select id="mobile-category" aria-label="Filter category">
+        <option value="all">All categories</option>
+      </select>
+    </div>
+
+    <div class="results-meta">
+      <span id="result-count" role="status"></span>
+      <span>Registry V1</span>
+    </div>
+
+    <div class="component-grid" id="component-grid"></div>
+
+    <div class="empty-state" id="empty" hidden>
+      <span data-icon="search"></span>
+      <h2>No components found</h2>
+      <p>Try another search or category.</p>
+      <button id="clear-filters">Clear filters</button>
+    </div>
+
+    <button id="load-more" hidden>Load more</button>
+
+    <footer class="workspace-footer">
+      VECTRIX / INTERFACE ENGINEERING
+      <span>Development edition</span>
+    </footer>
+
+  </main>
+</div>
+
+<dialog class="detail" id="detail" aria-labelledby="detail-title">
+
+  <header class="detail-header">
+    <div>
+      <div class="eyebrow" id="detail-category"></div>
+      <h2 id="detail-title"></h2>
+      <p id="detail-id"></p>
+    </div>
+
+    <button id="close-detail" aria-label="Close component">
+      <span data-icon="close"></span>
+    </button>
+  </header>
+
+  <div class="detail-toolbar">
+    <div id="detail-tabs" class="tabs">
+      <button data-tab="preview" class="active">Preview</button>
+      <button data-tab="html">HTML</button>
+      <button data-tab="css">CSS</button>
+      <button data-tab="javascript">JavaScript</button>
+    </div>
+
+    <button id="copy-code" hidden>
+      <span data-icon="copy"></span>
+      Copy
+    </button>
+  </div>
+
+  <section id="preview-panel">
+    <div class="preview-tools">
+      <div class="tabs" id="viewport-tabs">
+        <button data-width="100%" class="active">
+          <span data-icon="monitor"></span>
+          Desktop
+        </button>
+        <button data-width="390px">
+          <span data-icon="mobile"></span>
+          Mobile
+        </button>
+      </div>
+
+      <a id="open-preview" target="_blank"
+         rel="noopener noreferrer">
+        <span data-icon="external"></span>
+        Open preview
+      </a>
+    </div>
+
+    <div class="preview-stage">
+      <iframe id="live-preview"
+        title="Component preview"
+        sandbox="allow-scripts">
+      </iframe>
+    </div>
+  </section>
+
+  <section id="code-panel" hidden>
+    <pre><code id="source-code"></code></pre>
+  </section>
+
+  <footer class="detail-footer">
+    <span id="validation-status"></span>
+    <span>Source preview</span>
+  </footer>
+
+</dialog>
+
+<div id="toast" role="status" hidden></div>
+
+</body>
+</html>
