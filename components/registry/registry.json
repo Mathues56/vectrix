@@ -1789,6 +1789,30 @@
       "name": "Fundamentals Grid",
       "manifest": "011-fundamentals-grid/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "011-market-activity-table",
+      "name": "Market Activity Table",
+      "manifest": "011-market-activity-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-related-stock-watchlist",
+      "name": "Related Stock Watchlist",
+      "manifest": "011-related-stock-watchlist/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-trade-interface-preview",
+      "name": "Trade Interface Preview",
+      "manifest": "011-trade-interface-preview/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-analyst-rating-meter",
+      "name": "Analyst Rating Meter",
+      "manifest": "011-analyst-rating-meter/component.json",
+      "status": "extracted"
     }
   ]
 }
