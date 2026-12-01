@@ -85,6 +85,18 @@
       "name": "Refresh Control",
       "manifest": "001-refresh-control/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-chart-tooltip",
+      "name": "Chart Tooltip",
+      "manifest": "001-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "001-toast-feedback",
+      "name": "Toast Feedback",
+      "manifest": "001-toast-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
