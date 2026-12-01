@@ -1537,6 +1537,30 @@
       "name": "Product Health Gauge",
       "manifest": "010-product-health-gauge/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "010-ember-orbit-engine",
+      "name": "Ember Orbit Engine",
+      "manifest": "010-ember-orbit-engine/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-insight-actions",
+      "name": "Insight Actions",
+      "manifest": "010-insight-actions/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-live-activity-card",
+      "name": "Live Activity Card",
+      "manifest": "010-live-activity-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-country-distribution",
+      "name": "Country Distribution",
+      "manifest": "010-country-distribution/component.json",
+      "status": "extracted"
     }
   ]
 }
