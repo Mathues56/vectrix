@@ -1225,6 +1225,36 @@
       "name": "Scrollable Transaction List",
       "manifest": "018-scrollable-transaction-list/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "008-rail-navigation",
+      "name": "Rail Navigation",
+      "manifest": "008-rail-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-insights-sidebar",
+      "name": "Insights Sidebar",
+      "manifest": "008-insights-sidebar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-coaching-progress",
+      "name": "Coaching Progress",
+      "manifest": "008-coaching-progress/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-analytics-tabs",
+      "name": "Analytics Tabs",
+      "manifest": "008-analytics-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-kpi-grid",
+      "name": "KPI Grid",
+      "manifest": "008-kpi-grid/component.json",
+      "status": "extracted"
     }
   ]
 }

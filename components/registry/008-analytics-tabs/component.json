@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "008-analytics-tabs",
+  "name": "Analytics Tabs",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "navigation",
+  "origin": {
+    "dashboard": "008",
+    "version": "V2",
+    "commit": "e04ccdc599b10f961e5ad859e713268d69606cdc",
+    "path": "dashboards/008-clinical-intelligence/",
+    "selector": "#tabs",
+    "functions": [
+      "moveIndicators",
+      "openModule"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "ResizeObserver",
+      "Web Animations API"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "overview",
+    "module-preview"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "vertical-in",
+      "horizontal-in",
+      "draw-in",
+      "dialog-in",
+      "menu-in",
+      "ci-reflection",
+      "ci-core-breathe",
+      "ci-petal-breathe",
+      "ci-area-reveal",
+      "ci-point-reveal"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
