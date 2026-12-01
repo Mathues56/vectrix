@@ -1729,6 +1729,36 @@
       "name": "Toast Notification",
       "manifest": "019-toast-notification/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "011-liquid-chrome-background",
+      "name": "Liquid Chrome Background",
+      "manifest": "011-liquid-chrome-background/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-asset-rail",
+      "name": "Asset Rail",
+      "manifest": "011-asset-rail/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-asset-quote-header",
+      "name": "Asset Quote Header",
+      "manifest": "011-asset-quote-header/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-ohlc-candlestick-chart",
+      "name": "OHLC Candlestick Chart",
+      "manifest": "011-ohlc-candlestick-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-price-line-chart",
+      "name": "Price Line Chart",
+      "manifest": "011-price-line-chart/component.json",
+      "status": "extracted"
     }
   ]
 }
