@@ -277,6 +277,30 @@
       "name": "Resource Center",
       "manifest": "002-resource-center/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "002-scenario-dialog",
+      "name": "Scenario Dialog",
+      "manifest": "002-scenario-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-custom-dropdown",
+      "name": "Custom Dropdown",
+      "manifest": "002-custom-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-chart-legend-toggle",
+      "name": "Chart Legend Toggle",
+      "manifest": "002-chart-legend-toggle/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-period-selector",
+      "name": "Period Selector",
+      "manifest": "002-period-selector/component.json",
+      "status": "extracted"
     }
   ]
 }

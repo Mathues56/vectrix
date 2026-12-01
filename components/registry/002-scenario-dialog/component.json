@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "002-scenario-dialog",
+  "name": "Scenario Dialog",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "feedback",
+  "origin": {
+    "dashboard": "002",
+    "version": "V4",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/002-workflow-intelligence/",
+    "selector": "#workspace-dialog",
+    "functions": [
+      "openDialog",
+      "createScenario",
+      "showScenarios",
+      "toast"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "HTMLDialogElement",
+      "setTimeout"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [
+    "closed",
+    "create",
+    "empty-list",
+    "draft-list",
+    "submitted"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "wf-dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
