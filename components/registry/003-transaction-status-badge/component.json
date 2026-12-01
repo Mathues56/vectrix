@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "003-transaction-status-badge",
+  "name": "Transaction Status Badge",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "financial",
+  "origin": {
+    "dashboard": "003",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/003-payflow-financial-intelligence/",
+    "selector": ".pf-status",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark",
+    "received",
+    "sent",
+    "payment"
+  ],
+  "states": [
+    "static"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

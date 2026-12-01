@@ -475,6 +475,36 @@
       "name": "Recent Contacts",
       "manifest": "003-recent-contacts/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "003-contact-manager",
+      "name": "Contact Manager",
+      "manifest": "003-contact-manager/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-add-contact",
+      "name": "Add Contact",
+      "manifest": "003-add-contact/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-widget-manager",
+      "name": "Widget Manager",
+      "manifest": "003-widget-manager/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-transaction-data-table",
+      "name": "Transaction Data Table",
+      "manifest": "003-transaction-data-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-transaction-status-badge",
+      "name": "Transaction Status Badge",
+      "manifest": "003-transaction-status-badge/component.json",
+      "status": "extracted"
     }
   ]
 }
