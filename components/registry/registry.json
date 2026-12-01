@@ -97,6 +97,138 @@
       "name": "Toast Feedback",
       "manifest": "001-toast-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "015-brand-logo",
+      "name": "Brand Logo",
+      "manifest": "015-brand-logo/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-top-navigation",
+      "name": "Top Navigation",
+      "manifest": "015-top-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "015-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-theme-switcher",
+      "name": "Theme Switcher",
+      "manifest": "015-theme-switcher/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-profile-chip",
+      "name": "Profile Chip",
+      "manifest": "015-profile-chip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-header-actions",
+      "name": "Header Actions",
+      "manifest": "015-header-actions/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-total-balance-card",
+      "name": "Total Balance Card",
+      "manifest": "015-total-balance-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-currency-selector",
+      "name": "Currency Selector",
+      "manifest": "015-currency-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-transfer-request-buttons",
+      "name": "Transfer & Request Buttons",
+      "manifest": "015-transfer-request-buttons/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-wallet-carousel",
+      "name": "Wallet Carousel",
+      "manifest": "015-wallet-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-financial-metric-card",
+      "name": "Financial Metric Card",
+      "manifest": "015-financial-metric-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-gradient-metric-card",
+      "name": "Gradient Metric Card",
+      "manifest": "015-gradient-metric-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-profit-loss-chart",
+      "name": "Profit & Loss Chart",
+      "manifest": "015-profit-loss-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-spending-limit-progress",
+      "name": "Spending Limit Progress",
+      "manifest": "015-spending-limit-progress/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-premium-bank-card",
+      "name": "Premium Bank Card",
+      "manifest": "015-premium-bank-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-bank-card-carousel",
+      "name": "Bank Card Carousel",
+      "manifest": "015-bank-card-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-search-input",
+      "name": "Search Input",
+      "manifest": "015-search-input/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-filter-select",
+      "name": "Filter Select",
+      "manifest": "015-filter-select/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-activity-data-table",
+      "name": "Activity Data Table",
+      "manifest": "015-activity-data-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-status-indicator",
+      "name": "Status Indicator",
+      "manifest": "015-status-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-selection-checkbox",
+      "name": "Selection Checkbox",
+      "manifest": "015-selection-checkbox/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "015-toast-notification",
+      "name": "Toast Notification",
+      "manifest": "015-toast-notification/component.json",
+      "status": "extracted"
     }
   ]
 }

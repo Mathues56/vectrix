@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "015-bank-card-carousel",
+  "name": "Bank Card Carousel",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "dashboard": "015",
+    "version": "V2",
+    "commit": "2241ffde43f4661a2fdee120412d4a74889a5a2e",
+    "path": "dashboards/015-finexy-financial-intelligence/",
+    "selector": ".cards",
+    "functions": [
+      "icon",
+      "notify",
+      "syncCarousel",
+      "step",
+      "endDrag"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Arial",
+      "Helvetica"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Pointer Events",
+      "CSS Scroll Snap",
+      "matchMedia"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "drag",
+    "scroll",
+    "keyboard",
+    "previous",
+    "next"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

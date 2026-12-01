@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "015-wallet-carousel",
+  "name": "Wallet Carousel",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "dashboard": "015",
+    "version": "V2",
+    "commit": "2241ffde43f4661a2fdee120412d4a74889a5a2e",
+    "path": "dashboards/015-finexy-financial-intelligence/",
+    "selector": ".wallets",
+    "functions": [
+      "icon",
+      "notify"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Arial",
+      "Helvetica"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "active",
+    "inactive",
+    "scroll"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

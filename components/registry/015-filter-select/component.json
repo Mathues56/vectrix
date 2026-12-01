@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "015-filter-select",
+  "name": "Filter Select",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "015",
+    "version": "V2",
+    "commit": "2241ffde43f4661a2fdee120412d4a74889a5a2e",
+    "path": "dashboards/015-finexy-financial-intelligence/",
+    "selector": "#filter",
+    "functions": [
+      "icon",
+      "notify",
+      "updateSelection",
+      "filterRows"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Arial",
+      "Helvetica"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "all",
+    "completed",
+    "pending",
+    "in-progress"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
