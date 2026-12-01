@@ -1561,6 +1561,30 @@
       "name": "Country Distribution",
       "manifest": "010-country-distribution/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "010-ai-signal-list",
+      "name": "AI Signal List",
+      "manifest": "010-ai-signal-list/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-multi-filter-system",
+      "name": "Multi Filter System",
+      "manifest": "010-multi-filter-system/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-command-palette",
+      "name": "Command Palette",
+      "manifest": "010-command-palette/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-report-motion-feedback",
+      "name": "Report, Motion & Feedback",
+      "manifest": "010-report-motion-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
