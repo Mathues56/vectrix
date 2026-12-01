@@ -61,6 +61,18 @@
       "name": "Performance Badge",
       "manifest": "001-performance-badge/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-custom-dropdown",
+      "name": "Custom Dropdown",
+      "manifest": "001-custom-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "001-balance-privacy",
+      "name": "Balance Privacy",
+      "manifest": "001-balance-privacy/component.json",
+      "status": "extracted"
     }
   ]
 }
