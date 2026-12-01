@@ -1315,6 +1315,36 @@
       "name": "Hexagonal Conversion Funnel",
       "manifest": "008-hexagonal-conversion-funnel/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "008-period-dropdown",
+      "name": "Period Dropdown",
+      "manifest": "008-period-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-filter-dialog",
+      "name": "Filter Dialog",
+      "manifest": "008-filter-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-command-palette",
+      "name": "Command Palette",
+      "manifest": "008-command-palette/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-report-export-share",
+      "name": "Report Export & Share",
+      "manifest": "008-report-export-share/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-motion-dialog-feedback",
+      "name": "Motion, Dialog & Feedback",
+      "manifest": "008-motion-dialog-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
