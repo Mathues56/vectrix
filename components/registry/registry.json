@@ -1837,6 +1837,36 @@
       "name": "Motion Refresh & Replay",
       "manifest": "011-motion-refresh-replay/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "012-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "012-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-mobile-navigation",
+      "name": "Mobile Navigation",
+      "manifest": "012-mobile-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-iridescent-card-stack",
+      "name": "Iridescent Card Stack",
+      "manifest": "012-iridescent-card-stack/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-card-pointer-tilt",
+      "name": "Card Pointer Tilt",
+      "manifest": "012-card-pointer-tilt/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-card-expand-control",
+      "name": "Card Expand Control",
+      "manifest": "012-card-expand-control/component.json",
+      "status": "extracted"
     }
   ]
 }
