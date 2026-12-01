@@ -19,6 +19,12 @@
       "name": "Performance Deviation",
       "manifest": "001-performance-deviation/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-asset-performance",
+      "name": "Asset Performance",
+      "manifest": "001-asset-performance/component.json",
+      "status": "extracted"
     }
   ]
 }
