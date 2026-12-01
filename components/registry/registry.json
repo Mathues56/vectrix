@@ -445,6 +445,36 @@
       "name": "Compare Button",
       "manifest": "016-compare-button/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "003-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "003-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-profile-progress",
+      "name": "Profile Progress",
+      "manifest": "003-profile-progress/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-balance-card",
+      "name": "Balance Card",
+      "manifest": "003-balance-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-currency-selector",
+      "name": "Currency Selector",
+      "manifest": "003-currency-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-recent-contacts",
+      "name": "Recent Contacts",
+      "manifest": "003-recent-contacts/component.json",
+      "status": "extracted"
     }
   ]
 }
