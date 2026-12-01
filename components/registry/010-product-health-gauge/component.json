@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "010-product-health-gauge",
+  "name": "Product Health Gauge",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "010",
+    "version": "V1",
+    "commit": "27f7b42f6a88cde5fef6d11463b37a11b546ee50",
+    "path": "dashboards/010-kairo-product-intelligence/",
+    "selector": "#health-svg",
+    "functions": [
+      "renderHealth",
+      "animateNumber"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "ResizeObserver",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "counting",
+    "settled",
+    "detail"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "ka-enter",
+      "ka-draw",
+      "ka-fade",
+      "ka-grow",
+      "ka-rise",
+      "ka-cell",
+      "ka-pulse",
+      "ka-menu",
+      "ka-dialog"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

@@ -1513,6 +1513,30 @@
       "name": "Retention Cohort Grid",
       "manifest": "010-retention-cohort-grid/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "010-retention-readout",
+      "name": "Retention Readout",
+      "manifest": "010-retention-readout/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-activation-funnel",
+      "name": "Activation Funnel",
+      "manifest": "010-activation-funnel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-traffic-donut",
+      "name": "Traffic Donut",
+      "manifest": "010-traffic-donut/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "010-product-health-gauge",
+      "name": "Product Health Gauge",
+      "manifest": "010-product-health-gauge/component.json",
+      "status": "extracted"
     }
   ]
 }
