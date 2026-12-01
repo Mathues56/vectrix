@@ -2083,6 +2083,30 @@
       "name": "Quick Transfer Preview",
       "manifest": "013-quick-transfer-preview/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "013-command-search",
+      "name": "Command Search",
+      "manifest": "013-command-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-workspace-summary-dialog",
+      "name": "Workspace Summary Dialog",
+      "manifest": "013-workspace-summary-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-csv-export",
+      "name": "CSV Export",
+      "manifest": "013-csv-export/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-motion-replay-feedback",
+      "name": "Motion Replay & Feedback",
+      "manifest": "013-motion-replay-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }
