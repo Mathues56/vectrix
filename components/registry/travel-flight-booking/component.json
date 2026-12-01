@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-flight-booking",
+  "name": "Flight Booking Form",
+  "version": "2.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "collection": "travel-amber-edition",
+    "version": "V2",
+    "path": "collections/travel-amber-edition/",
+    "selector": ".booking"
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "states": [
+    "one way",
+    "round trip",
+    "multi-city preview"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

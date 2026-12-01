@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-flight-ticket",
+  "name": "Flight Ticket Card",
+  "version": "2.0.0",
+  "kind": "composite",
+  "category": "data",
+  "origin": {
+    "collection": "travel-amber-edition",
+    "version": "V2",
+    "path": "collections/travel-amber-edition/",
+    "selector": ".flight-ticket"
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "states": [
+    "hover"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

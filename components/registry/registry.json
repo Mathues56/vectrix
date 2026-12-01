@@ -2431,6 +2431,72 @@
       "name": "Toast Feedback",
       "manifest": "014-toast-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "travel-baggage-card",
+      "name": "Baggage Card",
+      "manifest": "travel-baggage-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-weather-widget",
+      "name": "Weather Widget",
+      "manifest": "travel-weather-widget/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-route-card",
+      "name": "Interactive Route Card",
+      "manifest": "travel-route-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-flight-booking",
+      "name": "Flight Booking Form",
+      "manifest": "travel-flight-booking/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-team-invitation",
+      "name": "Team Invitation Card",
+      "manifest": "travel-team-invitation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-search-bar",
+      "name": "Compact Search Bar",
+      "manifest": "travel-search-bar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-flight-ticket",
+      "name": "Flight Ticket Card",
+      "manifest": "travel-flight-ticket/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-boarding-pass",
+      "name": "Digital Boarding Pass",
+      "manifest": "travel-boarding-pass/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-horizontal-calendar",
+      "name": "Horizontal Calendar",
+      "manifest": "travel-horizontal-calendar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-dual-bar-chart",
+      "name": "Dual Bar Chart",
+      "manifest": "travel-dual-bar-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "travel-review-card",
+      "name": "Review Card",
+      "manifest": "travel-review-card/component.json",
+      "status": "extracted"
     }
   ]
 }

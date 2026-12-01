@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-baggage-card",
+  "name": "Baggage Card",
+  "version": "2.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "collection": "travel-amber-edition",
+    "version": "V2",
+    "path": "collections/travel-amber-edition/",
+    "selector": ".baggage"
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "states": [
+    "add",
+    "remove",
+    "limit"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

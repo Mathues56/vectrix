@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-route-card",
+  "name": "Interactive Route Card",
+  "version": "2.0.0",
+  "kind": "composite",
+  "category": "illustration",
+  "origin": {
+    "collection": "travel-amber-edition",
+    "version": "V2",
+    "path": "collections/travel-amber-edition/",
+    "selector": ".route"
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "states": [
+    "replay"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

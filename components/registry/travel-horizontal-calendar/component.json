@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-horizontal-calendar",
+  "name": "Horizontal Calendar",
+  "version": "2.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "collection": "travel-amber-edition",
+    "version": "V2",
+    "path": "collections/travel-amber-edition/",
+    "selector": ".calendar"
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "states": [
+    "selected",
+    "week navigation"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
