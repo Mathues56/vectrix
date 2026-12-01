@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "004-custom-period-filter",
+  "name": "Custom Period Filter",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "004",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/004-ember-finance/",
+    "selector": ".dropdown",
+    "functions": [
+      "toggleMenu",
+      "closeMenu"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Intl.NumberFormat",
+      "CustomEvent"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark",
+    "1-day",
+    "7-day",
+    "15-day",
+    "30-day"
+  ],
+  "states": [
+    "closed",
+    "open",
+    "selected",
+    "keyboard-focused"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "appear"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

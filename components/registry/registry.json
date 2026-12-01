@@ -595,6 +595,36 @@
       "name": "Financial Action Dialog",
       "manifest": "004-financial-action-dialog/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "004-dense-expense-bar-chart",
+      "name": "Dense Expense Bar Chart",
+      "manifest": "004-dense-expense-bar-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-category-expense-card",
+      "name": "Category Expense Card",
+      "manifest": "004-category-expense-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-recent-transactions",
+      "name": "Recent Transactions",
+      "manifest": "004-recent-transactions/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-investment-performance",
+      "name": "Investment Performance",
+      "manifest": "004-investment-performance/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "004-custom-period-filter",
+      "name": "Custom Period Filter",
+      "manifest": "004-custom-period-filter/component.json",
+      "status": "extracted"
     }
   ]
 }
