@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "017-notification-counter",
+  "name": "Notification Counter",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "feedback",
+  "origin": {
+    "dashboard": "017",
+    "version": "V2",
+    "commit": "2b905ebb8c677029d4c6e5a821935e31e6f7b2d5",
+    "path": "dashboards/017-onpay-financial-intelligence/",
+    "selector": ".count",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "light"
+  ],
+  "states": [
+    "unread"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

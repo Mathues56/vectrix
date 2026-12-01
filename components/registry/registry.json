@@ -733,6 +733,150 @@
       "name": "Motion Controls & Feedback",
       "manifest": "005-motion-controls-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "017-brand-logo",
+      "name": "Brand Logo",
+      "manifest": "017-brand-logo/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-global-search",
+      "name": "Global Search",
+      "manifest": "017-global-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-language-dropdown",
+      "name": "Language Dropdown",
+      "manifest": "017-language-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-notification-indicator",
+      "name": "Notification Indicator",
+      "manifest": "017-notification-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-profile-avatar",
+      "name": "Profile Avatar",
+      "manifest": "017-profile-avatar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "017-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-oval-active-indicator",
+      "name": "Oval Active Indicator",
+      "manifest": "017-oval-active-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-notification-counter",
+      "name": "Notification Counter",
+      "manifest": "017-notification-counter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-premium-geometric-bank-card",
+      "name": "Premium Geometric Bank Card",
+      "manifest": "017-premium-geometric-bank-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-metallic-card-chip",
+      "name": "Metallic Card Chip",
+      "manifest": "017-metallic-card-chip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-bank-card-carousel",
+      "name": "Bank Card Carousel",
+      "manifest": "017-bank-card-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-carousel-pagination",
+      "name": "Carousel Pagination",
+      "manifest": "017-carousel-pagination/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-upcoming-payment-card",
+      "name": "Upcoming Payment Card",
+      "manifest": "017-upcoming-payment-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-transaction-list",
+      "name": "Transaction List",
+      "manifest": "017-transaction-list/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-transaction-row",
+      "name": "Transaction Row",
+      "manifest": "017-transaction-row/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-custom-sort-dropdown",
+      "name": "Custom Sort Dropdown",
+      "manifest": "017-custom-sort-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-spending-summary",
+      "name": "Spending Summary",
+      "manifest": "017-spending-summary/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-smooth-spending-chart",
+      "name": "Smooth Spending Chart",
+      "manifest": "017-smooth-spending-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-interactive-chart-tooltip",
+      "name": "Interactive Chart Tooltip",
+      "manifest": "017-interactive-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-period-dropdown",
+      "name": "Period Dropdown",
+      "manifest": "017-period-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-available-balance-card",
+      "name": "Available Balance Card",
+      "manifest": "017-available-balance-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-card-network-indicator",
+      "name": "Card Network Indicator",
+      "manifest": "017-card-network-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-transaction-detail-dialog",
+      "name": "Transaction Detail Dialog",
+      "manifest": "017-transaction-detail-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "017-toast-notification",
+      "name": "Toast Notification",
+      "manifest": "017-toast-notification/component.json",
+      "status": "extracted"
     }
   ]
 }
