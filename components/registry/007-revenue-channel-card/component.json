@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "007-revenue-channel-card",
+  "name": "Revenue Channel Card",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "007",
+    "version": "V1",
+    "commit": "52b0c3f7a9b687e4d2883970a81f75cde127321c",
+    "path": "dashboards/007-pulse-commerce-intelligence/",
+    "selector": ".pl-channel-card",
+    "functions": [
+      "getChannels",
+      "renderChannels",
+      "allocate"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "7-day",
+    "15-day",
+    "30-day"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "selected",
+    "detail"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "segment-in",
+      "row-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

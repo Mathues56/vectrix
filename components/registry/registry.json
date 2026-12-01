@@ -1021,6 +1021,36 @@
       "name": "Revenue Trend Chart",
       "manifest": "007-revenue-trend-chart/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "007-revenue-channel-card",
+      "name": "Revenue Channel Card",
+      "manifest": "007-revenue-channel-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-channel-segment-track",
+      "name": "Channel Segment Track",
+      "manifest": "007-channel-segment-track/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-channel-legend-list",
+      "name": "Channel Legend List",
+      "manifest": "007-channel-legend-list/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-period-dropdown",
+      "name": "Period Dropdown",
+      "manifest": "007-period-dropdown/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "007-comparison-switch",
+      "name": "Comparison Switch",
+      "manifest": "007-comparison-switch/component.json",
+      "status": "extracted"
     }
   ]
 }
