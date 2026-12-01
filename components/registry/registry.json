@@ -2059,6 +2059,30 @@
       "name": "Transaction Filters",
       "manifest": "013-transaction-filters/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "013-emerald-carbon-card",
+      "name": "Emerald Carbon Card",
+      "manifest": "013-emerald-carbon-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-card-pointer-tilt",
+      "name": "Card Pointer Tilt",
+      "manifest": "013-card-pointer-tilt/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-contact-selector",
+      "name": "Contact Selector",
+      "manifest": "013-contact-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-quick-transfer-preview",
+      "name": "Quick Transfer Preview",
+      "manifest": "013-quick-transfer-preview/component.json",
+      "status": "extracted"
     }
   ]
 }
