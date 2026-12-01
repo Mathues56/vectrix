@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "014-year-filter",
+  "name": "Year Filter",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "014",
+    "version": "V1",
+    "commit": "5a19347d8912f608607b37566eacb8a9bc201cc6",
+    "path": "dashboards/014-noventra-financial-intelligence/",
+    "selector": "#year-filter",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope",
+      "IBM Plex Mono"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "requestAnimationFrame"
+    ]
+  },
+  "variants": [
+    "light"
+  ],
+  "states": [
+    "This Year",
+    "Last Year"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

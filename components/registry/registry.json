@@ -2287,6 +2287,150 @@
       "name": "Toast Notification",
       "manifest": "020-toast-notification/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "014-brand-logo",
+      "name": "Brand Logo",
+      "manifest": "014-brand-logo/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "014-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-sliding-navigation-indicator",
+      "name": "Sliding Navigation Indicator",
+      "manifest": "014-sliding-navigation-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-mobile-bottom-navigation",
+      "name": "Mobile Bottom Navigation",
+      "manifest": "014-mobile-bottom-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-upgrade-card",
+      "name": "Upgrade Card",
+      "manifest": "014-upgrade-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-command-search",
+      "name": "Command Search",
+      "manifest": "014-command-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-notification-indicator",
+      "name": "Notification Indicator",
+      "manifest": "014-notification-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-profile-chip",
+      "name": "Profile Chip",
+      "manifest": "014-profile-chip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-precision-metric-card",
+      "name": "Precision Metric Card",
+      "manifest": "014-precision-metric-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-numeric-motion",
+      "name": "Numeric Motion",
+      "manifest": "014-numeric-motion/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-metric-change-indicator",
+      "name": "Metric Change Indicator",
+      "manifest": "014-metric-change-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-dual-precision-chart",
+      "name": "Dual Precision Chart",
+      "manifest": "014-dual-precision-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-chart-contextual-tooltip",
+      "name": "Chart Contextual Tooltip",
+      "manifest": "014-chart-contextual-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-year-filter",
+      "name": "Year Filter",
+      "manifest": "014-year-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-lime-arc-engine",
+      "name": "Lime Arc Engine",
+      "manifest": "014-lime-arc-engine/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-spending-category-selector",
+      "name": "Spending Category Selector",
+      "manifest": "014-spending-category-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-month-filter",
+      "name": "Month Filter",
+      "manifest": "014-month-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-multi-currency-wallet-grid",
+      "name": "Multi-Currency Wallet Grid",
+      "manifest": "014-multi-currency-wallet-grid/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-vector-currency-flag",
+      "name": "Vector Currency Flag",
+      "manifest": "014-vector-currency-flag/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-wallet-status",
+      "name": "Wallet Status",
+      "manifest": "014-wallet-status/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-transaction-data-table",
+      "name": "Transaction Data Table",
+      "manifest": "014-transaction-data-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-csv-export",
+      "name": "CSV Export",
+      "manifest": "014-csv-export/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-detail-dialog",
+      "name": "Detail Dialog",
+      "manifest": "014-detail-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "014-toast-feedback",
+      "name": "Toast Feedback",
+      "manifest": "014-toast-feedback/component.json",
+      "status": "extracted"
     }
   ]
 }

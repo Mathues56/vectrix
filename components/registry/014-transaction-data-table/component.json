@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "014-transaction-data-table",
+  "name": "Transaction Data Table",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "data",
+  "origin": {
+    "dashboard": "014",
+    "version": "V1",
+    "commit": "5a19347d8912f608607b37566eacb8a9bc201cc6",
+    "path": "dashboards/014-noventra-financial-intelligence/",
+    "selector": ".transaction-table",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope",
+      "IBM Plex Mono"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "requestAnimationFrame"
+    ]
+  },
+  "variants": [
+    "light"
+  ],
+  "states": [
+    "expanded",
+    "collapsed"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    }
+  },
+  "motion": {
+    "keyframes": [],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
