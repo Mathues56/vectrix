@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "006-map-zoom-controls",
+  "name": "Map Zoom Controls",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "geospatial",
+  "origin": {
+    "dashboard": "006",
+    "version": "V2",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/006-quantix-spatial-intelligence/",
+    "selector": ".map-controls",
+    "functions": [
+      "zoomBy",
+      "renderMap"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [
+      "D3 v7",
+      "TopoJSON Client v3",
+      "World Atlas v2"
+    ],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "Fetch API"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "default",
+    "zoomed",
+    "reset"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "marker-enter"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

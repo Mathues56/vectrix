@@ -877,6 +877,36 @@
       "name": "Toast Notification",
       "manifest": "017-toast-notification/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "006-geographic-supplier-map",
+      "name": "Geographic Supplier Map",
+      "manifest": "006-geographic-supplier-map/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-map-marker-tooltip",
+      "name": "Map Marker Tooltip",
+      "manifest": "006-map-marker-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-map-zoom-controls",
+      "name": "Map Zoom Controls",
+      "manifest": "006-map-zoom-controls/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-capsule-navigation",
+      "name": "Capsule Navigation",
+      "manifest": "006-capsule-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "006-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "006-sidebar-navigation/component.json",
+      "status": "extracted"
     }
   ]
 }
