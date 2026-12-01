@@ -1927,6 +1927,36 @@
       "name": "Savings Bar Selection",
       "manifest": "012-savings-bar-selection/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "012-signature-intelligence-orb",
+      "name": "Signature Intelligence Orb",
+      "manifest": "012-signature-intelligence-orb/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-insight-carousel",
+      "name": "Insight Carousel",
+      "manifest": "012-insight-carousel/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-insight-question-form",
+      "name": "Insight Question Form",
+      "manifest": "012-insight-question-form/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-reporting-period",
+      "name": "Reporting Period",
+      "manifest": "012-reporting-period/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "012-living-aurora-background",
+      "name": "Living Aurora Background",
+      "manifest": "012-living-aurora-background/component.json",
+      "status": "extracted"
     }
   ]
 }

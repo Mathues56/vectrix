@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "012-insight-question-form",
+  "name": "Insight Question Form",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "012",
+    "version": "V3",
+    "commit": "7081564aec94e46e21d95132405f82cdf4edcc7b",
+    "path": "dashboards/012-aurevia-financial-intelligence/",
+    "selector": "#ask",
+    "functions": [
+      "selectInsight",
+      "resizeCanvas",
+      "paint",
+      "loop",
+      "syncMotion"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "DOMPoint",
+      "Blob",
+      "URL.createObjectURL",
+      "CanvasRenderingContext2D",
+      "ResizeObserver",
+      "Web Animations API"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "running",
+    "paused",
+    "reduced-motion",
+    "insight-selected"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "enter",
+      "rise",
+      "grow",
+      "aurora",
+      "draw"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

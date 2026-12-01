@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "012-reporting-period",
+  "name": "Reporting Period",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "012",
+    "version": "V3",
+    "commit": "7081564aec94e46e21d95132405f82cdf4edcc7b",
+    "path": "dashboards/012-aurevia-financial-intelligence/",
+    "selector": "#period",
+    "functions": [
+      "reporting",
+      "renderMetrics",
+      "renderChart"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "DOMPoint",
+      "Blob",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "this-month",
+    "last-month",
+    "this-quarter"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "enter",
+      "rise",
+      "grow",
+      "aurora",
+      "draw"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
