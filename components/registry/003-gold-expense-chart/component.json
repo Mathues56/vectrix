@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "003-gold-expense-chart",
+  "name": "Gold Expense Chart",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "003",
+    "version": "V1",
+    "commit": "b2044b955a9fb8a71fe871374f586d1b9567f0cc",
+    "path": "dashboards/003-payflow-financial-intelligence/",
+    "selector": "#expenses-chart",
+    "functions": [
+      "animateNumber",
+      "renderChart",
+      "detail",
+      "openDialog"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "HTMLDialogElement",
+      "Intl.NumberFormat",
+      "requestAnimationFrame",
+      "setTimeout"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "month-detail"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 680
+  },
+  "motion": {
+    "keyframes": [
+      "reveal",
+      "bar-in",
+      "dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

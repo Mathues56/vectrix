@@ -505,6 +505,36 @@
       "name": "Transaction Status Badge",
       "manifest": "003-transaction-status-badge/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "003-transaction-search",
+      "name": "Transaction Search",
+      "manifest": "003-transaction-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-transaction-filters",
+      "name": "Transaction Filters",
+      "manifest": "003-transaction-filters/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-table-sorting",
+      "name": "Table Sorting",
+      "manifest": "003-table-sorting/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-gold-expense-chart",
+      "name": "Gold Expense Chart",
+      "manifest": "003-gold-expense-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "003-silver-income-chart",
+      "name": "Silver Income Chart",
+      "manifest": "003-silver-income-chart/component.json",
+      "status": "extracted"
     }
   ]
 }
