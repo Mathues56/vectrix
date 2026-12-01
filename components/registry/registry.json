@@ -1813,6 +1813,30 @@
       "name": "Analyst Rating Meter",
       "manifest": "011-analyst-rating-meter/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "011-command-search",
+      "name": "Command Search",
+      "manifest": "011-command-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-rail-navigation",
+      "name": "Rail Navigation",
+      "manifest": "011-rail-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-universal-dialog",
+      "name": "Universal Dialog",
+      "manifest": "011-universal-dialog/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-motion-refresh-replay",
+      "name": "Motion Refresh & Replay",
+      "manifest": "011-motion-refresh-replay/component.json",
+      "status": "extracted"
     }
   ]
 }
