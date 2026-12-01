@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "016-anatomical-viewer",
+  "name": "Anatomical Viewer",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "visualization",
+  "origin": {
+    "dashboard": "016",
+    "version": "V2",
+    "commit": "e147285b8f1f96fa03e17e7f73306daa4aafc283",
+    "path": "dashboards/016-geniq-health-intelligence/",
+    "selector": ".viewer",
+    "functions": [
+      "renderView",
+      "changeZoom",
+      "resetView",
+      "stopDrag"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Pointer Events",
+      "File API",
+      "URL.createObjectURL"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "zoom",
+    "pan",
+    "upload",
+    "reset"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 760
+  },
+  "motion": {
+    "keyframes": [
+      "gqOrbitOne",
+      "gqOrbitTwo"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

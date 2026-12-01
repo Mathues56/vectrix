@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "016-smooth-line-chart",
+  "name": "Smooth Line Chart",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "016",
+    "version": "V2",
+    "commit": "e147285b8f1f96fa03e17e7f73306daa4aafc283",
+    "path": "dashboards/016-geniq-health-intelligence/",
+    "selector": ".large-chart",
+    "functions": [
+      "getPoints",
+      "smoothPath",
+      "renderChart"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "Today",
+    "Yesterday",
+    "Last 7 days",
+    "hover"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 760
+  },
+  "motion": {
+    "keyframes": [
+      "drawMain"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

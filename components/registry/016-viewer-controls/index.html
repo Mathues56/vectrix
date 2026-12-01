@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Viewer Controls | Geniq</title><link rel="stylesheet" href="styles.css"></head><body><div class="geniq" id="geniq" style="max-width:520px"><div class="gq-demo-controls"><div class="utilities"><div class="theme-control">
+        <button data-icon="sun" id="light" aria-label="Light theme"></button>
+        <button data-icon="moon" id="dark" aria-label="Dark theme"></button>
+      </div></div></div><section class="panel anatomy">
+      <div class="viewer" id="viewer">
+        <div class="anatomy-stage" id="stage">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <img id="brainImage" src="../../../dashboards/016-geniq-health-intelligence/geniq-brain.webp" alt="Illustrative anatomical brain" draggable="false">
+          <div class="image-placeholder" id="placeholder"><i data-icon="image"></i><span>Load anatomical image</span><label for="imageFile">Choose image</label></div>
+        </div>
+        <div class="viewer-tools">
+          <button id="zoomIn" data-icon="zoom-in" aria-label="Zoom in"></button>
+          <button id="resetView" data-icon="expand" aria-label="Reset view"></button>
+          <button id="zoomOut" data-icon="zoom-out" aria-label="Zoom out"></button>
+          <label class="upload-button" for="imageFile" aria-label="Load image"><i data-icon="image"></i></label>
+          <input type="file" id="imageFile" accept="image/*" hidden>
+        </div>
+        <div class="anatomy-bottom">
+          <span id="zoomValue">100%</span>
+          <div class="region-tabs" id="regions"><button class="active">Cortex</button><button>Limbic</button><button>Brainstem</button><button data-icon="grid" aria-label="All regions"></button></div>
+        </div>
+      </div>
+    </section><div class="demo-label">Fictional interface data</div></div><div class="toast" id="toast" role="status" hidden></div><script src="script.js"></script></body></html>

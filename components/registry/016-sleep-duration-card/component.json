@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "016-sleep-duration-card",
+  "name": "Sleep Duration Card",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "health",
+  "origin": {
+    "dashboard": "016",
+    "version": "V2",
+    "commit": "e147285b8f1f96fa03e17e7f73306daa4aafc283",
+    "path": "dashboards/016-geniq-health-intelligence/",
+    "selector": ".sleep-chart",
+    "functions": []
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG"
+    ]
+  },
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "Today",
+    "Yesterday",
+    "Last 7 days"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 760
+  },
+  "motion": {
+    "keyframes": [
+      "revealSleep",
+      "gqValueUpdate"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": false,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

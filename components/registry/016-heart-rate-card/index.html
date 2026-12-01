@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Heart Rate Card | Geniq</title><link rel="stylesheet" href="styles.css"></head><body><div class="geniq" id="geniq" style="max-width:360px"><div class="gq-demo-controls"><div class="utilities"><div class="theme-control">
+        <button data-icon="sun" id="light" aria-label="Light theme"></button>
+        <button data-icon="moon" id="dark" aria-label="Dark theme"></button>
+      </div></div></div><section class="panel vitals"><div class="panel-header"><select id="vitalPeriod" aria-label="Vitals period"><option>Today</option><option>Yesterday</option><option>Last 7 days</option></select></div><div class="vital-grid" style="grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(145px,1fr)"><article class="vital-card"><span class="vital-label">Resting Heart Rate</span><div class="vital-body">
+          <div class="vital-value"><span id="heartValue">72</span> <small>/bpm</small></div>
+          <svg class="mini-graph heart-graph" viewBox="0 0 120 60">
+            <path class="heart-area" d="M0 55H12L19 48L27 55L35 35L42 55L49 8L56 55L64 19L72 55L80 30L88 55L96 39L104 55H120V60H0Z"/>
+            <path class="animated-line" d="M0 55H12L19 48L27 55L35 35L42 55L49 8L56 55L64 19L72 55L80 30L88 55L96 39L104 55H120"/>
+          </svg>
+        </div></article></div></section><div class="demo-label">Fictional interface data</div></div><div class="toast" id="toast" role="status" hidden></div><script src="script.js"></script></body></html>

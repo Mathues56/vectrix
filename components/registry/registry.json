@@ -325,6 +325,126 @@
       "name": "Toast Feedback",
       "manifest": "002-toast-feedback/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "016-anatomical-viewer",
+      "name": "Anatomical Viewer",
+      "manifest": "016-anatomical-viewer/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-viewer-controls",
+      "name": "Viewer Controls",
+      "manifest": "016-viewer-controls/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-anatomy-region-tabs",
+      "name": "Anatomy Region Tabs",
+      "manifest": "016-anatomy-region-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-heart-rate-card",
+      "name": "Heart Rate Card",
+      "manifest": "016-heart-rate-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-blood-oxygen-card",
+      "name": "Blood Oxygen Card",
+      "manifest": "016-blood-oxygen-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-sleep-duration-card",
+      "name": "Sleep Duration Card",
+      "manifest": "016-sleep-duration-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-daily-steps-card",
+      "name": "Daily Steps Card",
+      "manifest": "016-daily-steps-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-smooth-line-chart",
+      "name": "Smooth Line Chart",
+      "manifest": "016-smooth-line-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-medicine-illustration",
+      "name": "Medicine Illustration",
+      "manifest": "016-medicine-illustration/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-calendar-illustration",
+      "name": "Calendar Illustration",
+      "manifest": "016-calendar-illustration/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-folder-illustration",
+      "name": "Folder Illustration",
+      "manifest": "016-folder-illustration/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-animated-ai-orb",
+      "name": "Animated AI Orb",
+      "manifest": "016-animated-ai-orb/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-quick-access-card",
+      "name": "Quick Access Card",
+      "manifest": "016-quick-access-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-appointment-button",
+      "name": "Appointment Button",
+      "manifest": "016-appointment-button/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-top-navigation",
+      "name": "Top Navigation",
+      "manifest": "016-top-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-theme-switcher",
+      "name": "Theme Switcher",
+      "manifest": "016-theme-switcher/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-notification-indicator",
+      "name": "Notification Indicator",
+      "manifest": "016-notification-indicator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-profile-chip",
+      "name": "Profile Chip",
+      "manifest": "016-profile-chip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-period-selector",
+      "name": "Period Selector",
+      "manifest": "016-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "016-compare-button",
+      "name": "Compare Button",
+      "manifest": "016-compare-button/component.json",
+      "status": "extracted"
     }
   ]
 }
