@@ -1255,6 +1255,36 @@
       "name": "KPI Grid",
       "manifest": "008-kpi-grid/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "008-total-consults-kpi",
+      "name": "Total Consults KPI",
+      "manifest": "008-total-consults-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-potential-revenue-kpi",
+      "name": "Potential Revenue KPI",
+      "manifest": "008-potential-revenue-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-premium-revenue-kpi",
+      "name": "Premium Revenue KPI",
+      "manifest": "008-premium-revenue-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-consult-time-kpi",
+      "name": "Consult Time KPI",
+      "manifest": "008-consult-time-kpi/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "008-conversion-bar-chart",
+      "name": "Conversion Bar Chart",
+      "manifest": "008-conversion-bar-chart/component.json",
+      "status": "extracted"
     }
   ]
 }
