@@ -37,6 +37,18 @@
       "name": "Portfolio Income",
       "manifest": "001-portfolio-income/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "001-portfolio-health-details",
+      "name": "Portfolio Health Details",
+      "manifest": "001-portfolio-health-details/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "001-asset-status-tags",
+      "name": "Asset Status Tags",
+      "manifest": "001-asset-status-tags/component.json",
+      "status": "extracted"
     }
   ]
 }
