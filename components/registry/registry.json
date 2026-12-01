@@ -1405,6 +1405,30 @@
       "name": "Time Distribution",
       "manifest": "009-time-distribution/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "009-audience-donut",
+      "name": "Audience Donut",
+      "manifest": "009-audience-donut/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-audience-filter-legend",
+      "name": "Audience Filter & Legend",
+      "manifest": "009-audience-filter-legend/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-quality-score-gauge",
+      "name": "Quality Score Gauge",
+      "manifest": "009-quality-score-gauge/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "009-neural-particle-engine",
+      "name": "Neural Particle Engine",
+      "manifest": "009-neural-particle-engine/component.json",
+      "status": "extracted"
     }
   ]
 }
