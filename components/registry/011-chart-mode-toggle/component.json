@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "011-chart-mode-toggle",
+  "name": "Chart Mode Toggle",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "011",
+    "version": "V2",
+    "commit": "31055be88cd84155b836961c9db96dfedf1e2301",
+    "path": "dashboards/011-apex-market-intelligence/",
+    "selector": ".chartactions",
+    "functions": [
+      "rng",
+      "series",
+      "renderChart",
+      "inspect"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Inter"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "ResizeObserver",
+      "DOMPoint",
+      "Web Animations API"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "candles",
+    "line",
+    "comparison",
+    "period-selected",
+    "inspection"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "enter",
+      "candle",
+      "grow",
+      "flash",
+      "draw",
+      "indicator-in",
+      "dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

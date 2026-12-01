@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "011-fundamentals-grid",
+  "name": "Fundamentals Grid",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "financial",
+  "origin": {
+    "dashboard": "011",
+    "version": "V2",
+    "commit": "31055be88cd84155b836961c9db96dfedf1e2301",
+    "path": "dashboards/011-apex-market-intelligence/",
+    "selector": "#facts",
+    "functions": [
+      "series",
+      "renderFacts"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Inter"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "ResizeObserver",
+      "DOMPoint",
+      "Web Animations API"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "default"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "enter",
+      "candle",
+      "grow",
+      "flash",
+      "draw",
+      "indicator-in",
+      "dialog-in"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

@@ -1759,6 +1759,36 @@
       "name": "Price Line Chart",
       "manifest": "011-price-line-chart/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "011-ohlc-tooltip",
+      "name": "OHLC Tooltip",
+      "manifest": "011-ohlc-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-period-selector",
+      "name": "Period Selector",
+      "manifest": "011-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-comparison-control",
+      "name": "Comparison Control",
+      "manifest": "011-comparison-control/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-chart-mode-toggle",
+      "name": "Chart Mode Toggle",
+      "manifest": "011-chart-mode-toggle/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "011-fundamentals-grid",
+      "name": "Fundamentals Grid",
+      "manifest": "011-fundamentals-grid/component.json",
+      "status": "extracted"
     }
   ]
 }
