@@ -2035,6 +2035,30 @@
       "name": "Chart Period Tabs",
       "manifest": "013-chart-period-tabs/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "013-chart-tooltip",
+      "name": "Chart Tooltip",
+      "manifest": "013-chart-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-luminous-bar-selection",
+      "name": "Luminous Bar Selection",
+      "manifest": "013-luminous-bar-selection/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-transaction-table",
+      "name": "Transaction Table",
+      "manifest": "013-transaction-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "013-transaction-filters",
+      "name": "Transaction Filters",
+      "manifest": "013-transaction-filters/component.json",
+      "status": "extracted"
     }
   ]
 }

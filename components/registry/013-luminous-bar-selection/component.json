@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "013-luminous-bar-selection",
+  "name": "Luminous Bar Selection",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "controls",
+  "origin": {
+    "dashboard": "013",
+    "version": "V1",
+    "commit": "df96f302a49ecd2ad7f473335d07535ec7b714af",
+    "path": "dashboards/013-verdantis-financial-intelligence/",
+    "selector": "[data-bar]",
+    "functions": [
+      "chartData",
+      "renderChart",
+      "activateSegment"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "matchMedia",
+      "requestAnimationFrame",
+      "HTMLDialogElement",
+      "DOMPoint",
+      "Blob",
+      "URL.createObjectURL",
+      "ResizeObserver"
+    ]
+  },
+  "variants": [
+    "default"
+  ],
+  "states": [
+    "monthly",
+    "yearly",
+    "selected",
+    "keyboard-focused"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 700
+  },
+  "motion": {
+    "keyframes": [
+      "panel-enter",
+      "bar-rise",
+      "dialog-enter"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}
