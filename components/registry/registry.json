@@ -253,6 +253,30 @@
       "name": "Data Transfer Card",
       "manifest": "002-data-transfer-card/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "002-upgrade-banner",
+      "name": "Upgrade Banner",
+      "manifest": "002-upgrade-banner/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-animated-robot",
+      "name": "Animated Robot",
+      "manifest": "002-animated-robot/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-capsule-bar-chart",
+      "name": "Capsule Bar Chart",
+      "manifest": "002-capsule-bar-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "002-resource-center",
+      "name": "Resource Center",
+      "manifest": "002-resource-center/component.json",
+      "status": "extracted"
     }
   ]
 }
