@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "021-activity-table",
+  "name": "Activity Table",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "data-display",
+  "origin": {
+    "dashboard": "021",
+    "version": "V1",
+    "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+    "path": "dashboards/021-ember-market-intelligence/",
+    "selector": ".table-panel",
+    "functions": [
+      "renderTable",
+      "selectTab",
+      "saveFavorites",
+      "restoreFavorites"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "Intl.NumberFormat",
+      "localStorage"
+    ]
+  },
+  "variants": [
+    "dark"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "empty",
+    "sorted",
+    "selected"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "pulse",
+      "enter"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": false
+  },
+  "status": "extracted"
+}

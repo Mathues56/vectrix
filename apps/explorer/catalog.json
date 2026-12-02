@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 421,
+    "component": 426,
     "dashboard": 21,
     "collection": 1
   },
@@ -12738,6 +12738,161 @@
         "selector": ".search",
         "functions": [
           "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-sidebar-navigation/index.html",
+      "sources": {
+        "html": "components/registry/021-sidebar-navigation/index.html",
+        "css": "components/registry/021-sidebar-navigation/styles.css",
+        "javascript": "components/registry/021-sidebar-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".navigation",
+        "functions": [
+          "selectTab"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-market-statistics",
+      "name": "Market Statistics",
+      "type": "component",
+      "category": "data-display",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-statistics/index.html",
+      "sources": {
+        "html": "components/registry/021-market-statistics/index.html",
+        "css": "components/registry/021-market-statistics/styles.css",
+        "javascript": "components/registry/021-market-statistics/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#statisticsPanel",
+        "functions": [
+          "renderStatistics",
+          "metric"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-activity-table",
+      "name": "Activity Table",
+      "type": "component",
+      "category": "data-display",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-activity-table/index.html",
+      "sources": {
+        "html": "components/registry/021-activity-table/index.html",
+        "css": "components/registry/021-activity-table/styles.css",
+        "javascript": "components/registry/021-activity-table/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".table-panel",
+        "functions": [
+          "renderTable",
+          "selectTab",
+          "saveFavorites",
+          "restoreFavorites"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-history-tabs",
+      "name": "History Tabs",
+      "type": "component",
+      "category": "navigation",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-history-tabs/index.html",
+      "sources": {
+        "html": "components/registry/021-history-tabs/index.html",
+        "css": "components/registry/021-history-tabs/styles.css",
+        "javascript": "components/registry/021-history-tabs/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#tableTabs",
+        "functions": [
+          "selectTab",
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-mobile-navigation",
+      "name": "Mobile Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-mobile-navigation/index.html",
+      "sources": {
+        "html": "components/registry/021-mobile-navigation/index.html",
+        "css": "components/registry/021-mobile-navigation/styles.css",
+        "javascript": "components/registry/021-mobile-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".navigation",
+        "functions": [
+          "selectTab"
         ]
       },
       "validation": {

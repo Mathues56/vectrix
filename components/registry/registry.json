@@ -2527,6 +2527,36 @@
       "name": "Market Search",
       "manifest": "021-market-search/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "021-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "021-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-statistics",
+      "name": "Market Statistics",
+      "manifest": "021-market-statistics/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-activity-table",
+      "name": "Activity Table",
+      "manifest": "021-activity-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-history-tabs",
+      "name": "History Tabs",
+      "manifest": "021-history-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-mobile-navigation",
+      "name": "Mobile Navigation",
+      "manifest": "021-mobile-navigation/component.json",
+      "status": "extracted"
     }
   ]
 }
