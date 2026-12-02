@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 446,
-    "dashboard": 22,
+    "component": 451,
+    "dashboard": 23,
     "collection": 1
   },
   "warnings": [],
@@ -13512,6 +13512,159 @@
       }
     },
     {
+      "id": "023-market-overview-strip",
+      "name": "Market Overview Strip",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-overview-strip/index.html",
+      "sources": {
+        "html": "components/registry/023-market-overview-strip/index.html",
+        "css": "components/registry/023-market-overview-strip/styles.css",
+        "javascript": "components/registry/023-market-overview-strip/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": ".overview-strip",
+        "functions": [
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-asset-watchlist",
+      "name": "Asset Watchlist",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-asset-watchlist/index.html",
+      "sources": {
+        "html": "components/registry/023-asset-watchlist/index.html",
+        "css": "components/registry/023-asset-watchlist/styles.css",
+        "javascript": "components/registry/023-asset-watchlist/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#assetList",
+        "functions": [
+          "renderWatch",
+          "selectAsset"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-watchlist-filters",
+      "name": "Watchlist Filters",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-watchlist-filters/index.html",
+      "sources": {
+        "html": "components/registry/023-watchlist-filters/index.html",
+        "css": "components/registry/023-watchlist-filters/styles.css",
+        "javascript": "components/registry/023-watchlist-filters/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#watchFilters",
+        "functions": [
+          "renderWatch",
+          "switchGroup"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-quick-movers",
+      "name": "Quick Movers",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-quick-movers/index.html",
+      "sources": {
+        "html": "components/registry/023-quick-movers/index.html",
+        "css": "components/registry/023-quick-movers/styles.css",
+        "javascript": "components/registry/023-quick-movers/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#moversList",
+        "functions": [
+          "renderMovers"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-market-search",
+      "name": "Market Search",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-search/index.html",
+      "sources": {
+        "html": "components/registry/023-market-search/index.html",
+        "css": "components/registry/023-market-search/styles.css",
+        "javascript": "components/registry/023-market-search/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#search",
+        "functions": [
+          "renderWatch",
+          "renderMovers"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
       "id": "dashboard:001-financial-intelligence",
       "name": "001 Financial Intelligence",
       "type": "dashboard",
@@ -13859,6 +14012,25 @@
         "html": "dashboards/022-noctis-market-intelligence/index.html",
         "css": "dashboards/022-noctis-market-intelligence/styles.css",
         "javascript": "dashboards/022-noctis-market-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {
+        "browserTested": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "dashboard:023-fluxgrid-market-intelligence",
+      "name": "023 FluxGrid Market Intelligence",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "2.0.0",
+      "status": "registered",
+      "preview": "dashboards/023-fluxgrid-market-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/023-fluxgrid-market-intelligence/index.html",
+        "css": "dashboards/023-fluxgrid-market-intelligence/styles.css",
+        "javascript": "dashboards/023-fluxgrid-market-intelligence/script.js"
       },
       "origin": {},
       "validation": {

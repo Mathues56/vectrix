@@ -2677,6 +2677,36 @@
       "name": "Mobile Market Navigation",
       "manifest": "022-mobile-market-navigation/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "023-market-overview-strip",
+      "name": "Market Overview Strip",
+      "manifest": "023-market-overview-strip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-asset-watchlist",
+      "name": "Asset Watchlist",
+      "manifest": "023-asset-watchlist/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-watchlist-filters",
+      "name": "Watchlist Filters",
+      "manifest": "023-watchlist-filters/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-quick-movers",
+      "name": "Quick Movers",
+      "manifest": "023-quick-movers/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-search",
+      "name": "Market Search",
+      "manifest": "023-market-search/component.json",
+      "status": "extracted"
     }
   ]
 }
