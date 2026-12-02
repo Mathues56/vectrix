@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 428,
-    "dashboard": 21,
+    "component": 433,
+    "dashboard": 22,
     "collection": 1
   },
   "warnings": [],
@@ -12966,6 +12966,160 @@
       }
     },
     {
+      "id": "022-interactive-area-chart",
+      "name": "Interactive Area Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-interactive-area-chart/index.html",
+      "sources": {
+        "html": "components/registry/022-interactive-area-chart/index.html",
+        "css": "components/registry/022-interactive-area-chart/styles.css",
+        "javascript": "components/registry/022-interactive-area-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".chart-panel",
+        "functions": [
+          "drawChart",
+          "generateSeries",
+          "visibleSeries"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-chart-crosshair",
+      "name": "Chart Crosshair",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-chart-crosshair/index.html",
+      "sources": {
+        "html": "components/registry/022-chart-crosshair/index.html",
+        "css": "components/registry/022-chart-crosshair/styles.css",
+        "javascript": "components/registry/022-chart-crosshair/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#marketChart",
+        "functions": [
+          "drawCrosshair",
+          "pointerIndex"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-floating-chart-toolbar",
+      "name": "Floating Chart Toolbar",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-floating-chart-toolbar/index.html",
+      "sources": {
+        "html": "components/registry/022-floating-chart-toolbar/index.html",
+        "css": "components/registry/022-floating-chart-toolbar/styles.css",
+        "javascript": "components/registry/022-floating-chart-toolbar/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#drawingToolbar",
+        "functions": [
+          "drawAnnotations"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-chart-annotation-tools",
+      "name": "Chart Annotation Tools",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-chart-annotation-tools/index.html",
+      "sources": {
+        "html": "components/registry/022-chart-annotation-tools/index.html",
+        "css": "components/registry/022-chart-annotation-tools/styles.css",
+        "javascript": "components/registry/022-chart-annotation-tools/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#drawingToolbar",
+        "functions": [
+          "drawAnnotations",
+          "annotationX"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-timeline-navigator",
+      "name": "Timeline Navigator",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-timeline-navigator/index.html",
+      "sources": {
+        "html": "components/registry/022-timeline-navigator/index.html",
+        "css": "components/registry/022-timeline-navigator/styles.css",
+        "javascript": "components/registry/022-timeline-navigator/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".timeline",
+        "functions": [
+          "drawTimeline"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
       "id": "dashboard:001-financial-intelligence",
       "name": "001 Financial Intelligence",
       "type": "dashboard",
@@ -13300,6 +13454,25 @@
       },
       "origin": {},
       "validation": {}
+    },
+    {
+      "id": "dashboard:022-noctis-market-intelligence",
+      "name": "022 Noctis Market Intelligence",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "2.0.0",
+      "status": "registered",
+      "preview": "dashboards/022-noctis-market-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/022-noctis-market-intelligence/index.html",
+        "css": "dashboards/022-noctis-market-intelligence/styles.css",
+        "javascript": "dashboards/022-noctis-market-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {
+        "browserTested": false,
+        "approved": true
+      }
     },
     {
       "id": "collection:travel-amber-edition",

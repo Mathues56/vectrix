@@ -2569,6 +2569,36 @@
       "name": "Market Status",
       "manifest": "021-market-status/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "022-interactive-area-chart",
+      "name": "Interactive Area Chart",
+      "manifest": "022-interactive-area-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-chart-crosshair",
+      "name": "Chart Crosshair",
+      "manifest": "022-chart-crosshair/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-floating-chart-toolbar",
+      "name": "Floating Chart Toolbar",
+      "manifest": "022-floating-chart-toolbar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-chart-annotation-tools",
+      "name": "Chart Annotation Tools",
+      "manifest": "022-chart-annotation-tools/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-timeline-navigator",
+      "name": "Timeline Navigator",
+      "manifest": "022-timeline-navigator/component.json",
+      "status": "extracted"
     }
   ]
 }

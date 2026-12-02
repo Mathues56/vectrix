@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "022-floating-chart-toolbar",
+  "name": "Floating Chart Toolbar",
+  "version": "2.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "022",
+    "version": "V2",
+    "commit": "1e35e27949604905056884792afef2d710bfc270",
+    "path": "dashboards/022-noctis-market-intelligence/",
+    "selector": "#drawingToolbar",
+    "functions": [
+      "drawAnnotations"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [],
+    "browserAPIs": [
+      "DOM",
+      "Canvas",
+      "SVG",
+      "ResizeObserver",
+      "Intl.NumberFormat",
+      "localStorage"
+    ]
+  },
+  "variants": [
+    "dark"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "active",
+    "selected",
+    "empty"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "pulse",
+      "enter"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": true
+  },
+  "status": "extracted"
+}
