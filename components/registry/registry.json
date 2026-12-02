@@ -2653,6 +2653,30 @@
       "name": "Sortable Data Table",
       "manifest": "022-sortable-data-table/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "022-price-change-badge",
+      "name": "Price Change Badge",
+      "manifest": "022-price-change-badge/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-market-filter-menu",
+      "name": "Market Filter Menu",
+      "manifest": "022-market-filter-menu/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-chart-fullscreen-control",
+      "name": "Chart Fullscreen Control",
+      "manifest": "022-chart-fullscreen-control/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-mobile-market-navigation",
+      "name": "Mobile Market Navigation",
+      "manifest": "022-mobile-market-navigation/component.json",
+      "status": "extracted"
     }
   ]
 }

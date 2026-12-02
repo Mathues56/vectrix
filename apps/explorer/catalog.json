@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 442,
+    "component": 446,
     "dashboard": 22,
     "collection": 1
   },
@@ -13384,6 +13384,125 @@
         "functions": [
           "renderTable"
         ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-price-change-badge",
+      "name": "Price Change Badge",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-price-change-badge/index.html",
+      "sources": {
+        "html": "components/registry/022-price-change-badge/index.html",
+        "css": "components/registry/022-price-change-badge/styles.css",
+        "javascript": "components/registry/022-price-change-badge/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#summaryChange",
+        "functions": [
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-market-filter-menu",
+      "name": "Market Filter Menu",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-market-filter-menu/index.html",
+      "sources": {
+        "html": "components/registry/022-market-filter-menu/index.html",
+        "css": "components/registry/022-market-filter-menu/styles.css",
+        "javascript": "components/registry/022-market-filter-menu/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#marketFilter",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-chart-fullscreen-control",
+      "name": "Chart Fullscreen Control",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-chart-fullscreen-control/index.html",
+      "sources": {
+        "html": "components/registry/022-chart-fullscreen-control/index.html",
+        "css": "components/registry/022-chart-fullscreen-control/styles.css",
+        "javascript": "components/registry/022-chart-fullscreen-control/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#fullscreen",
+        "functions": [
+          "resize",
+          "drawChart"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-mobile-market-navigation",
+      "name": "Mobile Market Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-mobile-market-navigation/index.html",
+      "sources": {
+        "html": "components/registry/022-mobile-market-navigation/index.html",
+        "css": "components/registry/022-mobile-market-navigation/styles.css",
+        "javascript": "components/registry/022-mobile-market-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".mobile-nav",
+        "functions": []
       },
       "validation": {
         "staticReview": true,
