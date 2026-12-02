@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ember Market Intelligence</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="ember-shell" id="ember">
+  <aside class="sidebar">
+    <div class="brand">E</div>
+    <nav class="navigation" aria-label="Navegação">
+      <button class="nav-button active" data-view="market" aria-label="Mercado"><svg viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-10M15 5h6v6"/></svg></button>
+      <button class="nav-button" data-view="statistics" aria-label="Estatísticas"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></svg></button>
+      <button class="nav-button" data-view="assets" aria-label="Ativos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M15 12h6"/></svg></button>
+      <button class="nav-button" data-view="history" aria-label="Histórico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg></button>
+    </nav>
+    <button class="nav-button bottom" id="reset" aria-label="Restaurar interface"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-7M3 3v6h6"/></svg></button>
+  </aside>
+  <main class="workspace">
+    <header class="topbar">
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" placeholder="Search markets" autocomplete="off"></label>
+      <div class="header-right"><span class="demo-label">DEMO ENVIRONMENT</span><button id="liveToggle" class="live-button"><i></i><span>Live simulation</span></button><div class="avatar">E</div></div>
+    </header>
+    <div class="dashboard">
+      <section class="left-column">
+        <article class="panel chart-panel">
+          <div class="chart-toolbar">
+            <div class="asset-picker" id="assetPicker">
+              <button data-asset="BTC" class="active"><span class="coin btc">₿</span> BTC</button>
+              <button data-asset="ETH"><span class="coin eth">Ξ</span> ETH</button>
+              <button data-asset="SOL"><span class="coin sol">S</span> SOL</button>
+            </div>
+            <div class="timeframes" id="timeframes">
+              <button data-period="5m">5m</button><button data-period="15m" class="active">15m</button><button data-period="30m">30m</button><button data-period="1h">1h</button><button data-period="4h">4h</button><button data-period="1D">1D</button>
+            </div>
+          </div>
+          <div class="market-heading"><div><span id="marketName" class="eyebrow">BTC / USDT</span><h1 id="marketPrice">$116,000.00</h1></div><span id="marketChange" class="change">+0.00%</span></div>
+          <div class="chart-container" id="chartContainer"><canvas id="marketChart" tabindex="0" aria-label="Gráfico interativo de preços simulados"></canvas><div class="chart-tooltip" id="chartTooltip" hidden></div></div>
+          <footer class="chart-footer"><span>Simulated market data</span><div><button id="zoomOut" aria-label="Diminuir zoom">−</button><button id="zoomIn" aria-label="Aumentar zoom">+</button><button id="resetZoom" aria-label="Restaurar zoom">↺</button></div></footer>
+        </article>
+        <article class="panel table-panel" id="activityPanel">
+          <div class="table-tabs" id="tableTabs"><button data-tab="market" class="active">Markets</button><button data-tab="history">Price History</button><button data-tab="assets">Assets</button><button data-tab="favorites">Watchlist</button></div>
+          <div class="table-scroll"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+          <div class="empty-state" id="emptyState" hidden>No matching records.</div>
+        </article>
+      </section>
+      <aside class="right-column">
+        <article class="panel analysis-panel">
+          <div class="panel-heading"><h2>Market analysis</h2><span class="status-dot"></span></div>
+          <div class="analysis-tabs" id="analysisTabs"><button data-analysis="price" class="active">Price</button><button data-analysis="volume">Volume</button></div>
+          <label class="field-label" for="referencePrice">Reference price</label>
+          <div class="field"><span>$</span><input id="referencePrice" type="number" min="0" step="any"><span>USD</span></div>
+          <div class="preset-buttons" id="presets"><button data-percent="25">25%</button><button data-percent="50">50%</button><button data-percent="75">75%</button><button data-percent="100" class="active">100%</button></div>
+          <div class="range-heading"><label for="sampleSize">Sample window</label><output id="sampleOutput">40 candles</output></div>
+          <input id="sampleSize" type="range" min="10" max="80" step="10" value="40">
+          <div class="range-labels"><span>10</span><span>40</span><span>80</span></div>
+          <div class="analysis-metrics" id="analysisMetrics"></div>
+          <button class="primary-button" id="refreshAnalysis">Refresh analysis</button>
+          <p class="disclaimer">Educational demonstration. No real transactions.</p>
+        </article>
+        <article class="panel statistics-panel" id="statisticsPanel">
+          <div class="panel-heading"><h2 id="statsTitle">BTC/USDT</h2><span class="eyebrow">OVERVIEW</span></div><div id="statistics"></div>
+        </article>
+      </aside>
+    </div>
+  </main>
+  <div role="status" id="toast" class="toast" hidden></div>
+</div>
+<script src="script.js"></script>
+</body></html>
