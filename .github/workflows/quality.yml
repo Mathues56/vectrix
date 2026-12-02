@@ -15,7 +15,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: quality-${{ github.workflow }}-${{ github.ref }}
+  # Give feature integration pushes their own run slot; preserve shared grouping for main/PRs.
+  group: quality-${{ github.workflow }}-${{ github.ref }}-${{ github.ref_name == 'feature/dashboard-023-fluxgrid-market-intelligence' && github.sha || 'shared' }}
   cancel-in-progress: true
 
 jobs:
