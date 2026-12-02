@@ -12617,9 +12617,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12650,9 +12660,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12681,9 +12701,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12712,9 +12742,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12742,9 +12782,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12772,9 +12822,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12803,9 +12863,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12836,9 +12906,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12867,9 +12947,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12897,9 +12987,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12929,9 +13029,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12960,9 +13070,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
@@ -12992,9 +13112,19 @@
       },
       "validation": {
         "staticReview": true,
-        "browserTested": false,
+        "browserTested": true,
         "visualParity": false,
-        "approved": false
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
       }
     },
     {
