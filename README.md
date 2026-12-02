@@ -30,18 +30,14 @@ visual systems and purposeful motion.
 
 ## Featured Dashboard
 
-<div align="center">
-  <img src="./branding/showcase/geniq-showcase.png"
-       width="100%"
-       alt="Geniq Healthcare Interface Showcase">
-</div>
-
 ### Geniq Health Intelligence
 
 Healthcare interface concept featuring anatomical visualization,
 interactive charts, vital metrics and modular interface systems.
 
-Edited design reference. Not a runtime screenshot.
+The interface is implemented with native HTML, CSS, SVG and JavaScript.
+A reference showcase image is excluded from this repository pending
+redistribution-rights confirmation; see ATTRIBUTIONS.md.
 
 [Explore dashboard implementation](./dashboards/016-geniq-health-intelligence/)
 
@@ -143,13 +139,36 @@ Open the Component Explorer:
 
     http://localhost:8000/apps/explorer/
 
+Open the Documentation Center:
+
+    http://localhost:8000/apps/docs/
+
 No additional frontend framework is required.
+
+## Developer CLI
+
+Run the local toolkit without installing anything:
+
+    python packages/cli/vectrix.py info
+    python packages/cli/vectrix.py search chart
+    python packages/cli/vectrix.py inspect travel-horizontal-calendar
+    python packages/cli/vectrix.py doctor
+
+Export component source to a directory outside the repository:
+
+    python packages/cli/vectrix.py add travel-horizontal-calendar --output ../vectrix-export
+
+The same commands are available through an installed wheel
+(`pip install .`), where `vectrix` resolves either a local repository,
+`VECTRIX_HOME`, or an embedded runtime.
 
 ## Architecture
 
     vectrix/
     |-- apps/
     |   |-- explorer/
+    |   |   |-- studio/
+    |   |-- docs/
     |-- branding/
     |-- components/
     |   |-- registry/
@@ -157,6 +176,11 @@ No additional frontend framework is required.
     |-- collections/
     |-- docs/
     |-- scripts/
+    |   |-- packaging/
+    |   |-- quality/
+    |-- src/
+    |   |-- vectrix_cli/
+    |-- tests/
 
 [Read the architecture specification](./ARCHITECTURE.md)
 
@@ -204,11 +228,16 @@ is illustrative demonstration data.
 
 ## Licensing
 
-The intended open-source license is MIT, subject to
-source ownership and third-party attribution review.
+The project is offered under the MIT license in `LICENSE`,
+applied only to first-party material whose ownership is
+confirmed.
 
-The project remains in private development until
-the release requirements are satisfied.
+Third-party resources (fonts, icon sets, map data and
+libraries loaded at runtime) keep their own licenses and are
+inventoried in ATTRIBUTIONS.md.
+
+The project remains in private development until the
+remaining attribution and ownership items are resolved.
 
 ---
 
