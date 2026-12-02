@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 461,
+    "component": 466,
     "dashboard": 23,
     "collection": 1
   },
@@ -13957,6 +13957,155 @@
         "selector": ".summary-total",
         "functions": [
           "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-price-sparkline",
+      "name": "Price Sparkline",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-price-sparkline/index.html",
+      "sources": {
+        "html": "components/registry/023-price-sparkline/index.html",
+        "css": "components/registry/023-price-sparkline/styles.css",
+        "javascript": "components/registry/023-price-sparkline/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#sparkline",
+        "functions": [
+          "sparklineSVG",
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-theme-toggle",
+      "name": "Theme Toggle",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-theme-toggle/index.html",
+      "sources": {
+        "html": "components/registry/023-theme-toggle/index.html",
+        "css": "components/registry/023-theme-toggle/styles.css",
+        "javascript": "components/registry/023-theme-toggle/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#toggleTheme",
+        "functions": [
+          "applyTheme"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-profile-menu",
+      "name": "Profile Menu",
+      "type": "component",
+      "category": "navigation",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-profile-menu/index.html",
+      "sources": {
+        "html": "components/registry/023-profile-menu/index.html",
+        "css": "components/registry/023-profile-menu/styles.css",
+        "javascript": "components/registry/023-profile-menu/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#profileMenu",
+        "functions": [
+          "setProfileMenu"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-mobile-navigation",
+      "name": "Mobile Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-mobile-navigation/index.html",
+      "sources": {
+        "html": "components/registry/023-mobile-navigation/index.html",
+        "css": "components/registry/023-mobile-navigation/styles.css",
+        "javascript": "components/registry/023-mobile-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#app .mobile-tabs",
+        "functions": []
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-asset-selector",
+      "name": "Asset Selector",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-asset-selector/index.html",
+      "sources": {
+        "html": "components/registry/023-asset-selector/index.html",
+        "css": "components/registry/023-asset-selector/styles.css",
+        "javascript": "components/registry/023-asset-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#assetSelect",
+        "functions": [
+          "selectAsset"
         ]
       },
       "validation": {

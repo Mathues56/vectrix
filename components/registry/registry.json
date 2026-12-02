@@ -2767,6 +2767,36 @@
       "name": "Market Snapshot",
       "manifest": "023-market-snapshot/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "023-price-sparkline",
+      "name": "Price Sparkline",
+      "manifest": "023-price-sparkline/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-theme-toggle",
+      "name": "Theme Toggle",
+      "manifest": "023-theme-toggle/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-profile-menu",
+      "name": "Profile Menu",
+      "manifest": "023-profile-menu/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-mobile-navigation",
+      "name": "Mobile Navigation",
+      "manifest": "023-mobile-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-asset-selector",
+      "name": "Asset Selector",
+      "manifest": "023-asset-selector/component.json",
+      "status": "extracted"
     }
   ]
 }
