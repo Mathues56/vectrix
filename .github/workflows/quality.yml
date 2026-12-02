@@ -1,4 +1,4 @@
-﻿name: Vectrix Quality Gate
+name: Vectrix Quality Gate
 
 on:
   push:
@@ -13,13 +13,17 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
 
   static-quality:
 
     name: Registry and Source Integrity
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
 
@@ -44,7 +48,7 @@ jobs:
           node --version
           git --version
 
-      - name: Validate Quality Engine
+      - name: Validate quality engine
         run: |
           python -m py_compile scripts/quality/engine.py
           python -m unittest discover -s tests/quality -v
@@ -128,8 +132,10 @@ jobs:
         run: |
           node --check apps/explorer/script.js
           node --check apps/docs/script.js
+          node --check apps/explorer/studio/studio.js
+          node --check apps/explorer/studio/highlighter.js
 
-      - name: Build component catalog
+      - name: Verify catalog is reproducible
         run: |
           python scripts/build_catalog.py
           git diff --exit-code -- apps/explorer/catalog.json
