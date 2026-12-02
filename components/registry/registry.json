@@ -2629,6 +2629,30 @@
       "name": "Distribution Gauge",
       "manifest": "022-distribution-gauge/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "022-market-activity-feed",
+      "name": "Market Activity Feed",
+      "manifest": "022-market-activity-feed/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-grouped-watchlist",
+      "name": "Grouped Watchlist",
+      "manifest": "022-grouped-watchlist/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-stock-screener",
+      "name": "Stock Screener",
+      "manifest": "022-stock-screener/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-sortable-data-table",
+      "name": "Sortable Data Table",
+      "manifest": "022-sortable-data-table/component.json",
+      "status": "extracted"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 438,
+    "component": 442,
     "dashboard": 22,
     "collection": 1
   },
@@ -13262,6 +13262,127 @@
         "selector": "#distributionGauge",
         "functions": [
           "renderGauge"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-market-activity-feed",
+      "name": "Market Activity Feed",
+      "type": "component",
+      "category": "feedback",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-market-activity-feed/index.html",
+      "sources": {
+        "html": "components/registry/022-market-activity-feed/index.html",
+        "css": "components/registry/022-market-activity-feed/styles.css",
+        "javascript": "components/registry/022-market-activity-feed/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#activityFeed",
+        "functions": [
+          "renderSummary",
+          "notify"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-grouped-watchlist",
+      "name": "Grouped Watchlist",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-grouped-watchlist/index.html",
+      "sources": {
+        "html": "components/registry/022-grouped-watchlist/index.html",
+        "css": "components/registry/022-grouped-watchlist/styles.css",
+        "javascript": "components/registry/022-grouped-watchlist/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#watchlist",
+        "functions": [
+          "renderWatchlist"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-stock-screener",
+      "name": "Stock Screener",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-stock-screener/index.html",
+      "sources": {
+        "html": "components/registry/022-stock-screener/index.html",
+        "css": "components/registry/022-stock-screener/styles.css",
+        "javascript": "components/registry/022-stock-screener/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#screenerPanel",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "022-sortable-data-table",
+      "name": "Sortable Data Table",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-sortable-data-table/index.html",
+      "sources": {
+        "html": "components/registry/022-sortable-data-table/index.html",
+        "css": "components/registry/022-sortable-data-table/styles.css",
+        "javascript": "components/registry/022-sortable-data-table/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#screenerBody",
+        "functions": [
+          "renderTable"
         ]
       },
       "validation": {
