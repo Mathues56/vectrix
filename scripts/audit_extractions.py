@@ -35,6 +35,7 @@ def audit(root: Path = ROOT) -> dict:
         manifest_file = directory / "component.json"
         present = all((directory / f).is_file() for f in REQUIRED_FILES)
         manifest_ok = False
+        manifest = {}
         if manifest_file.is_file():
             try:
                 manifest = json.loads(manifest_file.read_text(encoding="utf-8-sig"))
@@ -52,25 +53,31 @@ def audit(root: Path = ROOT) -> dict:
             "id": identifier,
             "dashboard": num,
             "classification": (
-                "full_dashboard_runtime_copy" if is_copy
-                else "separate_script_unverified"
+                "full_dashboard_runtime_copy" if is_copy else
+                "focused_standalone_preview" if num in ("022", "023") else
+                "separate_script_unverified"
             ),
+            "browserSmokeTested": manifest.get("validation", {}).get("browserTested") is True,
             "sourceFilesPresent": present,
             "manifestIdentityValid": manifest_ok,
             "scriptBytes": len(script_bytes)
         })
 
     copies = sum(x["classification"] == "full_dashboard_runtime_copy" for x in result)
+    scoped = sum(x["classification"] == "focused_standalone_preview" for x in result)
+    smoke = sum(x["browserSmokeTested"] for x in result)
     return {
         "schemaVersion": 1,
         "audit": "extraction-static-021-023",
         "dashboards": {n: sum(x["dashboard"] == n for x in result) for n in DASHBOARDS},
         "total": len(result),
         "fullRuntimeCopies": copies,
-        "separateScriptsUnverified": len(result) - copies,
+        "scopedStandalonePreviews": scoped,
+        "separateScriptsUnverified": len(result) - copies - scoped,
+        "browserSmokeTestedComponents": smoke,
         "allExpectedFilesPresent": all(x["sourceFilesPresent"] for x in result),
         "allManifestIdentitiesValid": all(x["manifestIdentityValid"] for x in result),
-        "browserTested": False,
+        "browserTested": smoke == len(result),
         "visualParityTested": False,
         "independenceCertified": False,
         "items": result
@@ -86,10 +93,12 @@ def main() -> int:
     print("VECTRIX EXTRACTION AUDIT")
     print("Registered components:", report["total"])
     print("Full dashboard-runtime copies:", report["fullRuntimeCopies"])
-    print("Separate scripts, not browser-tested:", report["separateScriptsUnverified"])
+    print("Focused standalone previews:", report["scopedStandalonePreviews"])
+    print("Other separate scripts:", report["separateScriptsUnverified"])
+    print("Browser-smoke-tested components:", report["browserSmokeTestedComponents"])
     print("Source files present:", report["allExpectedFilesPresent"])
     print("Manifest identities valid:", report["allManifestIdentitiesValid"])
-    print("Browser tests: NOT RUN")
+    print("Browser smoke evidence comes from manifests; this static audit does not rerun the browser")
     print("Visual parity: NOT RUN")
     return 0 if report["allExpectedFilesPresent"] and report["allManifestIdentitiesValid"] else 1
 

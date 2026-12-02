@@ -1,17 +1,19 @@
 {
   "schemaVersion": 1,
   "audit": "extraction-static-021-023",
-  "baseCommit": "6e415187e3dcd7b2c124e55dd085a40cf26ab592",
   "dashboards": {
     "021": 12,
     "022": 18,
     "023": 20
   },
   "total": 50,
-  "fullRuntimeCopies": 38,
+  "fullRuntimeCopies": 0,
+  "scopedStandalonePreviews": 38,
   "separateScriptsUnverified": 12,
+  "browserSmokeTestedComponents": 50,
   "allExpectedFilesPresent": true,
-  "browserTested": false,
+  "allManifestIdentitiesValid": true,
+  "browserTested": true,
   "visualParityTested": false,
   "independenceCertified": false,
   "items": [
@@ -20,401 +22,450 @@
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 7042
+      "manifestIdentityValid": true,
+      "scriptBytes": 7042,
+      "browserSmokeTested": true
     },
     {
       "id": "021-asset-selector",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 3684
+      "manifestIdentityValid": true,
+      "scriptBytes": 3684,
+      "browserSmokeTested": true
     },
     {
       "id": "021-candlestick-chart",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 9767
+      "manifestIdentityValid": true,
+      "scriptBytes": 9767,
+      "browserSmokeTested": true
     },
     {
       "id": "021-history-tabs",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 7043
+      "manifestIdentityValid": true,
+      "scriptBytes": 7043,
+      "browserSmokeTested": true
     },
     {
       "id": "021-market-analysis",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 6116
+      "manifestIdentityValid": true,
+      "scriptBytes": 6116,
+      "browserSmokeTested": true
     },
     {
       "id": "021-market-search",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 7042
+      "manifestIdentityValid": true,
+      "scriptBytes": 7042,
+      "browserSmokeTested": true
     },
     {
       "id": "021-market-statistics",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 3742
+      "manifestIdentityValid": true,
+      "scriptBytes": 3742,
+      "browserSmokeTested": true
     },
     {
       "id": "021-market-status",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 3721
+      "manifestIdentityValid": true,
+      "scriptBytes": 3721,
+      "browserSmokeTested": true
     },
     {
       "id": "021-mobile-navigation",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 3216
+      "manifestIdentityValid": true,
+      "scriptBytes": 3216,
+      "browserSmokeTested": true
     },
     {
       "id": "021-sidebar-navigation",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 3216
+      "manifestIdentityValid": true,
+      "scriptBytes": 3216,
+      "browserSmokeTested": true
     },
     {
       "id": "021-timeframe-selector",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 3590
+      "manifestIdentityValid": true,
+      "scriptBytes": 3590,
+      "browserSmokeTested": true
     },
     {
       "id": "021-volume-chart",
       "dashboard": "021",
       "classification": "separate_script_unverified",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 8742
+      "manifestIdentityValid": true,
+      "scriptBytes": 8742,
+      "browserSmokeTested": true
     },
     {
       "id": "022-chart-annotation-tools",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "022-chart-crosshair",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "022-chart-fullscreen-control",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "022-distribution-gauge",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1753,
+      "browserSmokeTested": true
     },
     {
       "id": "022-floating-chart-toolbar",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "022-grouped-watchlist",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1967,
+      "browserSmokeTested": true
     },
     {
       "id": "022-index-summary-card",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1772,
+      "browserSmokeTested": true
     },
     {
       "id": "022-interactive-area-chart",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "022-market-activity-feed",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1772,
+      "browserSmokeTested": true
     },
     {
       "id": "022-market-filter-menu",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 2021,
+      "browserSmokeTested": true
     },
     {
       "id": "022-market-search",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1791,
+      "browserSmokeTested": true
     },
     {
       "id": "022-mobile-market-navigation",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1230,
+      "browserSmokeTested": true
     },
     {
       "id": "022-performance-heatmap",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1646,
+      "browserSmokeTested": true
     },
     {
       "id": "022-period-selector",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "022-price-change-badge",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 1772,
+      "browserSmokeTested": true
     },
     {
       "id": "022-sortable-data-table",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 2021,
+      "browserSmokeTested": true
     },
     {
       "id": "022-stock-screener",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 2021,
+      "browserSmokeTested": true
     },
     {
       "id": "022-timeline-navigator",
       "dashboard": "022",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 24224
+      "manifestIdentityValid": true,
+      "scriptBytes": 5328,
+      "browserSmokeTested": true
     },
     {
       "id": "023-allocation-slider",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4534,
+      "browserSmokeTested": true
     },
     {
       "id": "023-asset-selector",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4534,
+      "browserSmokeTested": true
     },
     {
       "id": "023-asset-watchlist",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4424,
+      "browserSmokeTested": true
     },
     {
       "id": "023-chart-period-selector",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4844,
+      "browserSmokeTested": true
     },
     {
       "id": "023-market-depth-stats",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3863,
+      "browserSmokeTested": true
     },
     {
       "id": "023-market-overview-strip",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3088,
+      "browserSmokeTested": true
     },
     {
       "id": "023-market-search",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3062,
+      "browserSmokeTested": true
     },
     {
       "id": "023-market-snapshot",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3457,
+      "browserSmokeTested": true
     },
     {
       "id": "023-mobile-navigation",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3137,
+      "browserSmokeTested": true
     },
     {
       "id": "023-momentum-chart",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4844,
+      "browserSmokeTested": true
     },
     {
       "id": "023-order-book",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3863,
+      "browserSmokeTested": true
     },
     {
       "id": "023-order-book-filter",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3863,
+      "browserSmokeTested": true
     },
     {
       "id": "023-price-sparkline",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3457,
+      "browserSmokeTested": true
     },
     {
       "id": "023-profile-menu",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3062,
+      "browserSmokeTested": true
     },
     {
       "id": "023-quick-movers",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3735,
+      "browserSmokeTested": true
     },
     {
       "id": "023-scenario-builder",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4534,
+      "browserSmokeTested": true
     },
     {
       "id": "023-theme-toggle",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 3062,
+      "browserSmokeTested": true
     },
     {
       "id": "023-volume-chart",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4844,
+      "browserSmokeTested": true
     },
     {
       "id": "023-volume-tooltip",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4844,
+      "browserSmokeTested": true
     },
     {
       "id": "023-watchlist-filters",
       "dashboard": "023",
-      "classification": "full_dashboard_runtime_copy",
+      "classification": "focused_standalone_preview",
       "sourceFilesPresent": true,
-      "manifestIdentityValid": null,
-      "scriptBytes": 17042
+      "manifestIdentityValid": true,
+      "scriptBytes": 4424,
+      "browserSmokeTested": true
     }
-  ],
-  "allManifestIdentitiesValid": null
+  ]
 }

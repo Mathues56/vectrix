@@ -19,9 +19,16 @@ visual systems and purposeful motion.
 
 <br>
 
-<img src="https://img.shields.io/badge/Components-416-BAFC66?style=flat-square&labelColor=111111" alt="416 registered components">
-<img src="https://img.shields.io/badge/Dashboards-20-BAFC66?style=flat-square&labelColor=111111" alt="20 dashboards">
-<img src="https://img.shields.io/badge/Status-Development-222222?style=flat-square" alt="Development status">
+<img src="https://img.shields.io/badge/Version-v0.1.1-BAFC66?style=flat-square&labelColor=111111" alt="Version v0.1.1">
+<img src="https://img.shields.io/badge/Components-466-BAFC66?style=flat-square&labelColor=111111" alt="466 registered components">
+<img src="https://img.shields.io/badge/Dashboards-23-BAFC66?style=flat-square&labelColor=111111" alt="23 dashboards">
+<img src="https://img.shields.io/badge/Tests-Automated-BAFC66?style=flat-square&labelColor=111111" alt="Automated tests">
+<img src="https://img.shields.io/badge/Status-Alpha-222222?style=flat-square&labelColor=111111" alt="Alpha status">
+
+<br>
+
+<a href="https://github.com/Mathues56/vectrix/actions/workflows/quality.yml"><img src="https://github.com/Mathues56/vectrix/actions/workflows/quality.yml/badge.svg?branch=main" alt="Quality Gate"></a>
+<a href="https://github.com/Mathues56/vectrix/actions/workflows/distribution.yml"><img src="https://github.com/Mathues56/vectrix/actions/workflows/distribution.yml/badge.svg?branch=main" alt="Distribution CI"></a>
 
 </div>
 
@@ -30,14 +37,19 @@ visual systems and purposeful motion.
 
 ## Featured Dashboard
 
+<div align="center">
+  <img src="./branding/showcase/geniq-dashboard.svg"
+       width="100%"
+       alt="Geniq Health Intelligence interface representation">
+</div>
+
 ### Geniq Health Intelligence
 
 Healthcare interface concept featuring anatomical visualization,
 interactive charts, vital metrics and modular interface systems.
 
-The interface is implemented with native HTML, CSS, SVG and JavaScript.
-A reference showcase image is excluded from this repository pending
-redistribution-rights confirmation; see ATTRIBUTIONS.md.
+Original vector representation of the dashboard layout. Not a runtime
+screenshot; all data is fictional.
 
 [Explore dashboard implementation](./dashboards/016-geniq-health-intelligence/)
 
@@ -82,8 +94,8 @@ possible.
 
 | System | Description |
 | :--- | :--- |
-| Component Registry | 416 registered interface components |
-| Dashboard Library | 20 complete visual systems |
+| Component Registry | 466 registered interface components |
+| Dashboard Library | 23 complete visual systems |
 | Collections | Independent groups of related components |
 | Component Explorer | Search, filters and live previews |
 | Motion | Native transitions and microinteractions |

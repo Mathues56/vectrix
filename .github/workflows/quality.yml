@@ -5,7 +5,6 @@ on:
     branches:
       - main
       - 'foundation/**'
-      - 'feature/dashboard-023-fluxgrid-market-intelligence'
   pull_request:
     branches:
       - main
@@ -15,8 +14,7 @@ permissions:
   contents: read
 
 concurrency:
-  # Give feature integration pushes their own run slot; preserve shared grouping for main/PRs.
-  group: quality-${{ github.workflow }}-${{ github.ref }}-${{ github.ref_name == 'feature/dashboard-023-fluxgrid-market-intelligence' && github.sha || 'shared' }}
+  group: quality-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
