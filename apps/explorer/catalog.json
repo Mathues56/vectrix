@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 456,
+    "component": 461,
     "dashboard": 23,
     "collection": 1
   },
@@ -13807,6 +13807,156 @@
         "selector": "#bookRows",
         "functions": [
           "renderBook"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-order-book-filter",
+      "name": "Order Book Filter",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-order-book-filter/index.html",
+      "sources": {
+        "html": "components/registry/023-order-book-filter/index.html",
+        "css": "components/registry/023-order-book-filter/styles.css",
+        "javascript": "components/registry/023-order-book-filter/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#bookModes",
+        "functions": [
+          "renderBook"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-market-depth-stats",
+      "name": "Market Depth Stats",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-depth-stats/index.html",
+      "sources": {
+        "html": "components/registry/023-market-depth-stats/index.html",
+        "css": "components/registry/023-market-depth-stats/styles.css",
+        "javascript": "components/registry/023-market-depth-stats/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": ".book-stats",
+        "functions": [
+          "renderBook"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-scenario-builder",
+      "name": "Market Scenario Builder",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-scenario-builder/index.html",
+      "sources": {
+        "html": "components/registry/023-scenario-builder/index.html",
+        "css": "components/registry/023-scenario-builder/styles.css",
+        "javascript": "components/registry/023-scenario-builder/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#scenarioMode",
+        "functions": [
+          "renderScenario"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-allocation-slider",
+      "name": "Allocation Slider",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-allocation-slider/index.html",
+      "sources": {
+        "html": "components/registry/023-allocation-slider/index.html",
+        "css": "components/registry/023-allocation-slider/styles.css",
+        "javascript": "components/registry/023-allocation-slider/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#allocation",
+        "functions": [
+          "renderScenario"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-market-snapshot",
+      "name": "Market Snapshot",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-snapshot/index.html",
+      "sources": {
+        "html": "components/registry/023-market-snapshot/index.html",
+        "css": "components/registry/023-market-snapshot/styles.css",
+        "javascript": "components/registry/023-market-snapshot/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": ".summary-total",
+        "functions": [
+          "renderSummary"
         ]
       },
       "validation": {

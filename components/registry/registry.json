@@ -2737,6 +2737,36 @@
       "name": "Order Book",
       "manifest": "023-order-book/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "023-order-book-filter",
+      "name": "Order Book Filter",
+      "manifest": "023-order-book-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-depth-stats",
+      "name": "Market Depth Stats",
+      "manifest": "023-market-depth-stats/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-scenario-builder",
+      "name": "Market Scenario Builder",
+      "manifest": "023-scenario-builder/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-allocation-slider",
+      "name": "Allocation Slider",
+      "manifest": "023-allocation-slider/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-snapshot",
+      "name": "Market Snapshot",
+      "manifest": "023-market-snapshot/component.json",
+      "status": "extracted"
     }
   ]
 }

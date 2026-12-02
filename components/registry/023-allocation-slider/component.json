@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "023-allocation-slider",
+  "name": "Allocation Slider",
+  "version": "2.0.0",
+  "kind": "primitive",
+  "category": "controls",
+  "origin": {
+    "dashboard": "023",
+    "version": "V2",
+    "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+    "path": "dashboards/023-fluxgrid-market-intelligence/",
+    "selector": "#allocation",
+    "functions": [
+      "renderScenario"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Intl.NumberFormat",
+      "localStorage"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "active",
+    "selected",
+    "empty"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 650
+  },
+  "motion": {
+    "keyframes": [
+      "pulse"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": false,
+    "visualParity": false,
+    "approved": true
+  },
+  "status": "extracted"
+}
