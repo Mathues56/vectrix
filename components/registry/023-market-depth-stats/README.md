@@ -1,3 +1,3 @@
 # Market Depth Stats
 
-Functional focus preview of FluxGrid V2. Entire original runtime and dependencies are retained to preserve event listeners, renderers, dark/light mode and interaction states; unrelated interface panels are hidden by focus CSS. Not yet a minimized standalone library primitive. Browser parity testing pending. Simulated data only.
+Focused standalone preview with only relevant panel DOM, no hidden dashboard fixtures and no complete original dashboard JavaScript runtime. Supports light/dark theme and demo interactions. Browser and visual-parity certification pending.
