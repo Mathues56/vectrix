@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090a">
+<title>NEXORA · Learning Intelligence | VECTRIX 025</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="nx-app" id="nxApp"><div class="nx-frame">
+<canvas id="nxAurora" class="nx-aurora" aria-hidden="true"></canvas><div class="nx-ambient" aria-hidden="true"></div>
+<header class="nx-header">
+ <div class="nx-header-start"><button class="nx-icon-circle" id="nxMenu" aria-label="Open menu"><i data-icon="grid"></i></button><button class="nx-date-button" id="nxDateButton"><i data-icon="calendar"></i><span id="nxTopDate">Jan 6</span></button></div>
+ <div class="nx-header-end"><button class="nx-completion-pill" id="nxCompletionButton"><i data-icon="activity"></i><span>Completion Rate</span><strong id="nxCompletionTop">32%</strong></button><nav class="nx-navigation" id="nxNavigation" aria-label="Main navigation"><button class="active" data-view="dashboard">Dashboard</button><button data-view="trainings">Trainings</button><button data-view="team">Team</button></nav><button class="nx-theme-button" id="nxTheme" title="Toggle appearance" aria-label="Toggle theme"><i data-icon="moon"></i></button><button class="nx-avatar nx-avatar-top" id="nxProfile" aria-label="Open account"><span>TC</span></button></div>
+</header>
+<div class="nx-dashboard-content">
+<section class="nx-hero">
+ <div class="nx-hero-copy"><div class="nx-eyebrow"><span class="nx-live-dot"></span> LEARNING WORKSPACE <span class="nx-eyebrow-line"></span> DEMO</div><h1 id="nxHeading">Welcome back, Travis<span>!</span></h1><p id="nxSubtitle">Here's an overview of your assigned training and progress.</p></div>
+ <div class="nx-hero-metrics">
+  <button class="nx-stat-card" data-stat="courses"><div class="nx-stat-top"><span>Total Courses</span><span class="nx-stat-badge" id="nxCourseDelta">+2</span></div><div class="nx-stat-bottom"><span class="nx-stat-icon"><i data-icon="layers"></i></span><strong id="nxTotalCourses">35</strong></div></button>
+  <button class="nx-stat-card" data-stat="hours"><div class="nx-stat-top"><span>Total Hours</span><i data-icon="arrow-up-right"></i></div><div class="nx-stat-bottom"><span class="nx-stat-icon"><i data-icon="clock"></i></span><strong id="nxTotalHours">485<span>h</span></strong></div></button>
+  <button class="nx-stat-card" data-stat="completed"><div class="nx-stat-top"><span>Training Completed</span><i data-icon="check-circle"></i></div><div class="nx-stat-bottom"><span class="nx-stat-icon"><i data-icon="award"></i></span><strong id="nxCompletedCourses">16<span>/35</span></strong></div></button>
+ </div>
+ <article class="nx-load-card" id="nxLoadCard"><div class="nx-load-head"><span>Learning load</span><button class="nx-dropdown-button" id="nxLoadPeriod"><span id="nxPeriodLabel">7 Days</span><i data-icon="chevron-down"></i></button></div><div class="nx-load-value"><strong id="nxLoadValue">42%</strong><span id="nxLoadTrend"><i data-icon="trending-up"></i> +8.2%</span></div><div class="nx-load-chart" id="nxLoadChart" aria-label="Learning load chart"></div><div class="nx-load-labels" id="nxLoadLabels"></div><button class="nx-load-report" id="nxOpenReport">Open report <i data-icon="arrow-up-right"></i></button></article>
+</section>
+<div class="nx-sections-bar"><div class="nx-section-tabs" id="nxSectionTabs"><button class="active" data-tab="overview">Overview</button><button data-tab="insights">Insights</button><button data-tab="tasks">Tasks <span id="nxTaskCount">3</span></button></div><span class="nx-view-indicator" id="nxViewIndicator"><i data-icon="circle-dot"></i> Workspace overview</span></div>
+<div class="nx-grid-layout">
+ <section class="nx-column nx-left-column">
+  <article class="nx-panel nx-performance"><div class="nx-panel-heading"><div><span class="nx-panel-kicker">01 / ANALYTICS</span><h2 id="nxPerformanceTitle">Training Performance</h2></div><button class="nx-mini-select" id="nxPerformancePeriod"><span id="nxPerformancePeriodText">7 Days</span><i data-icon="chevron-down"></i></button></div>
+   <div id="nxOverviewContent"><div class="nx-performance-values"><div><strong id="nxInProgress">60%</strong><span>In progress</span></div><div><strong id="nxCompletedPct">30%</strong><span>Completed</span></div><div><strong id="nxNotStarted">10%</strong><span>Not started</span></div></div><div class="nx-performance-track" id="nxPerformanceTrack"><button class="nx-progress-segment pink" id="nxProgressPink" title="In progress"></button><button class="nx-progress-segment blue" id="nxProgressBlue" title="Completed"></button><button class="nx-progress-segment orange" id="nxProgressOrange" title="Not started"></button></div><div class="nx-performance-legend"><span><i class="pink"></i>In progress</span><span><i class="blue"></i>Completed</span><span><i class="orange"></i>Not started</span></div></div>
+   <div class="nx-alternate" id="nxInsightsContent" hidden></div><div class="nx-alternate" id="nxTasksContent" hidden></div>
+  </article>
+  <article class="nx-panel nx-activity"><div class="nx-mini-metrics"><button data-metric="users"><small>Active Users</small><div><span class="nx-round-icon"><i data-icon="users"></i></span><strong id="nxActiveUsers">46%</strong></div></button><button data-metric="score"><small>Average Score</small><div><span class="nx-round-icon"><i data-icon="chart"></i></span><strong id="nxAverageScore">78%</strong></div></button><button data-metric="attendance"><small>Attendance</small><div><span class="nx-round-icon"><i data-icon="user-check"></i></span><strong id="nxAttendance">94%</strong></div></button></div></article>
+  <button class="nx-featured-course" id="nxFeaturedCourse"><span class="nx-feature-icon"><i data-icon="book-open"></i></span><span>Company Onboarding Essentials</span><span class="nx-feature-action">View details <i data-icon="arrow-up-right"></i></span></button>
+  <button class="nx-add-widget" id="nxAddWidget"><span class="nx-add-symbol"><i data-icon="plus"></i></span><strong>Add widget</strong><small>Personalize your analytics view</small></button><div id="nxCustomWidgets"></div>
+ </section>
+ <section class="nx-column nx-middle-column"><article class="nx-panel nx-training-panel"><div class="nx-panel-heading"><div><span class="nx-panel-kicker">02 / DEVELOPMENT</span><h2>Active Trainings</h2></div><button class="nx-text-link" id="nxSeeTrainings">See all <i data-icon="arrow-up-right"></i></button></div><div class="nx-training-list" id="nxTrainingList"></div></article></section>
+ <section class="nx-column nx-right-column">
+  <article class="nx-panel nx-users-panel"><div class="nx-panel-heading"><div><span class="nx-panel-kicker">03 / PEOPLE</span><h2>Top active users</h2></div><button class="nx-text-link" id="nxSeeUsers">See all <i data-icon="arrow-up-right"></i></button></div><div class="nx-users-list" id="nxUsersList"></div></article>
+  <article class="nx-panel nx-schedule-panel" id="nxSchedulePanel"><div class="nx-panel-heading"><div><span class="nx-panel-kicker">04 / PLANNING</span><h2>Schedule</h2></div><div class="nx-month-switch"><span id="nxMonthName">January 2026</span><button id="nxPreviousMonth" aria-label="Previous month"><i data-icon="chevron-left"></i></button><button id="nxNextMonth" aria-label="Next month"><i data-icon="chevron-right"></i></button></div></div><div class="nx-calendar-weekdays"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><div class="nx-calendar-days" id="nxCalendarDays"></div><div class="nx-schedule-footer" id="nxScheduleFooter"><span class="nx-event-dot"></span><span id="nxSelectedSchedule">Select a day to view sessions</span><button id="nxOpenSchedule" aria-label="Schedule details"><i data-icon="arrow-up-right"></i></button></div></article>
+ </section>
+</div>
+<div class="nx-bottom-note"><span>© NEXORA Learning Intelligence</span><span>VECTRIX Dashboard 025 · Demonstration environment</span></div>
+</div>
+</div>
+<div class="nx-overlay" id="nxOverlay" hidden></div><aside class="nx-drawer" id="nxDrawer" hidden aria-label="Details panel"><div class="nx-drawer-header"><div><span>LEARNING INTELLIGENCE / DETAILS</span><h2 id="nxDrawerTitle">Details</h2></div><button id="nxCloseDrawer" aria-label="Close panel"><i data-icon="x"></i></button></div><div class="nx-drawer-content" id="nxDrawerContent"></div></aside><div class="nx-menu-popover" id="nxPopover" hidden></div><div class="nx-toast" id="nxToast" role="status" aria-live="polite"></div>
+</div>
+<script src="./script.js"></script>
+</body></html>
