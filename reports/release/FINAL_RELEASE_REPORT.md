@@ -1,13 +1,63 @@
 # VECTRIX — Final Release Engineering Report
 
 Report date: 2026-12-02
-Repository: https://github.com/Mathues56/vectrix (private)
-Branch: `main` (tracked at `a5f09ae`)
+Repository: https://github.com/Mathues56/vectrix (private — verified)
+Branch: `main` (published, `a5f09ae..f64ede6`)
 Version: 0.1.0 Foundation
-Pass: technical release closure (licensing, security, validation, packaging)
+Pass: publication to the private GitHub repository and remote CI validation
 
-All results below were produced by executing the real scripts and test
-suites in this working tree. Nothing is asserted without a command behind it.
+All results below were produced by executing the real scripts, test suites
+and GitHub Actions runs. Nothing is asserted without a command behind it.
+
+---
+
+## 0. Publication record
+
+Ten commits were published to `origin/main` as a fast-forward (no force):
+
+| SHA | Commit |
+| :--- | :--- |
+| `011dd10` | chore(repo): organize ignores and track toolkit source |
+| `012bd20` | feat(cli): add embedded runtime and harden info command |
+| `99585d9` | feat(packaging): implement distribution engineering pipeline |
+| `b5cc2c1` | fix(registry): resolve component resource dependencies |
+| `3ece934` | feat(quality): add static quality gate |
+| `91e829c` | feat(explorer): finalize component studio and documentation |
+| `5423b97` | ci: establish cross-platform distribution validation |
+| `5003827` | docs(licensing): document third-party resource licenses |
+| `603de11` | docs(governance): finalize project governance documentation |
+| `f64ede6` | docs(release): record technical release validation |
+
+- Previous remote head: `a5f09ae`; new remote head: `f64ede6`.
+- 54 files changed, 7247 insertions, 30 deletions across the ten commits.
+- Remote visibility: **PRIVATE** (`gh repo view` → `isPrivate: true`).
+
+### Concurrent work handled
+
+`git fetch` reported three unrelated feature branches created by another
+agent during this session:
+
+- `feature/dashboard-021-ember-market-intelligence`
+- `feature/dashboard-022-noctis-market-intelligence`
+- `feature/dashboard-023-fluxgrid-market-intelligence`
+
+They add dashboards `021`–`023` on separate branches and do not modify any
+file in this publication set. `main` had not moved (`0 0` divergence). They
+were left untouched — no branch deleted, no merge performed. The baseline
+component count therefore remains 416 / 20 dashboards / 437 registry entries
+at the time of publication; those branches add more when merged separately.
+
+### CI results (real GitHub Actions runs)
+
+| Workflow | Run | Result |
+| :--- | :--- | :--- |
+| Vectrix Quality Gate | `46923117068` | **success** — 3/3 jobs |
+| Vectrix Distribution Quality | `46923117150` | **success** — **9/9** matrix jobs |
+
+Matrix confirmed green on Windows, Ubuntu and macOS for Python 3.10, 3.12 and
+3.13. The older run `46764169755` failed because `apps/docs/script.js` was
+untracked at the time (`Cannot find module`); commit `91e829c` resolves the
+real cause. No test was disabled.
 
 ---
 
@@ -24,7 +74,8 @@ suites in this working tree. Nothing is asserted without a command behind it.
 | Real resource assembly | **BLOCKED** (requires explicit rights + security approval) |
 | Licensing | **PASS** for first-party; **BLOCKED** on copyright holder + showcase PNG disposition |
 | Security (working tree, prospective set, full history) | **PASS** — no real credentials |
-| CI/CD workflows | **PASS** (static validation; remote run not executed) |
+| CI/CD workflows | **PASS** — Quality 3/3, Distribution 9/9 on real GitHub runs |
+| Publication to private repository | **PASS** — 10 commits, `f64ede6`, visibility PRIVATE |
 | Public release | **BLOCKED** |
 
 Technical closure is complete. The only remaining blockers are the ones that
@@ -292,36 +343,37 @@ Counts are reported exactly as executed.
 ## 8. Real remaining blockers
 
 1. **Legal copyright holder** for the MIT license line. Owner decision.
-2. **`geniq-showcase.png` disposition** — replace with an original SVG or drop
-   the README reference for the public package. File is preserved; it is not
-   in any build package.
+2. **`geniq-showcase.png` disposition** — the README reference was removed in
+   `603de11`; the file itself remains preserved locally and is absent from
+   every build package. Removing it from the README/package does not remove it
+   from Git history, which is acceptable for a private repository; a final
+   decision (replace with an original SVG, or keep unreferenced) is still the
+   owner's call.
 3. **Real resource assembly approval** — a valid `approved.json` bound to the
    manifest hash, after security and licensing sign-off. Not fabricated.
 4. **Manual browser validation** of Explorer, Studio, Docs and the Geniq
    viewers — no browser was available; checks above are static only.
-5. **Repository visibility** — maintainer decision; not changed.
+5. **Repository visibility** — maintainer decision; remains PRIVATE.
 
-Everything technical is done and green.
+Everything technical is done, published and green in CI.
 
 ---
 
-## 9. Final publication commands — DO NOT RUN WITHOUT AUTHORIZATION
+## 9. Publication status
 
-```bash
-git status
-git diff
+The authorized publication is **complete**.
 
-# Stage one group at a time (example: group 8)
-git add LICENSE ATTRIBUTIONS.md THIRD_PARTY_NOTICES.md licenses \
-  CHANGELOG.md CONTRIBUTING.md CODE_OF_CONDUCT.md GOVERNANCE.md \
-  SECURITY.md SUPPORT.md ROADMAP.md README.md \
-  reports/release/FINAL_RELEASE_REPORT.md
-git commit -m "docs(governance): add license, notices, policies and templates"
+- 10 commits pushed to `origin/main` (`a5f09ae..f64ede6`), fast-forward.
+- Remote head confirmed: `f64ede6`.
+- Visibility confirmed **PRIVATE** via `gh repo view`.
+- Quality Gate run `46923117068`: success (3/3 jobs).
+- Distribution Quality run `46923117150`: success (9/9 matrix jobs).
 
-# Repeat per group in §6. Then only after the owner resolves §8:
-git push origin main
-# git tag -a v0.1.0 -m "Vectrix 0.1.0 Foundation" && git push origin v0.1.0
-```
+Not performed (out of scope): making the repository public, publishing to
+PyPI, creating releases, altering existing tags (`v0.1.0` untouched),
+force-pushing, destructive resets, or deleting branches. The three concurrent
+feature branches were left as-is.
 
-No commit, push, tag, release, workflow dispatch, PyPI publish, or visibility
-change was performed.
+Correction to an earlier note: a prior quality run (`46764169755`) had failed
+because `apps/docs/script.js` was untracked. That was the real cause and is
+resolved by commit `91e829c`; no check was weakened.
