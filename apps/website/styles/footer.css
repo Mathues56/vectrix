@@ -1,0 +1,127 @@
+.vx-footer {
+  --footer-border: #E2E6DC;
+  --footer-accent: #527B21;
+
+  padding: 0 32px;
+  font-family: Manrope, sans-serif;
+}
+
+html[data-theme="dark"] .vx-footer {
+  --footer-border: #30382A;
+  --footer-accent: #BAFC66;
+}
+
+.vx-footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 30px 0 24px;
+  border-top: 1px solid var(--footer-border);
+}
+
+.vx-footer-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.vx-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.vx-footer-brand svg {
+  color: var(--footer-accent);
+}
+
+.vx-footer-brand span {
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: 2px;
+}
+
+.vx-footer-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.vx-footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--text-secondary);
+  transition: color 180ms ease;
+}
+
+.vx-footer-nav a:hover {
+  color: var(--text);
+}
+
+.vx-footer-nav svg {
+  transition: transform 180ms ease;
+}
+
+.vx-footer-nav a:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.vx-footer a:focus-visible {
+  outline: 2px solid var(--footer-accent);
+  outline-offset: 5px;
+}
+
+.vx-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .vx-footer {
+    padding: 0 20px;
+  }
+
+  .vx-footer-inner {
+    padding: 26px 0;
+  }
+
+  .vx-footer-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .vx-footer-nav {
+    gap: 20px;
+  }
+
+  .vx-footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin-top: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vx-footer-nav a,
+  .vx-footer-nav svg {
+    transition: none;
+  }
+
+  .vx-footer-nav a:hover svg {
+    transform: none;
+  }
+}

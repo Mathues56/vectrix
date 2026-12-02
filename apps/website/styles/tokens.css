@@ -1,0 +1,78 @@
+/* ==========================================================================
+   VECTRIX — Design Tokens
+   Only tokens consumed by the current base are kept. New sections add their
+   own tokens when they are developed and approved.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand ---- */
+  --vx-lime: #bafc66;
+
+  /* ---- Type ---- */
+  --font-sans: "Manrope", "Segoe UI", system-ui, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+
+  --fs-micro: 10px;
+  --fs-sm: 12.5px;
+  --fs-base: 14px;
+  --fs-lg: 16px;
+
+  --lh-body: 1.6;
+  --track-mono: 0.12em;
+
+  /* ---- Space (4px base) ---- */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s7: 40px;
+
+  /* ---- Radius : restrained ---- */
+  --r-xs: 4px;
+  --r-sm: 6px;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --d-fast: 130ms;
+  --d-base: 200ms;
+  --d-slow: 380ms;
+
+  /* ---- Layout ---- */
+  --shell: 1440px;
+  --gutter: clamp(20px, 3.2vw, 40px);
+  --header-h: 68px;
+
+  /* ---- Semantic · DARK (default) ---- */
+  --bg: #0b0d0a;
+  --surface-2: #161b14;
+  --border-soft: #262d20;
+  --border-strong: #3d4733;
+  --text: #f6f8f2;
+  --text-secondary: #9fa59b;
+  --text-faint: #828b79;
+  --accent: #bafc66;
+  --accent-text: #0b0d0a;
+  --focus: rgba(186, 252, 102, 0.6);
+  --sel: rgba(186, 252, 102, 0.2);
+
+  color-scheme: dark;
+}
+
+/* ---- Semantic · LIGHT ---- */
+html[data-theme="light"] {
+  --bg: #f8f9f5;
+  --surface-2: #fbfcf8;
+  --border-soft: #eaede4;
+  --border-strong: #cfd5c7;
+  --text: #10130d;
+  --text-secondary: #5b6157;
+  --text-faint: #676e61;
+  /* darker green for readable text/icons on light surfaces */
+  --accent: #4c7414;
+  --accent-text: #ffffff;
+  --focus: rgba(78, 118, 22, 0.55);
+  --sel: rgba(76, 116, 20, 0.22);
+
+  color-scheme: light;
+}

@@ -1,0 +1,32 @@
+/* ==========================================================================
+   VECTRIX — Responsive
+   Header and mobile-sheet behavior only. Section-specific responsive rules
+   belong with the section that is developed later.
+   ========================================================================== */
+
+@media (max-width: 1250px) {
+  .nav-links { display: none; }
+  .gh-link span { display: none; }
+  .gh-link { padding: 0 9px; }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --header-h: 58px;
+    --gutter: 18px;
+  }
+
+  .nav-actions .gh-link,
+  .nav-actions .sep,
+  .nav-actions .cta,
+  .nav-actions .theme-desktop,
+  .brand-ver {
+    display: none;
+  }
+  .menu-trigger { display: inline-flex; }
+  .nav-actions { margin-left: auto; }
+}
+
+@media (min-width: 1560px) {
+  :root { --shell: 1520px; }
+}

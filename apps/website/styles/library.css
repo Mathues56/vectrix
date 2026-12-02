@@ -1,0 +1,155 @@
+.vx-library {
+  --library-line: #E2E6DC;
+  --library-accent: #527B21;
+
+  padding: 72px 32px;
+  font-family: Manrope, sans-serif;
+}
+
+html[data-theme="dark"] .vx-library {
+  --library-line: #30382A;
+  --library-accent: #BAFC66;
+}
+
+.vx-library-inner {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.vx-library-index {
+  display: block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: var(--library-accent);
+  margin-bottom: 22px;
+}
+
+.vx-library-heading h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 450;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.vx-library-heading p {
+  margin: 16px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  max-width: 480px;
+}
+
+.vx-library-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--library-line);
+  border-bottom: 1px solid var(--library-line);
+  margin-top: 40px;
+}
+
+.vx-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 30px 0;
+}
+
+.vx-metric strong {
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  color: var(--text);
+}
+
+.vx-metric span {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.vx-library-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 22px;
+}
+
+.vx-library-footer > span {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.8px;
+  color: var(--text-secondary);
+}
+
+.vx-library-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  text-decoration: none;
+  color: var(--library-accent);
+}
+
+.vx-library-footer svg {
+  transition: transform 180ms ease;
+}
+
+.vx-library-footer a:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.vx-library-footer a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+  .vx-library {
+    padding: 48px 20px;
+  }
+
+  .vx-library-heading h2 {
+    font-size: 32px;
+  }
+
+  .vx-library-heading p {
+    font-size: 14px;
+  }
+
+  .vx-library-metrics {
+    margin-top: 28px;
+    gap: 12px;
+  }
+
+  .vx-metric {
+    padding: 24px 0;
+  }
+
+  .vx-metric strong {
+    font-size: 34px;
+  }
+
+  .vx-metric span {
+    font-size: 11px;
+  }
+
+  .vx-library-footer {
+    flex-wrap: wrap;
+  }
+
+  .vx-library-footer > span {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vx-library-footer svg {
+    transition: none;
+  }
+}

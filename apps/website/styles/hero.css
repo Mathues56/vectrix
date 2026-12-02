@@ -1,0 +1,152 @@
+/* ==========================================================================
+   VECTRIX — Hero V1 (approved)
+   Minimal centered composition.
+   ========================================================================== */
+
+.vx-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 540px;
+  display: grid;
+  place-items: center;
+  padding: 80px 24px;
+  box-sizing: border-box;
+}
+
+#vx-motion-field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.vx-hero-content {
+  width: 100%;
+  max-width: 1100px;
+  text-align: center;
+}
+
+.vx-hero-label {
+  display: inline-block;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  color: #527B21;
+  margin-bottom: 24px;
+}
+
+.vx-hero h1 {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(38px, 5.5vw, 78px);
+  font-weight: 450;
+  letter-spacing: -0.065em;
+  line-height: 1.12;
+  color: var(--text, #10130D);
+}
+
+.vx-hero p {
+  max-width: 540px;
+  margin: 24px auto 0;
+  font-family: Manrope, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-secondary, #60665B);
+}
+
+.vx-hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+.vx-hero-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 6px;
+  font-family: Manrope, sans-serif;
+  font-size: 13px;
+  font-weight: 550;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: background 180ms ease,
+              transform 180ms ease;
+}
+
+.vx-hero .vx-primary {
+  background: #BAFC66;
+  color: #10130D;
+  border: 1px solid transparent;
+}
+
+.vx-hero .vx-primary:hover {
+  background: #A8E85B;
+}
+
+.vx-hero .vx-secondary {
+  background: transparent;
+  color: var(--text, #10130D);
+  border: 1px solid #D8DCD3;
+}
+
+.vx-hero .vx-secondary:hover {
+  background: rgba(128, 128, 128, 0.07);
+}
+
+html[data-theme="dark"] .vx-hero-label {
+  color: #BAFC66;
+}
+
+html[data-theme="dark"] .vx-hero .vx-secondary {
+  border-color: #363C32;
+}
+
+.vx-hero-actions a:active {
+  transform: scale(0.98);
+}
+
+.vx-hero-actions a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .vx-hero {
+    min-height: 480px;
+    padding: 64px 20px;
+  }
+
+  .vx-hero h1 {
+    font-size: 42px;
+    letter-spacing: -0.055em;
+  }
+
+  .vx-hero p {
+    font-size: 14px;
+    max-width: 310px;
+  }
+
+  .vx-hero-label {
+    font-size: 9px;
+  }
+
+  .vx-hero-actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vx-hero-actions a {
+    transition: none;
+    transform: none;
+  }
+}
