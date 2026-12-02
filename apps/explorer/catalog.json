@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 451,
+    "component": 456,
     "dashboard": 23,
     "collection": 1
   },
@@ -13655,6 +13655,158 @@
         "functions": [
           "renderWatch",
           "renderMovers"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-volume-chart",
+      "name": "Volume Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-volume-chart/index.html",
+      "sources": {
+        "html": "components/registry/023-volume-chart/index.html",
+        "css": "components/registry/023-volume-chart/styles.css",
+        "javascript": "components/registry/023-volume-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#chartBars",
+        "functions": [
+          "renderChart",
+          "generate"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-momentum-chart",
+      "name": "Momentum Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-momentum-chart/index.html",
+      "sources": {
+        "html": "components/registry/023-momentum-chart/index.html",
+        "css": "components/registry/023-momentum-chart/styles.css",
+        "javascript": "components/registry/023-momentum-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#chartMode",
+        "functions": [
+          "renderChart"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-chart-period-selector",
+      "name": "Chart Period Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-chart-period-selector/index.html",
+      "sources": {
+        "html": "components/registry/023-chart-period-selector/index.html",
+        "css": "components/registry/023-chart-period-selector/styles.css",
+        "javascript": "components/registry/023-chart-period-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#periods",
+        "functions": [
+          "renderChart",
+          "generate"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-volume-tooltip",
+      "name": "Volume Tooltip",
+      "type": "component",
+      "category": "feedback",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-volume-tooltip/index.html",
+      "sources": {
+        "html": "components/registry/023-volume-tooltip/index.html",
+        "css": "components/registry/023-volume-tooltip/styles.css",
+        "javascript": "components/registry/023-volume-tooltip/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#barTooltip",
+        "functions": [
+          "renderChart"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "023-order-book",
+      "name": "Order Book",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-order-book/index.html",
+      "sources": {
+        "html": "components/registry/023-order-book/index.html",
+        "css": "components/registry/023-order-book/styles.css",
+        "javascript": "components/registry/023-order-book/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#bookRows",
+        "functions": [
+          "renderBook"
         ]
       },
       "validation": {

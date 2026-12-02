@@ -2707,6 +2707,36 @@
       "name": "Market Search",
       "manifest": "023-market-search/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "023-volume-chart",
+      "name": "Volume Chart",
+      "manifest": "023-volume-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-momentum-chart",
+      "name": "Momentum Chart",
+      "manifest": "023-momentum-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-chart-period-selector",
+      "name": "Chart Period Selector",
+      "manifest": "023-chart-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-volume-tooltip",
+      "name": "Volume Tooltip",
+      "manifest": "023-volume-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-order-book",
+      "name": "Order Book",
+      "manifest": "023-order-book/component.json",
+      "status": "extracted"
     }
   ]
 }
