@@ -2557,6 +2557,18 @@
       "name": "Mobile Navigation",
       "manifest": "021-mobile-navigation/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "021-market-analysis",
+      "name": "Market Analysis Panel",
+      "manifest": "021-market-analysis/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-status",
+      "name": "Market Status",
+      "manifest": "021-market-status/component.json",
+      "status": "extracted"
     }
   ]
 }

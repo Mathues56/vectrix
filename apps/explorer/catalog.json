@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 426,
+    "component": 428,
     "dashboard": 21,
     "collection": 1
   },
@@ -12893,6 +12893,69 @@
         "selector": ".navigation",
         "functions": [
           "selectTab"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-market-analysis",
+      "name": "Market Analysis Panel",
+      "type": "component",
+      "category": "data-display",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-analysis/index.html",
+      "sources": {
+        "html": "components/registry/021-market-analysis/index.html",
+        "css": "components/registry/021-market-analysis/styles.css",
+        "javascript": "components/registry/021-market-analysis/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".analysis-panel",
+        "functions": [
+          "renderAnalysis",
+          "renderStatistics",
+          "metric"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-market-status",
+      "name": "Market Status",
+      "type": "component",
+      "category": "feedback",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-status/index.html",
+      "sources": {
+        "html": "components/registry/021-market-status/index.html",
+        "css": "components/registry/021-market-status/styles.css",
+        "javascript": "components/registry/021-market-status/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#liveToggle",
+        "functions": [
+          "updateLiveButton",
+          "updateSimulation"
         ]
       },
       "validation": {
