@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "021-candlestick-chart",
+  "name": "Candlestick Chart",
+  "version": "1.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "021",
+    "version": "V1",
+    "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+    "path": "dashboards/021-ember-market-intelligence/",
+    "selector": ".chart-container",
+    "functions": [
+      "drawChart",
+      "showTooltip",
+      "handlePointer",
+      "zoom"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [
+      "Manrope"
+    ],
+    "browserAPIs": [
+      "DOM",
+      "Intl.NumberFormat",
+      "Canvas",
+      "ResizeObserver",
+      "requestAnimationFrame"
+    ]
+  },
+  "variants": [
+    "dark"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "keyboard-focused",
+    "zoomed"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "pulse",
+      "enter"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": true,
+    "visualParity": false,
+    "approved": false,
+    "browserSmoke": {
+      "runId": 46928386066,
+      "viewportWidths": [
+        390,
+        768,
+        1440
+      ],
+      "result": "passed",
+      "scope": "automated_smoke_only"
+    }
+  },
+  "status": "extracted"
+}

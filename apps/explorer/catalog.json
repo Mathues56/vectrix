@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 416,
-    "dashboard": 20,
+    "component": 466,
+    "dashboard": 23,
     "collection": 1
   },
   "warnings": [],
@@ -12590,6 +12590,2032 @@
       }
     },
     {
+      "id": "021-candlestick-chart",
+      "name": "Candlestick Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-candlestick-chart/index.html",
+      "sources": {
+        "html": "components/registry/021-candlestick-chart/index.html",
+        "css": "components/registry/021-candlestick-chart/styles.css",
+        "javascript": "components/registry/021-candlestick-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".chart-container",
+        "functions": [
+          "drawChart",
+          "showTooltip",
+          "handlePointer",
+          "zoom"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-volume-chart",
+      "name": "Volume Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-volume-chart/index.html",
+      "sources": {
+        "html": "components/registry/021-volume-chart/index.html",
+        "css": "components/registry/021-volume-chart/styles.css",
+        "javascript": "components/registry/021-volume-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".chart-container",
+        "functions": [
+          "drawChart",
+          "showTooltip",
+          "handlePointer",
+          "zoom"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-timeframe-selector",
+      "name": "Timeframe Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-timeframe-selector/index.html",
+      "sources": {
+        "html": "components/registry/021-timeframe-selector/index.html",
+        "css": "components/registry/021-timeframe-selector/styles.css",
+        "javascript": "components/registry/021-timeframe-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#timeframes",
+        "functions": [
+          "loadSeries",
+          "generateSeries"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-asset-selector",
+      "name": "Asset Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-asset-selector/index.html",
+      "sources": {
+        "html": "components/registry/021-asset-selector/index.html",
+        "css": "components/registry/021-asset-selector/styles.css",
+        "javascript": "components/registry/021-asset-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#assetPicker",
+        "functions": [
+          "selectAsset",
+          "loadSeries"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-market-search",
+      "name": "Market Search",
+      "type": "component",
+      "category": "forms",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-search/index.html",
+      "sources": {
+        "html": "components/registry/021-market-search/index.html",
+        "css": "components/registry/021-market-search/styles.css",
+        "javascript": "components/registry/021-market-search/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".search",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-sidebar-navigation/index.html",
+      "sources": {
+        "html": "components/registry/021-sidebar-navigation/index.html",
+        "css": "components/registry/021-sidebar-navigation/styles.css",
+        "javascript": "components/registry/021-sidebar-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".navigation",
+        "functions": [
+          "selectTab"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-market-statistics",
+      "name": "Market Statistics",
+      "type": "component",
+      "category": "data-display",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-statistics/index.html",
+      "sources": {
+        "html": "components/registry/021-market-statistics/index.html",
+        "css": "components/registry/021-market-statistics/styles.css",
+        "javascript": "components/registry/021-market-statistics/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#statisticsPanel",
+        "functions": [
+          "renderStatistics",
+          "metric"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-activity-table",
+      "name": "Activity Table",
+      "type": "component",
+      "category": "data-display",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-activity-table/index.html",
+      "sources": {
+        "html": "components/registry/021-activity-table/index.html",
+        "css": "components/registry/021-activity-table/styles.css",
+        "javascript": "components/registry/021-activity-table/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".table-panel",
+        "functions": [
+          "renderTable",
+          "selectTab",
+          "saveFavorites",
+          "restoreFavorites"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-history-tabs",
+      "name": "History Tabs",
+      "type": "component",
+      "category": "navigation",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-history-tabs/index.html",
+      "sources": {
+        "html": "components/registry/021-history-tabs/index.html",
+        "css": "components/registry/021-history-tabs/styles.css",
+        "javascript": "components/registry/021-history-tabs/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#tableTabs",
+        "functions": [
+          "selectTab",
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-mobile-navigation",
+      "name": "Mobile Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-mobile-navigation/index.html",
+      "sources": {
+        "html": "components/registry/021-mobile-navigation/index.html",
+        "css": "components/registry/021-mobile-navigation/styles.css",
+        "javascript": "components/registry/021-mobile-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".navigation",
+        "functions": [
+          "selectTab"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-market-analysis",
+      "name": "Market Analysis Panel",
+      "type": "component",
+      "category": "data-display",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-analysis/index.html",
+      "sources": {
+        "html": "components/registry/021-market-analysis/index.html",
+        "css": "components/registry/021-market-analysis/styles.css",
+        "javascript": "components/registry/021-market-analysis/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".analysis-panel",
+        "functions": [
+          "renderAnalysis",
+          "renderStatistics",
+          "metric"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "021-market-status",
+      "name": "Market Status",
+      "type": "component",
+      "category": "feedback",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-status/index.html",
+      "sources": {
+        "html": "components/registry/021-market-status/index.html",
+        "css": "components/registry/021-market-status/styles.css",
+        "javascript": "components/registry/021-market-status/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#liveToggle",
+        "functions": [
+          "updateLiveButton",
+          "updateSimulation"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-interactive-area-chart",
+      "name": "Interactive Area Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-interactive-area-chart/index.html",
+      "sources": {
+        "html": "components/registry/022-interactive-area-chart/index.html",
+        "css": "components/registry/022-interactive-area-chart/styles.css",
+        "javascript": "components/registry/022-interactive-area-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".chart-panel",
+        "functions": [
+          "drawChart",
+          "generateSeries",
+          "visibleSeries"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-chart-crosshair",
+      "name": "Chart Crosshair",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-chart-crosshair/index.html",
+      "sources": {
+        "html": "components/registry/022-chart-crosshair/index.html",
+        "css": "components/registry/022-chart-crosshair/styles.css",
+        "javascript": "components/registry/022-chart-crosshair/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#marketChart",
+        "functions": [
+          "drawCrosshair",
+          "pointerIndex"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-floating-chart-toolbar",
+      "name": "Floating Chart Toolbar",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-floating-chart-toolbar/index.html",
+      "sources": {
+        "html": "components/registry/022-floating-chart-toolbar/index.html",
+        "css": "components/registry/022-floating-chart-toolbar/styles.css",
+        "javascript": "components/registry/022-floating-chart-toolbar/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#drawingToolbar",
+        "functions": [
+          "drawAnnotations"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-chart-annotation-tools",
+      "name": "Chart Annotation Tools",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-chart-annotation-tools/index.html",
+      "sources": {
+        "html": "components/registry/022-chart-annotation-tools/index.html",
+        "css": "components/registry/022-chart-annotation-tools/styles.css",
+        "javascript": "components/registry/022-chart-annotation-tools/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#drawingToolbar",
+        "functions": [
+          "drawAnnotations",
+          "annotationX"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-timeline-navigator",
+      "name": "Timeline Navigator",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-timeline-navigator/index.html",
+      "sources": {
+        "html": "components/registry/022-timeline-navigator/index.html",
+        "css": "components/registry/022-timeline-navigator/styles.css",
+        "javascript": "components/registry/022-timeline-navigator/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".timeline",
+        "functions": [
+          "drawTimeline"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-period-selector",
+      "name": "Period Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-period-selector/index.html",
+      "sources": {
+        "html": "components/registry/022-period-selector/index.html",
+        "css": "components/registry/022-period-selector/styles.css",
+        "javascript": "components/registry/022-period-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#periodSelector",
+        "functions": [
+          "setPeriod"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-market-search",
+      "name": "Market Search",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-market-search/index.html",
+      "sources": {
+        "html": "components/registry/022-market-search/index.html",
+        "css": "components/registry/022-market-search/styles.css",
+        "javascript": "components/registry/022-market-search/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".search-box",
+        "functions": [
+          "renderSearch",
+          "selectAsset"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-index-summary-card",
+      "name": "Index Summary Card",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-index-summary-card/index.html",
+      "sources": {
+        "html": "components/registry/022-index-summary-card/index.html",
+        "css": "components/registry/022-index-summary-card/styles.css",
+        "javascript": "components/registry/022-index-summary-card/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".summary-panel",
+        "functions": [
+          "renderSummary",
+          "renderSummaryDetails"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-performance-heatmap",
+      "name": "Performance Heatmap",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-performance-heatmap/index.html",
+      "sources": {
+        "html": "components/registry/022-performance-heatmap/index.html",
+        "css": "components/registry/022-performance-heatmap/styles.css",
+        "javascript": "components/registry/022-performance-heatmap/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#heatmap",
+        "functions": [
+          "renderHeatmap"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-distribution-gauge",
+      "name": "Distribution Gauge",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-distribution-gauge/index.html",
+      "sources": {
+        "html": "components/registry/022-distribution-gauge/index.html",
+        "css": "components/registry/022-distribution-gauge/styles.css",
+        "javascript": "components/registry/022-distribution-gauge/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#distributionGauge",
+        "functions": [
+          "renderGauge"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-market-activity-feed",
+      "name": "Market Activity Feed",
+      "type": "component",
+      "category": "feedback",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-market-activity-feed/index.html",
+      "sources": {
+        "html": "components/registry/022-market-activity-feed/index.html",
+        "css": "components/registry/022-market-activity-feed/styles.css",
+        "javascript": "components/registry/022-market-activity-feed/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#activityFeed",
+        "functions": [
+          "renderSummary",
+          "notify"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-grouped-watchlist",
+      "name": "Grouped Watchlist",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-grouped-watchlist/index.html",
+      "sources": {
+        "html": "components/registry/022-grouped-watchlist/index.html",
+        "css": "components/registry/022-grouped-watchlist/styles.css",
+        "javascript": "components/registry/022-grouped-watchlist/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#watchlist",
+        "functions": [
+          "renderWatchlist"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-stock-screener",
+      "name": "Stock Screener",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-stock-screener/index.html",
+      "sources": {
+        "html": "components/registry/022-stock-screener/index.html",
+        "css": "components/registry/022-stock-screener/styles.css",
+        "javascript": "components/registry/022-stock-screener/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#screenerPanel",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-sortable-data-table",
+      "name": "Sortable Data Table",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-sortable-data-table/index.html",
+      "sources": {
+        "html": "components/registry/022-sortable-data-table/index.html",
+        "css": "components/registry/022-sortable-data-table/styles.css",
+        "javascript": "components/registry/022-sortable-data-table/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#screenerBody",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-price-change-badge",
+      "name": "Price Change Badge",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-price-change-badge/index.html",
+      "sources": {
+        "html": "components/registry/022-price-change-badge/index.html",
+        "css": "components/registry/022-price-change-badge/styles.css",
+        "javascript": "components/registry/022-price-change-badge/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#summaryChange",
+        "functions": [
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-market-filter-menu",
+      "name": "Market Filter Menu",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-market-filter-menu/index.html",
+      "sources": {
+        "html": "components/registry/022-market-filter-menu/index.html",
+        "css": "components/registry/022-market-filter-menu/styles.css",
+        "javascript": "components/registry/022-market-filter-menu/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#marketFilter",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-chart-fullscreen-control",
+      "name": "Chart Fullscreen Control",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-chart-fullscreen-control/index.html",
+      "sources": {
+        "html": "components/registry/022-chart-fullscreen-control/index.html",
+        "css": "components/registry/022-chart-fullscreen-control/styles.css",
+        "javascript": "components/registry/022-chart-fullscreen-control/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": "#fullscreen",
+        "functions": [
+          "resize",
+          "drawChart"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "022-mobile-market-navigation",
+      "name": "Mobile Market Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/022-mobile-market-navigation/index.html",
+      "sources": {
+        "html": "components/registry/022-mobile-market-navigation/index.html",
+        "css": "components/registry/022-mobile-market-navigation/styles.css",
+        "javascript": "components/registry/022-mobile-market-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "022",
+        "version": "V2",
+        "commit": "1e35e27949604905056884792afef2d710bfc270",
+        "path": "dashboards/022-noctis-market-intelligence/",
+        "selector": ".mobile-nav",
+        "functions": []
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-market-overview-strip",
+      "name": "Market Overview Strip",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-overview-strip/index.html",
+      "sources": {
+        "html": "components/registry/023-market-overview-strip/index.html",
+        "css": "components/registry/023-market-overview-strip/styles.css",
+        "javascript": "components/registry/023-market-overview-strip/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": ".overview-strip",
+        "functions": [
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-asset-watchlist",
+      "name": "Asset Watchlist",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-asset-watchlist/index.html",
+      "sources": {
+        "html": "components/registry/023-asset-watchlist/index.html",
+        "css": "components/registry/023-asset-watchlist/styles.css",
+        "javascript": "components/registry/023-asset-watchlist/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#assetList",
+        "functions": [
+          "renderWatch",
+          "selectAsset"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-watchlist-filters",
+      "name": "Watchlist Filters",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-watchlist-filters/index.html",
+      "sources": {
+        "html": "components/registry/023-watchlist-filters/index.html",
+        "css": "components/registry/023-watchlist-filters/styles.css",
+        "javascript": "components/registry/023-watchlist-filters/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#watchFilters",
+        "functions": [
+          "renderWatch",
+          "switchGroup"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-quick-movers",
+      "name": "Quick Movers",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-quick-movers/index.html",
+      "sources": {
+        "html": "components/registry/023-quick-movers/index.html",
+        "css": "components/registry/023-quick-movers/styles.css",
+        "javascript": "components/registry/023-quick-movers/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#moversList",
+        "functions": [
+          "renderMovers"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-market-search",
+      "name": "Market Search",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-search/index.html",
+      "sources": {
+        "html": "components/registry/023-market-search/index.html",
+        "css": "components/registry/023-market-search/styles.css",
+        "javascript": "components/registry/023-market-search/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#search",
+        "functions": [
+          "renderWatch",
+          "renderMovers"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-volume-chart",
+      "name": "Volume Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-volume-chart/index.html",
+      "sources": {
+        "html": "components/registry/023-volume-chart/index.html",
+        "css": "components/registry/023-volume-chart/styles.css",
+        "javascript": "components/registry/023-volume-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#chartBars",
+        "functions": [
+          "renderChart",
+          "generate"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-momentum-chart",
+      "name": "Momentum Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-momentum-chart/index.html",
+      "sources": {
+        "html": "components/registry/023-momentum-chart/index.html",
+        "css": "components/registry/023-momentum-chart/styles.css",
+        "javascript": "components/registry/023-momentum-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#chartMode",
+        "functions": [
+          "renderChart"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-chart-period-selector",
+      "name": "Chart Period Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-chart-period-selector/index.html",
+      "sources": {
+        "html": "components/registry/023-chart-period-selector/index.html",
+        "css": "components/registry/023-chart-period-selector/styles.css",
+        "javascript": "components/registry/023-chart-period-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#periods",
+        "functions": [
+          "renderChart",
+          "generate"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-volume-tooltip",
+      "name": "Volume Tooltip",
+      "type": "component",
+      "category": "feedback",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-volume-tooltip/index.html",
+      "sources": {
+        "html": "components/registry/023-volume-tooltip/index.html",
+        "css": "components/registry/023-volume-tooltip/styles.css",
+        "javascript": "components/registry/023-volume-tooltip/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#barTooltip",
+        "functions": [
+          "renderChart"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-order-book",
+      "name": "Order Book",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-order-book/index.html",
+      "sources": {
+        "html": "components/registry/023-order-book/index.html",
+        "css": "components/registry/023-order-book/styles.css",
+        "javascript": "components/registry/023-order-book/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#bookRows",
+        "functions": [
+          "renderBook"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-order-book-filter",
+      "name": "Order Book Filter",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-order-book-filter/index.html",
+      "sources": {
+        "html": "components/registry/023-order-book-filter/index.html",
+        "css": "components/registry/023-order-book-filter/styles.css",
+        "javascript": "components/registry/023-order-book-filter/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#bookModes",
+        "functions": [
+          "renderBook"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-market-depth-stats",
+      "name": "Market Depth Stats",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-depth-stats/index.html",
+      "sources": {
+        "html": "components/registry/023-market-depth-stats/index.html",
+        "css": "components/registry/023-market-depth-stats/styles.css",
+        "javascript": "components/registry/023-market-depth-stats/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": ".book-stats",
+        "functions": [
+          "renderBook"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-scenario-builder",
+      "name": "Market Scenario Builder",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-scenario-builder/index.html",
+      "sources": {
+        "html": "components/registry/023-scenario-builder/index.html",
+        "css": "components/registry/023-scenario-builder/styles.css",
+        "javascript": "components/registry/023-scenario-builder/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#scenarioMode",
+        "functions": [
+          "renderScenario"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-allocation-slider",
+      "name": "Allocation Slider",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-allocation-slider/index.html",
+      "sources": {
+        "html": "components/registry/023-allocation-slider/index.html",
+        "css": "components/registry/023-allocation-slider/styles.css",
+        "javascript": "components/registry/023-allocation-slider/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#allocation",
+        "functions": [
+          "renderScenario"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-market-snapshot",
+      "name": "Market Snapshot",
+      "type": "component",
+      "category": "data-display",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-market-snapshot/index.html",
+      "sources": {
+        "html": "components/registry/023-market-snapshot/index.html",
+        "css": "components/registry/023-market-snapshot/styles.css",
+        "javascript": "components/registry/023-market-snapshot/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": ".summary-total",
+        "functions": [
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-price-sparkline",
+      "name": "Price Sparkline",
+      "type": "component",
+      "category": "charts",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-price-sparkline/index.html",
+      "sources": {
+        "html": "components/registry/023-price-sparkline/index.html",
+        "css": "components/registry/023-price-sparkline/styles.css",
+        "javascript": "components/registry/023-price-sparkline/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#sparkline",
+        "functions": [
+          "sparklineSVG",
+          "renderSummary"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-theme-toggle",
+      "name": "Theme Toggle",
+      "type": "component",
+      "category": "controls",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-theme-toggle/index.html",
+      "sources": {
+        "html": "components/registry/023-theme-toggle/index.html",
+        "css": "components/registry/023-theme-toggle/styles.css",
+        "javascript": "components/registry/023-theme-toggle/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#toggleTheme",
+        "functions": [
+          "applyTheme"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-profile-menu",
+      "name": "Profile Menu",
+      "type": "component",
+      "category": "navigation",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-profile-menu/index.html",
+      "sources": {
+        "html": "components/registry/023-profile-menu/index.html",
+        "css": "components/registry/023-profile-menu/styles.css",
+        "javascript": "components/registry/023-profile-menu/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#profileMenu",
+        "functions": [
+          "setProfileMenu"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-mobile-navigation",
+      "name": "Mobile Navigation",
+      "type": "component",
+      "category": "navigation",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-mobile-navigation/index.html",
+      "sources": {
+        "html": "components/registry/023-mobile-navigation/index.html",
+        "css": "components/registry/023-mobile-navigation/styles.css",
+        "javascript": "components/registry/023-mobile-navigation/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#app .mobile-tabs",
+        "functions": []
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
+      "id": "023-asset-selector",
+      "name": "Asset Selector",
+      "type": "component",
+      "category": "forms",
+      "version": "2.0.0",
+      "status": "extracted",
+      "preview": "components/registry/023-asset-selector/index.html",
+      "sources": {
+        "html": "components/registry/023-asset-selector/index.html",
+        "css": "components/registry/023-asset-selector/styles.css",
+        "javascript": "components/registry/023-asset-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "023",
+        "version": "V2",
+        "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+        "path": "dashboards/023-fluxgrid-market-intelligence/",
+        "selector": "#assetSelect",
+        "functions": [
+          "selectAsset"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": true,
+        "visualParity": false,
+        "approved": false,
+        "browserSmoke": {
+          "runId": 46928386066,
+          "viewportWidths": [
+            390,
+            768,
+            1440
+          ],
+          "result": "passed",
+          "scope": "automated_smoke_only"
+        }
+      }
+    },
+    {
       "id": "dashboard:001-financial-intelligence",
       "name": "001 Financial Intelligence",
       "type": "dashboard",
@@ -12908,6 +14934,60 @@
       },
       "origin": {},
       "validation": {}
+    },
+    {
+      "id": "dashboard:021-ember-market-intelligence",
+      "name": "021 Ember Market Intelligence",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "unknown",
+      "status": "registered",
+      "preview": "dashboards/021-ember-market-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/021-ember-market-intelligence/index.html",
+        "css": "dashboards/021-ember-market-intelligence/styles.css",
+        "javascript": "dashboards/021-ember-market-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {}
+    },
+    {
+      "id": "dashboard:022-noctis-market-intelligence",
+      "name": "022 Noctis Market Intelligence",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "2.0.0",
+      "status": "registered",
+      "preview": "dashboards/022-noctis-market-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/022-noctis-market-intelligence/index.html",
+        "css": "dashboards/022-noctis-market-intelligence/styles.css",
+        "javascript": "dashboards/022-noctis-market-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {
+        "browserTested": false,
+        "approved": true
+      }
+    },
+    {
+      "id": "dashboard:023-fluxgrid-market-intelligence",
+      "name": "023 FluxGrid Market Intelligence",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "2.0.0",
+      "status": "registered",
+      "preview": "dashboards/023-fluxgrid-market-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/023-fluxgrid-market-intelligence/index.html",
+        "css": "dashboards/023-fluxgrid-market-intelligence/styles.css",
+        "javascript": "dashboards/023-fluxgrid-market-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {
+        "browserTested": false,
+        "approved": true
+      }
     },
     {
       "id": "collection:travel-amber-edition",

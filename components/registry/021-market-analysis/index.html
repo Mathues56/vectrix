@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Market Analysis Panel | Vectrix</title><link rel="stylesheet" href="styles.css"></head><body><main class="component-preview"><article class="panel analysis-panel">
+          <div class="panel-heading"><h2>Market analysis</h2><span class="status-dot"></span></div>
+          <div class="analysis-tabs" id="analysisTabs"><button data-analysis="price" class="active">Price</button><button data-analysis="volume">Volume</button></div>
+          <label class="field-label" for="referencePrice">Reference price</label>
+          <div class="field"><span>$</span><input id="referencePrice" type="number" min="0" step="any"><span>USD</span></div>
+          <div class="preset-buttons" id="presets"><button data-percent="25">25%</button><button data-percent="50">50%</button><button data-percent="75">75%</button><button data-percent="100" class="active">100%</button></div>
+          <div class="range-heading"><label for="sampleSize">Sample window</label><output id="sampleOutput">40 candles</output></div>
+          <input id="sampleSize" type="range" min="10" max="80" step="10" value="40">
+          <div class="range-labels"><span>10</span><span>40</span><span>80</span></div>
+          <div class="analysis-metrics" id="analysisMetrics"></div>
+          <button class="primary-button" id="refreshAnalysis">Refresh analysis</button>
+          <p class="disclaimer">Educational demonstration. No real transactions.</p>
+        </article><article class="panel statistics-panel" id="statisticsPanel">
+          <div class="panel-heading"><h2 id="statsTitle">BTC/USDT</h2><span class="eyebrow">OVERVIEW</span></div><div id="statistics"></div>
+        </article><div role="status" id="toast" class="toast" hidden></div></main><script src="script.js"></script></body></html>

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "023-market-overview-strip",
+  "name": "Market Overview Strip",
+  "version": "2.0.0",
+  "kind": "primitive",
+  "category": "data-display",
+  "origin": {
+    "dashboard": "023",
+    "version": "V2",
+    "commit": "89089fd6305d66c4ad9570f4a709d1c45754c740",
+    "path": "dashboards/023-fluxgrid-market-intelligence/",
+    "selector": ".overview-strip",
+    "functions": [
+      "renderSummary"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Intl.NumberFormat",
+      "localStorage"
+    ]
+  },
+  "variants": [
+    "dark",
+    "light"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "active",
+    "selected",
+    "empty"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 650
+  },
+  "motion": {
+    "keyframes": [
+      "pulse"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": true,
+    "visualParity": false,
+    "approved": false,
+    "browserSmoke": {
+      "runId": 46928386066,
+      "viewportWidths": [
+        390,
+        768,
+        1440
+      ],
+      "result": "passed",
+      "scope": "automated_smoke_only"
+    }
+  },
+  "status": "extracted"
+}

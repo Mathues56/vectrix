@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "022-interactive-area-chart",
+  "name": "Interactive Area Chart",
+  "version": "2.0.0",
+  "kind": "composite",
+  "category": "charts",
+  "origin": {
+    "dashboard": "022",
+    "version": "V2",
+    "commit": "1e35e27949604905056884792afef2d710bfc270",
+    "path": "dashboards/022-noctis-market-intelligence/",
+    "selector": ".chart-panel",
+    "functions": [
+      "drawChart",
+      "generateSeries",
+      "visibleSeries"
+    ]
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [],
+    "browserAPIs": [
+      "DOM",
+      "Canvas",
+      "SVG",
+      "ResizeObserver",
+      "Intl.NumberFormat",
+      "localStorage"
+    ]
+  },
+  "variants": [
+    "dark"
+  ],
+  "states": [
+    "default",
+    "hover",
+    "focus",
+    "active",
+    "selected",
+    "empty"
+  ],
+  "responsive": {
+    "desktop": {
+      "viewport": 1200
+    },
+    "mobile": {
+      "viewport": 390
+    },
+    "breakpoint": 600
+  },
+  "motion": {
+    "keyframes": [
+      "pulse",
+      "enter"
+    ],
+    "reducedMotion": true
+  },
+  "validation": {
+    "staticReview": true,
+    "browserTested": true,
+    "visualParity": false,
+    "approved": false,
+    "browserSmoke": {
+      "runId": 46928386066,
+      "viewportWidths": [
+        390,
+        768,
+        1440
+      ],
+      "result": "passed",
+      "scope": "automated_smoke_only"
+    }
+  },
+  "status": "extracted"
+}

@@ -2497,6 +2497,306 @@
       "name": "Review Card",
       "manifest": "travel-review-card/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "021-candlestick-chart",
+      "name": "Candlestick Chart",
+      "manifest": "021-candlestick-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-volume-chart",
+      "name": "Volume Chart",
+      "manifest": "021-volume-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-timeframe-selector",
+      "name": "Timeframe Selector",
+      "manifest": "021-timeframe-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-asset-selector",
+      "name": "Asset Selector",
+      "manifest": "021-asset-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-search",
+      "name": "Market Search",
+      "manifest": "021-market-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-sidebar-navigation",
+      "name": "Sidebar Navigation",
+      "manifest": "021-sidebar-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-statistics",
+      "name": "Market Statistics",
+      "manifest": "021-market-statistics/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-activity-table",
+      "name": "Activity Table",
+      "manifest": "021-activity-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-history-tabs",
+      "name": "History Tabs",
+      "manifest": "021-history-tabs/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-mobile-navigation",
+      "name": "Mobile Navigation",
+      "manifest": "021-mobile-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-analysis",
+      "name": "Market Analysis Panel",
+      "manifest": "021-market-analysis/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-status",
+      "name": "Market Status",
+      "manifest": "021-market-status/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-interactive-area-chart",
+      "name": "Interactive Area Chart",
+      "manifest": "022-interactive-area-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-chart-crosshair",
+      "name": "Chart Crosshair",
+      "manifest": "022-chart-crosshair/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-floating-chart-toolbar",
+      "name": "Floating Chart Toolbar",
+      "manifest": "022-floating-chart-toolbar/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-chart-annotation-tools",
+      "name": "Chart Annotation Tools",
+      "manifest": "022-chart-annotation-tools/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-timeline-navigator",
+      "name": "Timeline Navigator",
+      "manifest": "022-timeline-navigator/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-period-selector",
+      "name": "Period Selector",
+      "manifest": "022-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-market-search",
+      "name": "Market Search",
+      "manifest": "022-market-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-index-summary-card",
+      "name": "Index Summary Card",
+      "manifest": "022-index-summary-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-performance-heatmap",
+      "name": "Performance Heatmap",
+      "manifest": "022-performance-heatmap/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-distribution-gauge",
+      "name": "Distribution Gauge",
+      "manifest": "022-distribution-gauge/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-market-activity-feed",
+      "name": "Market Activity Feed",
+      "manifest": "022-market-activity-feed/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-grouped-watchlist",
+      "name": "Grouped Watchlist",
+      "manifest": "022-grouped-watchlist/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-stock-screener",
+      "name": "Stock Screener",
+      "manifest": "022-stock-screener/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-sortable-data-table",
+      "name": "Sortable Data Table",
+      "manifest": "022-sortable-data-table/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-price-change-badge",
+      "name": "Price Change Badge",
+      "manifest": "022-price-change-badge/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-market-filter-menu",
+      "name": "Market Filter Menu",
+      "manifest": "022-market-filter-menu/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-chart-fullscreen-control",
+      "name": "Chart Fullscreen Control",
+      "manifest": "022-chart-fullscreen-control/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-mobile-market-navigation",
+      "name": "Mobile Market Navigation",
+      "manifest": "022-mobile-market-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-overview-strip",
+      "name": "Market Overview Strip",
+      "manifest": "023-market-overview-strip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-asset-watchlist",
+      "name": "Asset Watchlist",
+      "manifest": "023-asset-watchlist/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-watchlist-filters",
+      "name": "Watchlist Filters",
+      "manifest": "023-watchlist-filters/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-quick-movers",
+      "name": "Quick Movers",
+      "manifest": "023-quick-movers/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-search",
+      "name": "Market Search",
+      "manifest": "023-market-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-volume-chart",
+      "name": "Volume Chart",
+      "manifest": "023-volume-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-momentum-chart",
+      "name": "Momentum Chart",
+      "manifest": "023-momentum-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-chart-period-selector",
+      "name": "Chart Period Selector",
+      "manifest": "023-chart-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-volume-tooltip",
+      "name": "Volume Tooltip",
+      "manifest": "023-volume-tooltip/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-order-book",
+      "name": "Order Book",
+      "manifest": "023-order-book/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-order-book-filter",
+      "name": "Order Book Filter",
+      "manifest": "023-order-book-filter/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-depth-stats",
+      "name": "Market Depth Stats",
+      "manifest": "023-market-depth-stats/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-scenario-builder",
+      "name": "Market Scenario Builder",
+      "manifest": "023-scenario-builder/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-allocation-slider",
+      "name": "Allocation Slider",
+      "manifest": "023-allocation-slider/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-market-snapshot",
+      "name": "Market Snapshot",
+      "manifest": "023-market-snapshot/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-price-sparkline",
+      "name": "Price Sparkline",
+      "manifest": "023-price-sparkline/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-theme-toggle",
+      "name": "Theme Toggle",
+      "manifest": "023-theme-toggle/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-profile-menu",
+      "name": "Profile Menu",
+      "manifest": "023-profile-menu/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-mobile-navigation",
+      "name": "Mobile Navigation",
+      "manifest": "023-mobile-navigation/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "023-asset-selector",
+      "name": "Asset Selector",
+      "manifest": "023-asset-selector/component.json",
+      "status": "extracted"
     }
   ]
 }
