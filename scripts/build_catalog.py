@@ -1,4 +1,4 @@
-﻿import json
+import json
 from pathlib import Path
 from collections import Counter
 
@@ -29,6 +29,9 @@ def relative(path):
 
 def build():
     registry = read_json(REGISTRY / "registry.json")
+    previous = read_json(OUTPUT) if OUTPUT.is_file() else {"items": []}
+    previous_by_id = {item["id"]: item for item in previous.get("items", [])
+                      if isinstance(item, dict) and isinstance(item.get("id"), str)}
 
     items = []
     seen = set()
@@ -112,17 +115,19 @@ def build():
                 if path.is_file():
                     sources[key] = relative(path)
 
+            identifier = kind + ":" + directory.name
+            existing = previous_by_id.get(identifier, {})
             items.append({
-                "id": kind + ":" + directory.name,
+                "id": identifier,
                 "name": directory.name.replace("-", " ").title(),
                 "type": kind,
                 "category": kind,
-                "version": "unknown",
+                "version": existing.get("version", "unknown"),
                 "status": "registered",
                 "preview": sources.get("html"),
                 "sources": sources,
                 "origin": {},
-                "validation": {}
+                "validation": existing.get("validation", {})
             })
 
     counts = Counter(item["type"] for item in items)
@@ -138,7 +143,7 @@ def build():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
     OUTPUT.write_text(
-        json.dumps(catalog, indent=2, ensure_ascii=False),
+        json.dumps(catalog, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8"
     )
 

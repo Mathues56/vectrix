@@ -1,4 +1,4 @@
-﻿name: Vectrix Quality Gate
+name: Vectrix Quality Gate
 
 on:
   push:
@@ -127,7 +127,9 @@ jobs:
       - name: Validate applications
         run: |
           node --check apps/explorer/script.js
-          node --check apps/docs/script.js
+          python -m py_compile scripts/validate_docs.py
+          python -m unittest discover -s tests/docs -v
+          python scripts/validate_docs.py
 
       - name: Build component catalog
         run: |
