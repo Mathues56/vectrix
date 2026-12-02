@@ -119,7 +119,7 @@ def build():
             existing = previous_by_id.get(identifier, {})
             items.append({
                 "id": identifier,
-                "name": directory.name.replace("-", " ").title(),
+                "name": existing.get("name", directory.name.replace("-", " ").title()),
                 "type": kind,
                 "category": kind,
                 "version": existing.get("version", "unknown"),
