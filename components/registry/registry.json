@@ -2599,6 +2599,36 @@
       "name": "Timeline Navigator",
       "manifest": "022-timeline-navigator/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "022-period-selector",
+      "name": "Period Selector",
+      "manifest": "022-period-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-market-search",
+      "name": "Market Search",
+      "manifest": "022-market-search/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-index-summary-card",
+      "name": "Index Summary Card",
+      "manifest": "022-index-summary-card/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-performance-heatmap",
+      "name": "Performance Heatmap",
+      "manifest": "022-performance-heatmap/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "022-distribution-gauge",
+      "name": "Distribution Gauge",
+      "manifest": "022-distribution-gauge/component.json",
+      "status": "extracted"
     }
   ]
 }
