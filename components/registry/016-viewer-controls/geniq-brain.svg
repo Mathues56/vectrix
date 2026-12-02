@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 800 600"
+role="img"
+aria-labelledby="title description">
+
+<title id="title">Geniq Brain Visualization</title>
+<desc id="description">
+Original illustrative anatomical visualization.
+Not intended for clinical use.
+</desc>
+
+<defs>
+  <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#C5B5F4"/>
+    <stop offset="45%" stop-color="#8072C9"/>
+    <stop offset="100%" stop-color="#40356B"/>
+  </linearGradient>
+
+  <linearGradient id="lower" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#9989DE"/>
+    <stop offset="100%" stop-color="#51447D"/>
+  </linearGradient>
+
+  <radialGradient id="light">
+    <stop offset="0%" stop-color="#EEE7FF"
+          stop-opacity=".3"/>
+    <stop offset="100%" stop-color="#EEE7FF"
+          stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<g stroke="#B4A3E5" stroke-width="2">
+
+  <path fill="url(#lower)"
+    d="M430 370
+       C460 405 470 438 462 474
+       L430 500
+       C418 469 416 438 391 412 Z"/>
+
+  <path fill="url(#lower)"
+    d="M490 336
+       C557 323 614 365 608 407
+       C602 449 545 474 499 452
+       C456 430 453 375 490 336 Z"/>
+
+  <path fill="url(#surface)"
+    d="M161 276
+       C135 233 159 184 205 165
+       C214 119 265 94 307 112
+       C343 74 403 78 438 111
+       C492 83 546 111 563 151
+       C614 158 647 198 638 241
+       C681 275 669 329 625 354
+       C611 394 561 418 514 400
+       C472 435 425 429 392 407
+       C347 431 292 411 275 380
+       C223 392 178 354 177 315
+       C154 306 147 293 161 276 Z"/>
+
+</g>
+
+<g fill="none"
+   stroke="#40345F"
+   stroke-width="9"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   opacity=".55">
+
+  <path d="M207 171 C245 163 271 188 255 222
+           S224 264 255 291"/>
+
+  <path d="M310 116 C293 151 328 166 310 202
+           S285 252 327 273"/>
+
+  <path d="M385 105 C415 145 368 170 396 208
+           S445 248 408 282"/>
+
+  <path d="M461 122 C433 158 473 190 459 227
+           S433 279 471 303"/>
+
+  <path d="M547 157 C510 177 539 215 518 245
+           S493 279 530 307"/>
+
+  <path d="M600 206 C566 227 599 263 570 290
+           S550 338 586 352"/>
+
+  <path d="M179 310 C217 289 228 332 265 338
+           S312 316 340 350"/>
+
+  <path d="M337 278 C360 303 337 332 372 355
+           S423 357 440 391"/>
+
+  <path d="M442 310 C479 332 469 369 507 390"/>
+
+</g>
+
+<g fill="none"
+   stroke="#D7C9F8"
+   stroke-width="4"
+   stroke-linecap="round"
+   opacity=".65">
+
+  <path d="M217 181 Q251 183 241 220"/>
+  <path d="M322 128 Q300 155 323 177"/>
+  <path d="M395 126 Q417 151 399 176"/>
+  <path d="M473 139 Q453 169 477 190"/>
+  <path d="M554 180 Q532 205 548 224"/>
+  <path d="M190 319 Q218 311 235 340"/>
+  <path d="M355 299 Q365 325 388 334"/>
+
+  <path d="M489 365 Q536 345 579 380"/>
+  <path d="M481 386 Q535 368 593 400"/>
+  <path d="M490 408 Q535 390 580 426"/>
+  <path d="M508 429 Q542 415 561 442"/>
+
+</g>
+
+<ellipse cx="335" cy="190"
+         rx="190" ry="120"
+         fill="url(#light)"/>
+
+</svg>
