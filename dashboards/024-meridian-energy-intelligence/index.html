@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meridian | VECTRIX Dashboard 024</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="vx24" id="vx24">
+<aside class="vx-sidebar" id="vxSidebar">
+ <div class="vx-brand"><span class="vx-brand-symbol">◇</span><strong>meridian<span class="accent">.</span></strong><button class="icon-btn collapse" id="vxCollapse" aria-label="Collapse navigation">☰</button></div>
+ <div class="nav-body"><div class="eyebrow">WORKSPACE</div><nav id="vxNavigation">
+  <button class="nav active" data-view="dashboard"><span data-icon="dashboard"></span>Dashboard</button>
+  <button class="nav" data-view="vessels"><span data-icon="ship"></span>Vessel Tracker</button>
+  <button class="nav" data-view="pricing"><span data-icon="dollar"></span>Pricing Window</button>
+  <button class="nav" data-view="live"><span data-icon="chart"></span>Live Prices</button>
+  <button class="nav" data-view="stocks"><span data-icon="layers"></span>Stock Tool</button>
+  <button class="nav" data-view="countries"><span data-icon="globe"></span>Country Data</button>
+  <button class="nav" data-view="arbitrage"><span data-icon="arrows"></span>Arbitrage Grid</button>
+  <button class="nav" data-view="map"><span data-icon="map"></span>Energy Map</button>
+  <button class="nav" data-view="notifications"><span data-icon="bell"></span>Notifications <b>2</b></button>
+ </nav>
+ <div class="eyebrow nav-spaced">PREFERENCES</div>
+ <button class="nav" id="vxTheme"><span data-icon="moon"></span>Appearance</button>
+ <button class="nav" id="vxHelp"><span data-icon="help"></span>Help &amp; support</button>
+ </div>
+ <div class="nav-footer"><div class="plan"><strong>Research workspace</strong><span>DEMO</span><p>Analytics preview environment</p><div class="progress"><i></i></div></div><button class="profile" id="vxProfile"><span class="avatar">MA</span><span><strong>Market Analyst</strong><small>Demo account</small></span><span data-icon="more"></span></button></div>
+</aside>
+<div id="vxShade" class="mobile-shade" hidden></div>
+<main class="vx-main">
+ <header class="topbar"><div class="top-left"><button class="icon-btn menu-toggle" id="vxMenu" aria-label="Open navigation"><span data-icon="menu"></span></button><span class="muted">Workspace</span><span class="muted">/</span><strong id="vxPageName">Market Overview</strong><span class="divider"></span><span class="sim-status"><i></i>Market simulator <span class="muted">/ operational preview</span></span></div><div class="top-right"><span id="vxClock" class="muted">UTC</span><button class="icon-btn" id="vxTopSearch" aria-label="Search"><span data-icon="search"></span></button><button class="icon-btn" id="vxTopNotifications" aria-label="Notifications"><span data-icon="bell"></span></button><span class="avatar">MA</span></div></header>
+ <section class="heading"><div><div class="eyebrow">ENERGY MARKET INTELLIGENCE / REGION 01</div><div class="heading-title"><h1 id="vxTitle">West Africa markets</h1><span class="demo-pill"><i></i>SIMULATED DATA</span></div><p>Refined products, arbitrage and regional stock intelligence.</p></div><div class="heading-actions"><button class="btn" id="vxRefresh"><span data-icon="refresh"></span> Refresh</button><button class="btn dark-btn" id="vxExport"><span data-icon="download"></span> Export report</button></div></section>
+ <section class="filterbar"><div class="filter-controls"><span class="eyebrow">MARKET FILTERS</span>
+ <label class="filter"><span data-icon="pin"></span><select id="vxLocation"><option value="all">West Africa</option><option value="lagos">Lagos · Nigeria</option><option value="tema">Tema · Ghana</option><option value="abidjan">Abidjan · Côte d'Ivoire</option><option value="lome">Lomé · Togo</option></select></label>
+ <label class="filter"><span data-icon="package"></span><select id="vxProduct"><option value="AGO">AGO / Gasoil</option><option value="PMS">PMS / Gasoline</option><option value="ATK">ATK / Jet fuel</option></select></label>
+ <label class="filter"><span data-icon="ruler"></span><select id="vxUnits"><option value="KT">Kilotonnes · KT</option><option value="MT">Metric tonnes · MT</option></select></label>
+ <button class="text-btn" id="vxResetFilters"><span data-icon="refresh"></span> Reset</button></div><div class="filter-chips" id="vxActiveFilters"></div></section>
+ <div class="content-grid">
+  <section class="panel arb" id="vxArbArea"><header class="panel-head"><h2><span data-icon="arrows"></span> Arbitrage <small>3 markets</small></h2><button class="icon-btn" id="vxArbOptions" aria-label="Arbitrage options"><span data-icon="more"></span></button></header><div class="arb-toolbar"><strong>O/S Lomé → Ex-Depot</strong><button class="tiny-btn" id="vxAddPort"><span data-icon="plus"></span> Port</button></div><div class="port-tags" id="vxPortTags"></div><div id="vxArbGroups"></div><div class="section-title"><strong>Arbitrage spreads</strong><span>USD/MT</span></div><div class="spread-list" id="vxSpreadList"></div></section>
+  <div class="middle">
+   <section class="panel pricing" id="vxPricingArea"><header class="panel-head"><h2><span data-icon="table"></span> Pricing Window <i class="live-dot"></i></h2><div class="head-tools"><small id="vxPricingContext">West Africa</small><button class="tiny-btn" id="vxImport"><span data-icon="upload"></span> Import CSV</button><button class="icon-btn" id="vxPricingMore" aria-label="Pricing options"><span data-icon="more"></span></button></div></header>
+   <div class="pricing-tools"><div class="tabs" id="vxProductTabs"><button class="active" data-product="AGO">AGO</button><button data-product="ATK">ATK</button><button data-product="PMS">PMS</button></div><div class="search-control"><span data-icon="search"></span><input type="search" id="vxSearch" placeholder="Search market..."></div><button class="tiny-btn filter-toggle active" id="vxBidOffer"><span data-icon="filter"></span><span>Bid / Offer</span></button></div>
+   <div class="table-scroll"><table class="market-table"><thead><tr><th><button data-sort="type">TYPE ↕</button></th><th>GRADE</th><th><button data-sort="quantity">QTY ↕</button></th><th>LAYCAN</th><th>VERSUS</th><th>ESC/DESC</th><th>PRICING</th><th><button data-sort="premium">PREM ↕</button></th><th></th></tr></thead><tbody id="vxMarketRows"></tbody></table></div><footer class="table-foot"><span id="vxObservationCount">0 observations</span><span>Research only · Non-executable indications</span></footer></section>
+   <section class="panel"><button class="accordion" id="vxPriceToggle"><span><span data-icon="chevron"></span> <strong>Reference prices</strong><small>Indicative USD/MT</small></span><span data-icon="plus"></span></button><div class="reference-body" id="vxReferenceBody" hidden></div></section>
+   <section class="panel map-panel" id="vxMapArea"><header class="panel-head"><h2><span data-icon="map"></span> Energy Map <small>WEST AFRICA</small></h2><div class="head-tools"><button class="tiny-btn" id="vxMapFit"><span data-icon="maximize"></span> Fit region</button><button class="icon-btn" id="vxMapLayer" aria-label="Map style"><span data-icon="layers"></span></button></div></header><div class="map-area"><div id="vxRealMap" role="application" aria-label="Geographic map of four West African cities"></div><div class="map-info"><span>MARKET LOCATIONS</span><strong id="vxMapSelected">4 regional ports</strong><small id="vxMapDetail">Select a marker to inspect its market</small></div></div><footer class="map-foot"><span><i></i>Trading hub</span><span>OpenStreetMap geography · Simulated market values</span></footer></section>
+  </div>
+  <section class="panel stocks" id="vxStockArea"><header class="panel-head"><h2><span data-icon="chart"></span> Stocks intelligence</h2><button class="icon-btn" id="vxStockInfo" aria-label="Stock information"><span data-icon="help"></span></button></header><div class="stock-tabbar"><div class="tabs" id="vxStockTabs"><button class="active" data-stock="AGO">AGO</button><button data-stock="ATK">ATK</button><button data-stock="PMS">PMS</button></div><span id="vxStockUnit">KT</span></div>
+   <section class="stock-block"><div class="stock-heading"><div><small>01 / INVENTORY</small><h3>Stock levels</h3></div><span class="growth" id="vxStockChange">+12.4%</span></div><div class="stock-total" id="vxStockTotal">284.8 <small>KT</small></div><div class="svg-chart" id="vxLevelsChart"></div><div class="chart-key"><span><i></i>Current</span><span><i class="previous"></i>Previous</span></div></section>
+   <section class="stock-block"><div class="stock-heading"><div><small>02 / POSITION</small><h3>Average stock position</h3></div><button class="icon-btn" id="vxPositionDetails" aria-label="Position details"><span data-icon="arrow"></span></button></div><div class="svg-chart position" id="vxPositionChart"></div></section>
+   <section class="stock-block"><div class="stock-heading"><div><small>03 / VARIANCE</small><h3>Stock balances</h3></div></div><div class="tabs density" id="vxDensityTabs"><button class="active" data-density="300">300ppm</button><button data-density="500">500ppm</button><button data-density="50">ULSD</button></div><div class="svg-chart balance" id="vxBalanceChart"></div></section>
+  </section>
+ </div>
+</main>
+<footer class="ticker" id="vxTicker"><span class="ticker-label"><span data-icon="radio"></span> MARKET BRIEF</span><div class="ticker-window"><div class="ticker-content">SIMULATION · Regional arbitrage analysis available · Indicative stock levels updated in the dashboard · All displayed market figures are fictional and provided for interface testing</div></div><button id="vxTickerPause" aria-label="Pause ticker">Ⅱ</button></footer>
+<div id="vxDetailOverlay" class="detail-overlay" hidden></div><aside id="vxDetailDrawer" class="detail-drawer" hidden aria-label="Market details"><header><div><small>MERIDIAN / MARKET INTELLIGENCE</small><h2 id="vxDetailTitle">Market details</h2></div><button class="icon-btn" id="vxCloseDetail" aria-label="Close details">×</button></header><div class="detail-body" id="vxDetailContent"></div></aside>
+<div class="toast" id="vxToast" role="status" aria-live="polite"></div><input type="file" id="vxImportInput" accept=".csv,text/csv" hidden>
+</div>
+<script src="./script.js"></script>
+</body></html>
