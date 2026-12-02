@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - 'foundation/**'
+      - 'feature/dashboard-023-fluxgrid-market-intelligence'
   pull_request:
     branches:
       - main
@@ -134,6 +135,14 @@ jobs:
           node --check apps/docs/script.js
           node --check apps/explorer/studio/studio.js
           node --check apps/explorer/studio/highlighter.js
+
+      - name: Validate docs and extraction audit
+        run: |
+          python -m py_compile scripts/validate_docs.py scripts/audit_extractions.py
+          python -m unittest discover -s tests/docs -v
+          python -m unittest discover -s tests/audit -v
+          python scripts/validate_docs.py
+          python scripts/audit_extractions.py
 
       - name: Verify catalog is reproducible
         run: |
