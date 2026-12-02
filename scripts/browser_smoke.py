@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLES = sorted(p.name for p in (ROOT / "components" / "registry").iterdir()
-                 if p.is_dir() and p.name.startswith(("022-", "023-")))
+                 if p.is_dir() and p.name.startswith(("021-", "022-", "023-")))
 
 
 PROBE = r"""<script>
