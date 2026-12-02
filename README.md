@@ -38,9 +38,9 @@ visual systems and purposeful motion.
 ## Featured Dashboard
 
 <div align="center">
-  <img src="./branding/showcase/geniq-dashboard.svg"
+  <img src="./branding/showcase/geniq-showcase.png"
        width="100%"
-       alt="Geniq Health Intelligence interface representation">
+       alt="Geniq Healthcare Interface Showcase">
 </div>
 
 ### Geniq Health Intelligence
@@ -48,10 +48,13 @@ visual systems and purposeful motion.
 Healthcare interface concept featuring anatomical visualization,
 interactive charts, vital metrics and modular interface systems.
 
-Original vector representation of the dashboard layout. Not a runtime
-screenshot; all data is fictional.
+Edited design reference. Not a runtime screenshot.
 
 [Explore dashboard implementation](./dashboards/016-geniq-health-intelligence/)
+
+> Visual presentation only. The showcase image is not part of any component
+> or distribution package, and public redistribution rights still require
+> confirmation. See ATTRIBUTIONS.md.
 
 ## Showcase
 

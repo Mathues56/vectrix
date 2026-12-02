@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - 'foundation/**'
+      - 'feature/dashboard-023-fluxgrid-market-intelligence'
   pull_request:
     branches:
       - main
