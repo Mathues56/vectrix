@@ -65,7 +65,7 @@
     "staticReview": true,
     "browserTested": false,
     "visualParity": false,
-    "approved": true
+    "approved": false
   },
   "status": "extracted"
 }
