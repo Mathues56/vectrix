@@ -145,6 +145,12 @@ jobs:
           python scripts/validate_docs.py
           python scripts/audit_extractions.py
 
+      - name: Validate standalone component previews
+        run: |
+          python -m unittest discover -s tests/previews -v
+          python scripts/validate_previews.py
+          for file in components/registry/022-*/script.js components/registry/023-*/script.js; do node --check "$file"; done
+
       - name: Verify catalog is reproducible
         run: |
           python scripts/build_catalog.py
