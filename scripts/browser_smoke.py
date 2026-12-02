@@ -11,16 +11,9 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SAMPLES = [
-    "022-interactive-area-chart", "022-market-search",
-    "022-index-summary-card", "022-performance-heatmap",
-    "022-distribution-gauge", "022-grouped-watchlist",
-    "022-stock-screener", "022-mobile-market-navigation",
-    "023-market-overview-strip", "023-asset-watchlist",
-    "023-quick-movers", "023-volume-chart", "023-order-book",
-    "023-scenario-builder", "023-market-snapshot",
-    "023-theme-toggle", "023-profile-menu", "023-mobile-navigation"
-]
+SAMPLES = sorted(p.name for p in (ROOT / "components" / "registry").iterdir()
+                 if p.is_dir() and p.name.startswith(("022-", "023-")))
+
 
 PROBE = r"""<script>
 window.__vxErrors=[];
@@ -39,6 +32,18 @@ if(get("#summaryPrice")&&get("#summaryPrice").textContent==="$0")errors.push("Su
 if(get("#marketChart")&&!get("#marketChart").width)errors.push("Canvas not initialized");
 if(get("#toggleTheme")){const old=get("#app").dataset.theme;get("#toggleTheme").click();if(get("#app").dataset.theme===old)errors.push("Theme did not toggle")}
 if(get("#previewTheme")){const old=get("#app").dataset.theme;get("#previewTheme").click();if(get("#app").dataset.theme===old)errors.push("Preview theme did not toggle")}
+const activate=(selector,activeClass="active")=>{const b=get(selector);if(!b)return;b.click();if(activeClass&&!b.classList.contains(activeClass))errors.push("Control did not respond: "+selector)};
+activate('#chartMode [data-chart="change"]');
+activate('#periods [data-period="7D"]');
+activate('#bookModes [data-book="ask"]');
+activate('#moversTabs [data-mode="losers"]');
+activate('#watchFilters [data-filter="favorite"]');
+activate('#scenarioMode [data-side="short"]');
+activate('#heatmap [data-period="1M"]');
+if(get("#profileButton")){get("#profileButton").click();if(get("#profileMenu").hidden)errors.push("Profile menu did not open")}
+if(get("#search")){const i=get("#search");i.value="sol";i.dispatchEvent(new Event("input",{bubbles:true}));const res=get("#searchMatches")||get("#searchResults");if(res&&res.hidden)errors.push("Search results hidden")}
+if(get("#marketFilter")){get("#marketFilter").value="stocks";get("#marketFilter").dispatchEvent(new Event("change",{bubbles:true}));if(!get("#screenerBody").children.length)errors.push("Market filter rendered no rows")}
+
 const root=document.documentElement;
 if(window.innerWidth<500&&root.scrollWidth>window.innerWidth+6)errors.push("Horizontal overflow "+root.scrollWidth+"/"+window.innerWidth);
 document.body.dataset.vxSmoke=errors.length?"FAIL:"+errors.join("|"):"PASS";
@@ -63,7 +68,7 @@ def main() -> int:
             file = folder / "__vx_browser_smoke.html"
             file.write_text(altered, encoding="utf-8")
             try:
-                for viewport in ("1440,900", "390,844"):
+                for viewport in ("1440,900", "768,960", "390,844"):
                     result = subprocess.run([
                         chrome, "--headless=new", "--no-sandbox", "--disable-gpu",
                         "--disable-dev-shm-usage", "--disable-background-networking",
