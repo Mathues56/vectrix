@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vectrix Documentation</title>
+  <link rel="icon" href="../../branding/icons/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <a class="brand" href="#introduction">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M5 7L32 57L59 7M20 7L32 30L44 7"
+        fill="none" stroke="currentColor"
+        stroke-width="5" stroke-linejoin="round"
+        stroke-linecap="round"/>
+    </svg>
+    <strong>VECTRIX</strong>
+    <span>Docs</span>
+  </a>
+
+  <div class="header-actions">
+    <button id="search-button">Search <kbd>/</kbd></button>
+    <button id="theme" aria-label="Toggle theme">Theme</button>
+    <a href="../explorer/">Explorer</a>
+    <a href="https://github.com/Mathues56/vectrix">GitHub</a>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <nav id="navigation" aria-label="Documentation"></nav>
+  </aside>
+
+  <main id="content" tabindex="-1"></main>
+
+  <aside class="outline">
+    <span>ON THIS PAGE</span>
+    <nav id="outline"></nav>
+  </aside>
+
+</div>
+
+<dialog id="search-dialog">
+  <div class="search-header">
+    <input id="search" placeholder="Search documentation..."
+      aria-label="Search documentation">
+    <button id="close-search" aria-label="Close search">Esc</button>
+  </div>
+  <div id="search-results"></div>
+</dialog>
+
+<div id="toast" role="status" hidden></div>
+
+</body>
+</html>
