@@ -151,6 +151,9 @@ jobs:
           python scripts/validate_previews.py
           for file in components/registry/022-*/script.js components/registry/023-*/script.js; do node --check "$file"; done
 
+      - name: Browser smoke preview groups (Chrome, no dependency installs)
+        run: python scripts/browser_smoke.py
+
       - name: Verify catalog is reproducible
         run: |
           python scripts/build_catalog.py
