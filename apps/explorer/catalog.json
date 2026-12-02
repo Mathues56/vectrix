@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "name": "Vectrix",
   "counts": {
-    "component": 416,
-    "dashboard": 20,
+    "component": 421,
+    "dashboard": 21,
     "collection": 1
   },
   "warnings": [],
@@ -12590,6 +12590,164 @@
       }
     },
     {
+      "id": "021-candlestick-chart",
+      "name": "Candlestick Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-candlestick-chart/index.html",
+      "sources": {
+        "html": "components/registry/021-candlestick-chart/index.html",
+        "css": "components/registry/021-candlestick-chart/styles.css",
+        "javascript": "components/registry/021-candlestick-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".chart-container",
+        "functions": [
+          "drawChart",
+          "showTooltip",
+          "handlePointer",
+          "zoom"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-volume-chart",
+      "name": "Volume Chart",
+      "type": "component",
+      "category": "charts",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-volume-chart/index.html",
+      "sources": {
+        "html": "components/registry/021-volume-chart/index.html",
+        "css": "components/registry/021-volume-chart/styles.css",
+        "javascript": "components/registry/021-volume-chart/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".chart-container",
+        "functions": [
+          "drawChart",
+          "showTooltip",
+          "handlePointer",
+          "zoom"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-timeframe-selector",
+      "name": "Timeframe Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-timeframe-selector/index.html",
+      "sources": {
+        "html": "components/registry/021-timeframe-selector/index.html",
+        "css": "components/registry/021-timeframe-selector/styles.css",
+        "javascript": "components/registry/021-timeframe-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#timeframes",
+        "functions": [
+          "loadSeries",
+          "generateSeries"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-asset-selector",
+      "name": "Asset Selector",
+      "type": "component",
+      "category": "controls",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-asset-selector/index.html",
+      "sources": {
+        "html": "components/registry/021-asset-selector/index.html",
+        "css": "components/registry/021-asset-selector/styles.css",
+        "javascript": "components/registry/021-asset-selector/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": "#assetPicker",
+        "functions": [
+          "selectAsset",
+          "loadSeries"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
+      "id": "021-market-search",
+      "name": "Market Search",
+      "type": "component",
+      "category": "forms",
+      "version": "1.0.0",
+      "status": "extracted",
+      "preview": "components/registry/021-market-search/index.html",
+      "sources": {
+        "html": "components/registry/021-market-search/index.html",
+        "css": "components/registry/021-market-search/styles.css",
+        "javascript": "components/registry/021-market-search/script.js"
+      },
+      "origin": {
+        "dashboard": "021",
+        "version": "V1",
+        "commit": "1b32ee31a3fe09cba133114f6a5389d59196c291",
+        "path": "dashboards/021-ember-market-intelligence/",
+        "selector": ".search",
+        "functions": [
+          "renderTable"
+        ]
+      },
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
+      }
+    },
+    {
       "id": "dashboard:001-financial-intelligence",
       "name": "001 Financial Intelligence",
       "type": "dashboard",
@@ -12905,6 +13063,22 @@
         "html": "dashboards/020-prism-financial-intelligence/index.html",
         "css": "dashboards/020-prism-financial-intelligence/styles.css",
         "javascript": "dashboards/020-prism-financial-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {}
+    },
+    {
+      "id": "dashboard:021-ember-market-intelligence",
+      "name": "021 Ember Market Intelligence",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "unknown",
+      "status": "registered",
+      "preview": "dashboards/021-ember-market-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/021-ember-market-intelligence/index.html",
+        "css": "dashboards/021-ember-market-intelligence/styles.css",
+        "javascript": "dashboards/021-ember-market-intelligence/script.js"
       },
       "origin": {},
       "validation": {}

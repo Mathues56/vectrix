@@ -2497,6 +2497,36 @@
       "name": "Review Card",
       "manifest": "travel-review-card/component.json",
       "status": "extracted"
+    },
+    {
+      "id": "021-candlestick-chart",
+      "name": "Candlestick Chart",
+      "manifest": "021-candlestick-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-volume-chart",
+      "name": "Volume Chart",
+      "manifest": "021-volume-chart/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-timeframe-selector",
+      "name": "Timeframe Selector",
+      "manifest": "021-timeframe-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-asset-selector",
+      "name": "Asset Selector",
+      "manifest": "021-asset-selector/component.json",
+      "status": "extracted"
+    },
+    {
+      "id": "021-market-search",
+      "name": "Market Search",
+      "manifest": "021-market-search/component.json",
+      "status": "extracted"
     }
   ]
 }
