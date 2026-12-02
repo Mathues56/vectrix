@@ -102,19 +102,24 @@ def find_component(identifier):
     )
 
 
+def count_directories(base):
+
+    if not base.is_dir():
+        return 0
+
+    return sum(
+        path.is_dir()
+        for path in base.iterdir()
+    )
+
+
 def info(args):
 
     entries = load_registry()
 
-    dashboard_count = sum(
-        p.is_dir()
-        for p in (ROOT / "dashboards").iterdir()
-    )
+    dashboard_count = count_directories(ROOT / "dashboards")
 
-    collection_count = sum(
-        p.is_dir()
-        for p in (ROOT / "collections").iterdir()
-    )
+    collection_count = count_directories(ROOT / "collections")
 
     banner()
 

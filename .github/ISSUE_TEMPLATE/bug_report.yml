@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible Vectrix issue
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component identifier
+      placeholder: travel-horizontal-calendar
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the observed issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: This report contains no sensitive information.
+          required: true

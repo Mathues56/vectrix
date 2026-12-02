@@ -1,0 +1,91 @@
+name: Vectrix Distribution Quality
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "src/vectrix_cli/**"
+      - "scripts/packaging/**"
+      - "tests/distribution/**"
+      - "pyproject.toml"
+      - ".github/workflows/distribution.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "src/vectrix_cli/**"
+      - "scripts/packaging/**"
+      - "tests/distribution/**"
+      - "pyproject.toml"
+      - ".github/workflows/distribution.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: distribution-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+
+  distribution:
+
+    name: Distribution - ${{ matrix.os }} - Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - windows-latest
+          - ubuntu-latest
+          - macos-latest
+        python:
+          - "3.10"
+          - "3.12"
+          - "3.13"
+
+    steps:
+
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Verify environment
+        run: |
+          python --version
+
+      - name: Compile distribution engines
+        run: |
+          python -m py_compile scripts/packaging/assemble_distribution.py
+          python -m py_compile scripts/packaging/build_distribution.py
+          python -m py_compile scripts/packaging/build_embedded.py
+          python -m py_compile scripts/packaging/verify_integrity.py
+          python -m py_compile scripts/packaging/verify_reproducibility.py
+          python -m py_compile scripts/packaging/verify_wheel.py
+          python -m py_compile scripts/packaging/finalize_distribution.py
+          python -m py_compile src/vectrix_cli/launcher.py
+          python -m py_compile src/vectrix_cli/runtime.py
+
+      - name: Automated distribution tests
+        run: |
+          python -m unittest discover -s tests/distribution -v
+
+      - name: Run distribution finalizer
+        run: python scripts/packaging/finalize_distribution.py
+
+      - name: Upload distribution report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vectrix-distribution-${{ matrix.os }}-${{ matrix.python }}
+          path: reports/distribution/*.json
+          if-no-files-found: warn
+          retention-days: 14

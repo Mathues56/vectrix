@@ -1,0 +1,227 @@
+﻿/* VECTRIX SOURCE STUDIO V1 */
+
+.detail.vx-expanded {
+  width: calc(100vw - 24px);
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+}
+
+.vx-studio-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.vx-studio-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.vx-studio-action:hover {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.vx-studio-action.active {
+  color: var(--text);
+  border-color: var(--border);
+  background: var(--surface-hover);
+}
+
+.vx-studio-action svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.vx-studio-body {
+  min-width: 0;
+}
+
+.vx-studio-body.vx-split {
+  display: grid;
+  grid-template-columns:
+    minmax(0,1fr)
+    minmax(0,1fr);
+}
+
+.vx-split #preview-panel {
+  min-width: 0;
+  border-right: 1px solid var(--border);
+}
+
+.vx-split #code-panel {
+  min-width: 0;
+}
+
+.vx-split .preview-tools {
+  flex-wrap: wrap;
+}
+
+.vx-split #live-preview {
+  height: 510px;
+}
+
+.vx-code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 17px;
+  border-bottom: 1px solid var(--border);
+  font-family: Consolas,monospace;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.vx-file-identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.vx-language-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #db8d65;
+}
+
+.vx-code-header[data-language="css"]
+.vx-language-dot {
+  background: #82a9f0;
+}
+
+.vx-code-header[data-language="javascript"]
+.vx-language-dot {
+  background: #e7ca66;
+}
+
+.vx-code-scroll {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr);
+  height: min(62vh,650px);
+  overflow: auto;
+  background: #0d0e10;
+  color: #d5d8df;
+}
+
+.vx-line-numbers {
+  position: sticky;
+  left: 0;
+  align-self: stretch;
+  min-width: 48px;
+  padding: 20px 12px;
+  background: #0d0e10;
+  color: #656a74;
+  text-align: right;
+  white-space: pre;
+  user-select: none;
+  font: 12px/1.8 Consolas,monospace;
+  border-right: 1px solid #202227;
+}
+
+#code-panel .vx-code-scroll pre {
+  height: auto;
+  min-width: max-content;
+  overflow: visible;
+  padding: 20px 18px;
+  font: 12px/1.8 Consolas,monospace;
+  tab-size: 2;
+}
+
+.vx-token-comment   { color: #828b96; }
+.vx-token-string    { color: #b5db91; }
+.vx-token-keyword   { color: #ceacf0; }
+.vx-token-number    { color: #edb389; }
+.vx-token-tag       { color: #e89b9e; }
+.vx-token-attribute { color: #e4c786; }
+.vx-token-property  { color: #8dc3ef; }
+.vx-token-selector  { color: #e4c786; }
+.vx-token-function  { color: #91bcef; }
+.vx-token-literal   { color: #ceacf0; }
+
+html[data-theme="light"] .vx-code-scroll,
+html[data-theme="light"] .vx-line-numbers {
+  background: #fafafa;
+  color: #292e36;
+}
+
+html[data-theme="light"] .vx-line-numbers {
+  color: #777;
+  border-color: #e6e6e6;
+}
+
+html[data-theme="light"] .vx-token-comment {
+  color: #69737b;
+}
+
+html[data-theme="light"] .vx-token-string {
+  color: #397b36;
+}
+
+html[data-theme="light"] .vx-token-keyword,
+html[data-theme="light"] .vx-token-literal {
+  color: #8036a0;
+}
+
+html[data-theme="light"] .vx-token-tag {
+  color: #b1374e;
+}
+
+html[data-theme="light"] .vx-token-number,
+html[data-theme="light"] .vx-token-selector,
+html[data-theme="light"] .vx-token-attribute {
+  color: #91620a;
+}
+
+html[data-theme="light"] .vx-token-property,
+html[data-theme="light"] .vx-token-function {
+  color: #235ba3;
+}
+
+.vx-split .vx-code-scroll {
+  height: 510px;
+}
+
+.vx-studio-action:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+@media(max-width:900px) {
+
+  .vx-studio-body.vx-split {
+    display: block;
+  }
+
+  .vx-split #preview-panel {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .vx-split #live-preview {
+    height: 350px;
+  }
+
+  .vx-split .vx-code-scroll {
+    height: 400px;
+  }
+
+  .vx-studio-actions {
+    width: 100%;
+  }
+}
