@@ -32,7 +32,7 @@ if(get("#summaryPrice")&&get("#summaryPrice").textContent==="$0")errors.push("Su
 if(get("#marketChart")&&!get("#marketChart").width)errors.push("Canvas not initialized");
 if(get("#toggleTheme")){const old=get("#app").dataset.theme;get("#toggleTheme").click();if(get("#app").dataset.theme===old)errors.push("Theme did not toggle")}
 if(get("#previewTheme")){const old=get("#app").dataset.theme;get("#previewTheme").click();if(get("#app").dataset.theme===old)errors.push("Preview theme did not toggle")}
-const activate=(selector,activeClass="active")=>{const b=get(selector);if(!b)return;b.click();if(activeClass&&!b.classList.contains(activeClass))errors.push("Control did not respond: "+selector)};
+const activate=(selector,activeClass="active")=>{const b=get(selector);if(!b)return;b.click();if(activeClass&&!(get(selector)?.classList.contains(activeClass)))errors.push("Control did not respond: "+selector)};
 activate('#chartMode [data-chart="change"]');
 activate('#periods [data-period="7D"]');
 activate('#bookModes [data-book="ask"]');
