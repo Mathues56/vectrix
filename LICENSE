@@ -27,8 +27,9 @@ Scope of this license
 This MIT license applies only to material whose ownership and redistribution
 rights are confirmed for this project: the original Vectrix source code
 (HTML, CSS, JavaScript, Python), architecture and documentation text, the
-original Vectrix SVG branding artwork, and the original inline SVG icon set
-authored within this repository.
+original Vectrix SVG branding artwork, the original inline SVG icon set
+authored within this repository, and the owner-generated Geniq showcase PNG
+identified in `ATTRIBUTIONS.md`.
 
 It does NOT apply to third-party material. Fonts, external libraries, map data
 and any design references retain their own licenses and terms. Their notices
