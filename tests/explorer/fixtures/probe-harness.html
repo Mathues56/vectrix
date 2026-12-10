@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Preview probe harness</title>
+  <style>
+    body { margin: 0; background: #222; }
+    iframe { width: 320px; height: 180px; border: 1px solid #555; }
+    #outcome { color: #eee; font: 12px monospace; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <iframe id="frame" title="render probe"></iframe>
+  <pre id="outcome">pending</pre>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var sandbox = params.get("sandbox") || "allow-scripts";
+      var frame = document.getElementById("frame");
+      var out = document.getElementById("outcome");
+
+      frame.setAttribute("sandbox", sandbox);
+      frame.src = "render-probe.html";
+
+      window.addEventListener("message", function (event) {
+        if (!event.data || event.data.type !== "vx:probe") return;
+        out.textContent = JSON.stringify({
+          sandbox: sandbox,
+          sheetApplied: event.data.sheetApplied,
+          probeColor: event.data.probeColor,
+          fontFamily: event.data.fontFamily,
+          error: event.data.error
+        });
+      });
+
+    })();
+  </script>
+</body>
+</html>

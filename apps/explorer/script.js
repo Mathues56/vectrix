@@ -51,8 +51,76 @@
     tab: "preview"
   };
 
+  const TYPES = ["component", "dashboard", "collection"];
+  const TARGETS = ["preview", "css", "javascript"];
+
+  function applyUrl(url) {
+    const params = new URLSearchParams(url.search);
+
+    const type = params.get("type");
+    const category = params.get("category");
+    const query = params.get("q");
+    const item = params.get("item");
+    const tab = params.get("tab");
+
+    state.type = TYPES.includes(type) ? type : "component";
+    state.category = category || "all";
+    state.query = query || "";
+    state.limit = 30;
+
+    return {
+      item: item || null,
+      tab: TARGETS.includes(tab) ? tab : "preview"
+    };
+  }
+
+  function writeUrl({ push = false } = {}) {
+    if (restoring) return;
+
+    const url = new URL(location.href);
+
+    if (state.type !== "component") {
+      url.searchParams.set("type", state.type);
+    } else {
+      url.searchParams.delete("type");
+    }
+
+    if (state.category && state.category !== "all") {
+      url.searchParams.set("category", state.category);
+    } else {
+      url.searchParams.delete("category");
+    }
+
+    if (state.query) {
+      url.searchParams.set("q", state.query);
+    } else {
+      url.searchParams.delete("q");
+    }
+
+    if (state.selected) {
+      url.searchParams.set("item", state.selected.id);
+      if (TARGETS.includes(state.tab) && state.tab !== "preview") {
+        url.searchParams.set("tab", state.tab);
+      } else {
+        url.searchParams.delete("tab");
+      }
+    } else {
+      url.searchParams.delete("item");
+      url.searchParams.delete("tab");
+    }
+
+    const next = url.pathname + url.search + url.hash;
+
+    if (next === location.pathname + location.search + location.hash) {
+      return;
+    }
+
+    history[push ? "pushState" : "replaceState"]({ vx: true }, "", next);
+  }
+
   let requestVersion = 0;
   let toastTimer;
+  let restoring = false;
 
   function notify(message) {
     const toast = $("#toast");
@@ -127,6 +195,7 @@
         state.limit = 30;
         updateCategories();
         render();
+        writeUrl();
       };
 
       navigation.append(button);
@@ -229,6 +298,8 @@
           const width = stage.clientWidth;
           const height = stage.clientHeight;
 
+          if (!width || !height) return;
+
           const baseWidth = item.type === "dashboard"
             ? 1440
             : item.type === "collection"
@@ -249,6 +320,8 @@
           frame.style.width = baseWidth + "px";
           frame.style.height = baseHeight + "px";
 
+          // The component's own layout depends on the iframe viewport.
+          // Scaling is only visual, so the frame keeps the full design size.
           frame.style.transform =
             "translate(-50%, -50%) scale(" +
             scale + ")";
@@ -329,7 +402,7 @@
     render();
   }
 
-  function openComponent(item) {
+  function openComponent(item, { fromUrl = false } = {}) {
     state.selected = item;
 
     $("#detail-title").textContent = item.name;
@@ -337,6 +410,17 @@
       "VECTRIX / " + label(item.category).toUpperCase();
 
     $("#detail-id").textContent = item.id;
+
+    const description = $("#detail-description");
+
+    if (description) {
+      const text = typeof item.description === "string"
+        ? item.description.trim()
+        : "";
+
+      description.textContent = text;
+      description.hidden = text === "";
+    }
 
     $("#validation-status").textContent =
       item.validation?.approved === true
@@ -365,14 +449,32 @@
       $("#open-preview").hidden = true;
     }
 
+    const sourceLink = $("#open-source");
+
+    if (sourceLink) {
+      try {
+        const sourcePath = item.sources?.html;
+        sourceLink.href = sourceUrl(sourcePath);
+        sourceLink.hidden = false;
+      } catch {
+        sourceLink.hidden = true;
+      }
+    }
+
     setTab("preview");
-    $("#detail").showModal();
+
+    if (!$("#detail").open) {
+      $("#detail").showModal();
+    }
+
+    if (!fromUrl) {
+      writeUrl({ push: true });
+    }
   }
 
   async function setTab(tab) {
     state.tab = tab;
     const version = ++requestVersion;
-
     $$("#detail-tabs button").forEach(button => {
       const active = button.dataset.tab === tab;
       button.classList.toggle("active",active);
@@ -419,7 +521,10 @@
   };
 
   $$("#detail-tabs button").forEach(button => {
-    button.onclick = () => setTab(button.dataset.tab);
+    button.onclick = () => {
+      setTab(button.dataset.tab);
+      writeUrl();
+    };
   });
 
   $$("#viewport-tabs button").forEach(button => {
@@ -438,16 +543,22 @@
     requestVersion++;
     $("#live-preview").src = "about:blank";
     state.selected = null;
+    state.tab = "preview";
+    writeUrl();
   });
 
   $$("#library-navigation button").forEach(button => {
-    button.onclick = () => changeType(button.dataset.type);
+    button.onclick = () => {
+      changeType(button.dataset.type);
+      writeUrl();
+    };
   });
 
   $("#search").oninput = event => {
     state.query = event.target.value.trim();
     state.limit = 30;
     render();
+    writeUrl();
   };
 
   $("#sort").onchange = event => {
@@ -461,6 +572,7 @@
     state.limit = 30;
     updateCategories();
     render();
+    writeUrl();
   };
 
   $("#load-more").onclick = () => {
@@ -475,6 +587,7 @@
     $("#search").value = "";
     updateCategories();
     render();
+    writeUrl();
   };
 
   document.addEventListener("keydown",event => {
@@ -532,7 +645,28 @@
           state.items.filter(item => item.type === type).length;
       });
 
-      changeType("component");
+      const linked = applyUrl(new URL(location.href));
+
+      if (state.query) {
+        $("#search").value = state.query;
+      }
+
+      changeType(state.type);
+
+      const match = linked.item
+        ? state.items.find(item => item.id === linked.item)
+        : null;
+
+      if (match) {
+        openComponent(match, { fromUrl: true });
+        setTab(linked.tab);
+      }
+
+      history.replaceState(
+        { vx: true },
+        "",
+        location.href
+      );
 
     } catch (error) {
       $("#result-count").textContent = "Catalog unavailable";
@@ -540,6 +674,35 @@
       console.error(error);
     }
   }
+
+  window.addEventListener("popstate", () => {
+    restoring = true;
+
+    try {
+      const linked = applyUrl(new URL(location.href));
+
+      if (state.query) {
+        $("#search").value = state.query;
+      } else {
+        $("#search").value = "";
+      }
+
+      changeType(state.type);
+
+      const match = linked.item
+        ? state.items.find(item => item.id === linked.item)
+        : null;
+
+      if (match) {
+        openComponent(match, { fromUrl: true });
+        setTab(linked.tab);
+      } else if ($("#detail").open) {
+        $("#detail").close();
+      }
+    } finally {
+      restoring = false;
+    }
+  });
 
   initialize();
 

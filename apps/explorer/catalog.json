@@ -3,7 +3,7 @@
   "name": "Vectrix",
   "counts": {
     "component": 466,
-    "dashboard": 23,
+    "dashboard": 24,
     "collection": 1
   },
   "warnings": [],
@@ -14617,7 +14617,8 @@
     },
     {
       "id": "dashboard:001-financial-intelligence",
-      "name": "001 Financial Intelligence",
+      "name": "Financial Intelligence V2",
+      "description": "Version 2 · Refined Edition",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14633,7 +14634,8 @@
     },
     {
       "id": "dashboard:002-workflow-intelligence",
-      "name": "002 Workflow Intelligence",
+      "name": "Workflow Intelligence V4",
+      "description": "V4 · Consolidated Edition",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14649,7 +14651,8 @@
     },
     {
       "id": "dashboard:003-payflow-financial-intelligence",
-      "name": "003 Payflow Financial Intelligence",
+      "name": "Payflow Financial Intelligence V1",
+      "description": "V1 · Precision Banking Edition. Design approved 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14665,7 +14668,8 @@
     },
     {
       "id": "dashboard:004-ember-finance",
-      "name": "004 Ember Finance",
+      "name": "Ember Finance V1",
+      "description": "V1 · Warm Banking Edition",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14681,7 +14685,8 @@
     },
     {
       "id": "dashboard:005-payxel-intelligence",
-      "name": "005 Payxel Intelligence",
+      "name": "Payxel Intelligence V1",
+      "description": "V1 · Liquid Horizon Edition. Design approved 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14697,7 +14702,8 @@
     },
     {
       "id": "dashboard:006-quantix-spatial-intelligence",
-      "name": "006 Quantix Spatial Intelligence",
+      "name": "Quantix Spatial Intelligence V2",
+      "description": "V2 · Spatial Enterprise Edition",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14713,7 +14719,8 @@
     },
     {
       "id": "dashboard:007-pulse-commerce-intelligence",
-      "name": "007 Pulse Commerce Intelligence",
+      "name": "Pulse Commerce Intelligence V1",
+      "description": "V1 · Ember Precision Edition. Design approved 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14729,7 +14736,8 @@
     },
     {
       "id": "dashboard:008-clinical-intelligence",
-      "name": "008 Clinical Intelligence",
+      "name": "Clinical Intelligence V2",
+      "description": "V2 · Emerald Spatial Motion Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14745,7 +14753,8 @@
     },
     {
       "id": "dashboard:009-insighta-ai-intelligence",
-      "name": "009 Insighta Ai Intelligence",
+      "name": "Insighta AI Intelligence V1",
+      "description": "V1 · Violet Neural Motion Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14761,7 +14770,8 @@
     },
     {
       "id": "dashboard:010-kairo-product-intelligence",
-      "name": "010 Kairo Product Intelligence",
+      "name": "Kairo Product Intelligence V1",
+      "description": "V1 · Ember Signal Motion Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14777,7 +14787,8 @@
     },
     {
       "id": "dashboard:011-apex-market-intelligence",
-      "name": "011 Apex Market Intelligence",
+      "name": "Apex Market Intelligence V2",
+      "description": "V2 · Obsidian Terminal Pro Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14793,7 +14804,8 @@
     },
     {
       "id": "dashboard:012-aurevia-financial-intelligence",
-      "name": "012 Aurevia Financial Intelligence",
+      "name": "Aurevia Financial Intelligence V3",
+      "description": "V3 · Aurora Signature 3D Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14809,7 +14821,8 @@
     },
     {
       "id": "dashboard:013-verdantis-financial-intelligence",
-      "name": "013 Verdantis Financial Intelligence",
+      "name": "Verdantis Financial Intelligence V1",
+      "description": "V1 · Emerald Carbon Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14825,7 +14838,8 @@
     },
     {
       "id": "dashboard:014-noventra-financial-intelligence",
-      "name": "014 Noventra Financial Intelligence",
+      "name": "Noventra Financial Intelligence V1",
+      "description": "V1 · Lime Precision Edition. Visual approval: 2026-12-01.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14841,7 +14855,8 @@
     },
     {
       "id": "dashboard:015-finexy-financial-intelligence",
-      "name": "015 Finexy Financial Intelligence",
+      "name": "Finexy — dashboard concept",
+      "description": "Dashboard 015. Approved V2. Open index.html. Vanilla HTML/CSS/JS; fictional demo data only. Stylesheet filename aligned with repository convention.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14857,7 +14872,8 @@
     },
     {
       "id": "dashboard:016-geniq-health-intelligence",
-      "name": "016 Geniq Health Intelligence",
+      "name": "Geniq Health Intelligence",
+      "description": "User-approved V2. Open index.html. CSS and JavaScript sourced from user-provided files, HTML from the supplied markup with document wrapper and formatting normalization. Fictional health data; not a clinical tool. Anatomical viewer is a 2D image with zoom/pan. Image can be loaded locally through the viewer if absent. Browser validation pending.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14873,7 +14889,8 @@
     },
     {
       "id": "dashboard:017-onpay-financial-intelligence",
-      "name": "017 Onpay Financial Intelligence",
+      "name": "Onpay — Financial Intelligence",
+      "description": "Approved V2. Open index.html. HTML from original Onpay project; CSS and JavaScript from final user uploads. All financial data is fictional. Browser validation of V2 pending.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14889,7 +14906,8 @@
     },
     {
       "id": "dashboard:018-lordbank-financial-intelligence",
-      "name": "018 Lordbank Financial Intelligence",
+      "name": "Lordbank — Financial Intelligence",
+      "description": "Approved V2. Open index.html. Original HTML and final uploaded CSS/JS. Fictional financial data; no real transfers. V2 browser validation pending.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14905,7 +14923,8 @@
     },
     {
       "id": "dashboard:019-ginko-financial-intelligence",
-      "name": "019 Ginko Financial Intelligence",
+      "name": "Ginkō — Financial Intelligence",
+      "description": "User-approved V1.1. Open index.html. Original HTML and final user-provided CSS and JavaScript. All financial data is fictional; QR pattern is decorative. Browser validation pending.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14921,7 +14940,8 @@
     },
     {
       "id": "dashboard:020-prism-financial-intelligence",
-      "name": "020 Prism Financial Intelligence",
+      "name": "Prism Financial Intelligence",
+      "description": "User-approved V1. Open index.html. Original source preserved. Fictional financial data; no real transfers or currency conversion. Voice search is a preview.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14937,7 +14957,8 @@
     },
     {
       "id": "dashboard:021-ember-market-intelligence",
-      "name": "021 Ember Market Intelligence",
+      "name": "Ember Market Intelligence",
+      "description": "User-approved V1, packaged as standalone HTML/CSS/JS. Open index.html. Responsive Canvas candlestick and synchronized volume renderer, simulated market data, filters, watchlist, analysis and keyboard navigation. No real trades or financial connectivity. Optional Google Fonts Manrope. Browser verification pending.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "unknown",
@@ -14953,7 +14974,8 @@
     },
     {
       "id": "dashboard:022-noctis-market-intelligence",
-      "name": "022 Noctis Market Intelligence",
+      "name": "Noctis | Market Intelligence",
+      "description": "User-approved V2. Open `index.html` in a browser. No framework or runtime dependency. Interactive Canvas area chart, drawing tools, zoom, fullscreen, timeline navigation, asset search, market screener, performance heatmap, SVG segmented distribution gauge, watchlist and responsive cards. All financial values are simulated, not investment advice. Browser verification pending. Requires no external fonts.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "2.0.0",
@@ -14972,7 +14994,8 @@
     },
     {
       "id": "dashboard:023-fluxgrid-market-intelligence",
-      "name": "023 FluxGrid Market Intelligence",
+      "name": "FluxGrid · VECTRIX Dashboard 023",
+      "description": "Approved user-provided V2 files. Open index.html for a full, responsive dark/light themed simulated dashboard; codepen.html is standalone markup for CodePen HTML panel (use styles.css and script.js in their respective panels). Includes market watchlist, quick movers, chart interaction, simulated order-book visualization, summary cards and hypothetical scenario calculator. No real financial transactions or market-data feeds. Visual approval confirmed; automated repository/browser Quality Gate pending.",
       "type": "dashboard",
       "category": "dashboard",
       "version": "2.0.0",
@@ -14990,8 +15013,26 @@
       }
     },
     {
+      "id": "dashboard:024-orbit-web3-intelligence",
+      "name": "Orbit · Web3 Intelligence",
+      "description": "Native HTML/CSS/JavaScript translation of the user-provided `Web3Bento` React component (dashboard/Web3 extension). All nine modules are preserved: greeting and net worth with the 30-day PnL strip, the fanned holographic card stack, the gas semicircle gauge, the portfolio-versus-ETH chart, the allocation segmented bar, the solid staking tile with accruing rewards, the liquidity range track, the live block stream and the onchain activity feed.",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "unknown",
+      "status": "registered",
+      "preview": "dashboards/024-orbit-web3-intelligence/index.html",
+      "sources": {
+        "html": "dashboards/024-orbit-web3-intelligence/index.html",
+        "css": "dashboards/024-orbit-web3-intelligence/styles.css",
+        "javascript": "dashboards/024-orbit-web3-intelligence/script.js"
+      },
+      "origin": {},
+      "validation": {}
+    },
+    {
       "id": "collection:travel-amber-edition",
-      "name": "Travel Amber Edition",
+      "name": "Travel UI — Amber Edition V2",
+      "description": "Independent component collection, not a dashboard. Reconstructed in compact form from the conversation's V1 and V2 code, with consolidated CSS and independent initialization. The calendar indicator is retained across rerenders and standalone search does not require a booking form. Exact byte/pixel equivalence and browser validation pending. All travel, weather, reviews and ticket data are synthetic. Barcode decorative only. Multi-city is a preview.",
       "type": "collection",
       "category": "collection",
       "version": "unknown",

@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a" id="themeMeta">
+  <title>Orbit · Web3 Intelligence</title>
+  <link rel="icon" href="../../branding/icons/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true"
+     style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.4 15.4A8.5 8.5 0 0 1 8.6 3.6 8.5 8.5 0 1 0 20.4 15.4Z"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 7h12l-3-3M17 17H5l3 3"/></symbol>
+  <symbol id="i-bridge" viewBox="0 0 24 24"><path d="M3 17c3-6 15-6 18 0M7 13v4M17 13v4M12 11.5V17"/></symbol>
+  <symbol id="i-stake" viewBox="0 0 24 24"><path d="M12 3 4 7l8 4 8-4-8-4ZM4 12l8 4 8-4M4 17l8 4 8-4"/></symbol>
+  <symbol id="i-mint" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-receive" viewBox="0 0 24 24"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M8.5 7.5a6 6 0 0 1 0 9M12 5a9.5 9.5 0 0 1 0 14M15.5 2.5a13 13 0 0 1 0 19"/></symbol>
+</svg>
+
+<div class="orbit" id="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <ellipse cx="16" cy="16" rx="13.5" ry="6.2" fill="none"
+                   stroke="currentColor" stroke-width="2.1"
+                   transform="rotate(-24 16 16)"/>
+          <circle cx="16" cy="16" r="3.4" fill="currentColor"/>
+          <circle cx="26.4" cy="9.6" r="2" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-name">
+        <strong>Orbit</strong>
+        <small>WEB3 INTELLIGENCE</small>
+      </span>
+    </div>
+
+    <div class="top-actions">
+      <span class="network-pill">
+        <span class="network-dot" aria-hidden="true"></span>
+        <span id="networkLabel">Ethereum</span>
+      </span>
+      <span class="account-pill" id="accountLabel">vasnev.eth</span>
+      <button id="toggleTheme" class="icon-btn"
+              aria-label="Switch to light theme" aria-pressed="false">
+        <svg class="ico"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="grid" aria-label="Orbit dashboard">
+
+    <!-- 01 · Hero: greeting, net worth, 30-day PnL strip -->
+    <section class="tile hero-tile" aria-labelledby="hero-title">
+      <div class="hero-head">
+        <div class="hero-intro">
+          <h1 class="greeting" id="hero-title">
+            gm, <span class="accent">vasnev.eth</span>
+          </h1>
+          <p class="greeting-sub">Here's your onchain month at a glance.</p>
+        </div>
+        <div class="hero-net">
+          <p class="net-label">Net worth</p>
+          <p class="net-value" id="netWorth">$0</p>
+          <p class="net-change">
+            <span id="monthChange">+$0 (0.0%)</span><span class="muted"> · 30d</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="pnl">
+        <div class="pnl-bars" id="pnlBars" role="group"
+             aria-label="Daily profit and loss for the last 30 days"></div>
+        <div class="pnl-foot">
+          <span id="pnlStart">—</span>
+          <span class="pnl-readout" id="pnlReadout" aria-live="polite">Daily PnL</span>
+          <span>Today</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Cards: fanned holographic stack -->
+    <section class="tile cards-tile" aria-labelledby="cards-title">
+      <header class="tile-head">
+        <h2 id="cards-title">Cards <sup id="cardCount">3</sup></h2>
+      </header>
+      <div class="stack-region" id="stackRegion">
+        <div class="stack" id="cardStack"></div>
+        <div class="stack-shelf" aria-live="polite">
+          <div class="stack-panel-min">
+            <p class="card-number" id="frontNumber">•••• •••• •••• 6902</p>
+            <p class="card-holder" id="frontHolder">Roman Vasnev · 07/27</p>
+          </div>
+          <p class="card-balance" id="frontBalance">$84,316</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Gas: semicircle gauge -->
+    <section class="tile gas-tile" aria-labelledby="gas-title">
+      <header class="tile-head">
+        <h2 id="gas-title">Gas</h2>
+        <span class="tile-action mono">live</span>
+      </header>
+      <div class="gas-body">
+        <div class="gauge">
+          <svg viewBox="0 0 150 86" width="150" height="86" aria-hidden="true">
+            <path class="gauge-track" d="M 13 78 A 62 62 0 0 1 137 78"/>
+            <path class="gauge-fill" id="gasArc" d="M 13 78 A 62 62 0 0 1 137 78"/>
+            <g id="gasNeedle" class="gauge-needle">
+              <line x1="75" y1="78" x2="75" y2="30"/>
+            </g>
+            <circle cx="75" cy="78" r="5" class="gauge-hub"/>
+          </svg>
+        </div>
+        <p class="gas-value">
+          <span id="gasGwei">14.2</span><span class="gas-unit">gwei</span>
+        </p>
+        <p class="gas-cost">≈ $<span id="gasCost">0.00</span> per transfer</p>
+      </div>
+      <div class="pills gas-pills" id="gasTier" role="radiogroup" aria-label="Speed">
+        <button type="button" role="radio" aria-checked="false" data-tier="Slow">Slow</button>
+        <button type="button" role="radio" aria-checked="true" data-tier="Normal" class="active">Normal</button>
+        <button type="button" role="radio" aria-checked="false" data-tier="Fast">Fast</button>
+      </div>
+    </section>
+
+    <!-- 04 · Chart: portfolio vs benchmark -->
+    <section class="tile chart-tile" aria-labelledby="chart-title">
+      <header class="tile-head">
+        <h2 id="chart-title">Portfolio vs ETH</h2>
+        <div class="pills" id="chartRange" role="radiogroup" aria-label="Chart range">
+          <button type="button" role="radio" aria-checked="false" data-range="1W">1W</button>
+          <button type="button" role="radio" aria-checked="false" data-range="1M">1M</button>
+          <button type="button" role="radio" aria-checked="true" data-range="1Y" class="active">1Y</button>
+        </div>
+      </header>
+
+      <div class="chart-legend">
+        <div>
+          <p class="legend-label"><span class="swatch" aria-hidden="true"></span>Portfolio</p>
+          <p class="legend-value" id="chartPortfolio">$0</p>
+        </div>
+        <div>
+          <p class="legend-label"><span class="swatch dashed" aria-hidden="true"></span>Holding ETH only</p>
+          <p class="legend-value muted" id="chartBenchmark">$0</p>
+        </div>
+        <span class="lead-pill" id="chartLead">+0.0% vs ETH</span>
+      </div>
+
+      <div class="chart-stage" id="chartStage" role="img"
+           aria-label="Portfolio versus ETH-only performance chart">
+        <svg id="chartSvg" viewBox="0 0 640 220" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" class="fill-start"/>
+              <stop offset="1" class="fill-end"/>
+            </linearGradient>
+          </defs>
+          <g id="chartGrid"></g>
+          <path id="chartArea" fill="url(#chartFill)"/>
+          <path id="chartBase" class="benchmark-line"/>
+          <path id="chartLine" class="portfolio-line"/>
+        </svg>
+        <span class="chart-cursor" id="chartCursor" aria-hidden="true"></span>
+        <span class="chart-dot" id="chartDot" aria-hidden="true"></span>
+        <span class="chart-dot ghost" id="chartDot2" aria-hidden="true"></span>
+      </div>
+
+      <div class="chart-axis" id="chartAxis" aria-hidden="true"></div>
+    </section>
+
+    <!-- 05 · Allocation: segmented bar -->
+    <section class="tile alloc-tile" aria-labelledby="alloc-title">
+      <header class="tile-head">
+        <h2 id="alloc-title">Allocation</h2>
+      </header>
+      <p class="alloc-total" id="allocTotal">$0</p>
+      <div class="alloc-bar" id="allocBar" aria-hidden="true"></div>
+      <ul class="alloc-list" id="allocList"></ul>
+    </section>
+
+    <!-- 06 · Staking: solid accent tile -->
+    <section class="tile stake-tile" id="stakeTile" aria-labelledby="stake-title">
+      <header class="stake-head">
+        <h2 id="stake-title">Staking</h2>
+        <span class="stake-status">
+          <span class="stake-dot" aria-hidden="true"></span>Earning
+        </span>
+      </header>
+
+      <p class="stake-apy">
+        <span id="stakeApy">3.42</span><span class="stake-apy-unit">%</span>
+      </p>
+      <p class="stake-apy-note">APY on <span id="stakeAmount">32</span> <span id="stakeAsset">ETH</span></p>
+
+      <div class="stake-payout">
+        <div class="stake-payout-head">
+          <span>Next payout</span>
+          <span class="mono" id="payoutLeft">0m 00s</span>
+        </div>
+        <div class="stake-progress">
+          <div class="stake-progress-fill" id="payoutBar"></div>
+        </div>
+      </div>
+
+      <dl class="stake-details">
+        <div><dt>Validator</dt><dd>#1,204,381</dd></div>
+        <div><dt>Effectiveness</dt><dd>99.4%</dd></div>
+        <div><dt>Provider</dt><dd>Lido</dd></div>
+      </dl>
+
+      <div class="stake-foot">
+        <p class="stake-label">Rewards so far</p>
+        <p class="stake-rewards">
+          <span id="stakeRewards">0.41837215</span>
+          <span class="stake-rewards-unit" id="stakeRewardsAsset">ETH</span>
+        </p>
+        <p class="stake-usd">≈ <span id="stakeUsd">$1,409.32</span></p>
+
+        <div class="stake-epochs" id="stakeEpochs" aria-hidden="true"></div>
+        <p class="stake-caption">Last 10 epochs</p>
+
+        <button type="button" class="stake-claim" id="claimRewards">
+          Claim rewards
+        </button>
+      </div>
+    </section>
+
+    <!-- 07 · Liquidity range -->
+    <section class="tile liquidity-tile" aria-labelledby="lp-title">
+      <header class="tile-head">
+        <h2 id="lp-title">ETH / USDC · 0.05%</h2>
+        <span class="range-pill" id="rangePill">In range</span>
+      </header>
+
+      <p class="lp-price" id="lpPrice">$3,368.50</p>
+      <p class="lp-caption">current price</p>
+
+      <div class="lp-track" id="lpTrack" role="img"
+           aria-label="Liquidity range from 3,120 to 3,640 US dollars">
+        <div class="lp-line" aria-hidden="true"></div>
+        <div class="lp-zone" id="lpZone" aria-hidden="true"></div>
+        <div class="lp-marker" id="lpMarker" aria-hidden="true"></div>
+      </div>
+
+      <div class="lp-ends">
+        <span id="lpMin">3,120</span>
+        <span id="lpMax">3,640</span>
+      </div>
+
+      <p class="lp-fees">
+        Fees earned <span class="mono" id="lpFees">$412.80</span>
+      </p>
+    </section>
+
+    <!-- 08 · Block stream -->
+    <section class="tile blocks-tile" aria-labelledby="blocks-title">
+      <header class="tile-head">
+        <h2 id="blocks-title">Block stream</h2>
+        <span class="tile-action mono" id="blockAgo">0s ago</span>
+      </header>
+
+      <div class="blocks-head">
+        <div>
+          <p class="block-number" id="blockNumber">#21,094,290</p>
+          <p class="block-meta" id="blockMeta">0 txs · 0% full</p>
+        </div>
+        <p class="block-target">12s target</p>
+      </div>
+
+      <div class="block-bars" id="blockBars" aria-hidden="true"></div>
+
+      <dl class="block-stats">
+        <div><dt>Avg block</dt><dd>12.1s</dd></div>
+        <div><dt>Gas used</dt><dd id="blockGas">0%</dd></div>
+        <div><dt>Throughput</dt><dd id="blockTps">0.0 tx/s</dd></div>
+      </dl>
+    </section>
+
+    <!-- 09 · Onchain activity -->
+    <section class="tile activity-tile" aria-labelledby="activity-title">
+      <header class="tile-head">
+        <h2 id="activity-title">Onchain activity</h2>
+      </header>
+      <ul class="activity-list" id="activityList"></ul>
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

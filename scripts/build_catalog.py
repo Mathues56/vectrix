@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 from collections import Counter
 
@@ -25,6 +26,51 @@ def safe_path(base, value):
 
 def relative(path):
     return path.relative_to(ROOT).as_posix()
+
+
+def document_title(path):
+    """Read the original <title> text of a standalone document."""
+
+    try:
+        text = path.read_text(encoding="utf-8-sig", errors="replace")
+    except OSError:
+        return None
+
+    match = re.search(r"<title[^>]*>(.*?)</title>", text, re.I | re.S)
+
+    if not match:
+        return None
+
+    value = re.sub(r"\s+", " ", match.group(1)).strip()
+
+    return value or None
+
+
+def readme_summary(path):
+    """Return the first descriptive paragraph of a README, without inventing."""
+
+    try:
+        text = path.read_text(encoding="utf-8-sig", errors="replace")
+    except OSError:
+        return None
+
+    paragraphs = []
+
+    for block in re.split(r"\n\s*\n", text):
+        line = " ".join(part.strip() for part in block.strip().splitlines())
+
+        if not line or line.startswith("#") or line.startswith("##"):
+            continue
+
+        paragraphs.append(line)
+
+    # Prefer a descriptive sentence over a terse version caption; never invent.
+    for paragraph in paragraphs:
+        if paragraph.startswith(("Open ", "## ", "Version ", "V1", "V2", "V3", "V4", "V5")):
+            continue
+        return paragraph
+
+    return paragraphs[0] if paragraphs else None
 
 
 def build():
@@ -117,9 +163,31 @@ def build():
 
             identifier = kind + ":" + directory.name
             existing = previous_by_id.get(identifier, {})
+
+            # Prefer an explicitly stored/approved name; otherwise read the
+            # original document title so the catalog reflects the dashboard
+            # itself rather than a slug.
+            # The original document title is authoritative; fall back to a
+            # stored name, then to the directory slug.
+            name = document_title(
+                ROOT / sources["html"]
+            ) if sources.get("html") else None
+
+            if not name:
+                name = existing.get("name")
+
+            if not name:
+                name = directory.name.replace("-", " ").title()
+
+            description = existing.get("description")
+
+            if not description:
+                description = readme_summary(directory / "README.md")
+
             items.append({
                 "id": identifier,
-                "name": existing.get("name", directory.name.replace("-", " ").title()),
+                "name": name,
+                "description": description or "",
                 "type": kind,
                 "category": kind,
                 "version": existing.get("version", "unknown"),

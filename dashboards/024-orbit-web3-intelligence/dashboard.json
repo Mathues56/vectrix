@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "024-orbit-web3-intelligence",
+  "name": "Orbit Web3 Intelligence",
+  "version": "1.0.0",
+  "kind": "dashboard",
+  "category": "web3-intelligence",
+  "origin": {
+    "source": "user-provided Web3Bento React component (web3-bento.tsx)",
+    "framework": "React + TypeScript + Tailwind CSS (shadcn structure)",
+    "translation": "native HTML/CSS/JavaScript",
+    "license": "unconfirmed",
+    "licenseNote": "Original component license requires confirmation before any public distribution. No license text was supplied with the source."
+  },
+  "entry": {
+    "html": "index.html",
+    "css": "styles.css",
+    "javascript": "script.js"
+  },
+  "dependencies": {
+    "libraries": [],
+    "fonts": [],
+    "browserAPIs": [
+      "DOM",
+      "SVG",
+      "Intl.NumberFormat",
+      "localStorage",
+      "matchMedia",
+      "requestAnimationFrame"
+    ]
+  },
+  "variants": ["dark", "light"],
+  "states": [
+    "default",
+    "hover",
+    "focus-visible",
+    "active",
+    "reduced-motion",
+    "loading",
+    "disabled"
+  ],
+  "modules": [
+    "hero-net-worth-pnl",
+    "holographic-card-stack",
+    "gas-gauge",
+    "portfolio-vs-benchmark-chart",
+    "allocation-segmented-bar",
+    "staking-accrual",
+    "liquidity-range",
+    "block-stream",
+    "onchain-activity"
+  ],
+  "data": {
+    "mode": "simulated",
+    "network": "none",
+    "rpc": "none",
+    "wallet": "none",
+    "transactions": "simulated only"
+  },
+  "validation": {
+    "staticValidation": "passed",
+    "browserTested": true,
+    "browserScopes": ["desktop-1440", "mobile-390", "compact-320"],
+    "themeTested": ["dark", "light"],
+    "reducedMotionTested": true,
+    "accessibilityTested": false,
+    "visualParityTested": false,
+    "visualApproved": false,
+    "approved": false
+  },
+  "publication": {
+    "status": "pending",
+    "blockers": [
+      "visual approval not granted",
+      "original component license not confirmed"
+    ]
+  }
+}
