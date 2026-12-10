@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eceeea">
+  <meta name="description" content="Kalium Vitals. A signal-led health dashboard concept for fictional readings and wearable summaries.">
+  <title>Kalium Vitals — Signal Matrix Board | VECTRIX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="board-heading">
+      <div class="heading-copy">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">K</span>
+          <span class="brand-name">Kalium vitals</span>
+          <span class="brand-separator" aria-hidden="true"></span>
+          <span class="brand-context">Signal matrix</span>
+        </div>
+        <div class="heading-bottom">
+          <h1>Your body, <em>read as signals.</em></h1>
+          <p class="intro-copy">Blood panels, a wearable and the notes you write down after training, gathered into one surface. Every reading in this preview is fictional demonstration data.</p>
+        </div>
+      </div>
+      <div class="heading-actions">
+        <button class="icon-action" id="add-reading" type="button" aria-label="Add a reading" title="Add a reading">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <button class="icon-action" id="live-sync" type="button" aria-label="Simulate wearable sync" title="Simulate wearable sync">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 9a8.5 8.5 0 0 1 14.4-2.8L21 8.3M19.5 15a8.5 8.5 0 0 1-14.4 2.8L3 15.7M21 4.5v3.8h-3.8M3 19.5v-3.8h3.8"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="view-switcher" role="tablist" aria-label="Signal board views">
+      <button class="view-tab is-active" type="button" role="tab" id="tab-overview" aria-selected="true" aria-controls="board-grid" data-view="overview">Overview</button>
+      <button class="view-tab" type="button" role="tab" id="tab-panel" aria-selected="false" aria-controls="board-grid" data-view="panel" tabindex="-1">Blood panel</button>
+      <button class="view-tab" type="button" role="tab" id="tab-recovery" aria-selected="false" aria-controls="board-grid" data-view="recovery" tabindex="-1">Recovery</button>
+      <span class="view-indicator" aria-hidden="true"></span>
+    </div>
+
+    <section id="board-grid" class="board-grid" role="tabpanel" aria-labelledby="tab-overview" aria-live="polite" aria-label="Health signal dashboard"></section>
+
+    <footer class="board-footer">
+      <span><i class="footer-dot"></i> DEMONSTRATION ENVIRONMENT</span>
+      <span>Kalium Vitals <b>/</b> Signal Matrix Board</span>
+    </footer>
+  </main>
+
+  <dialog class="reading-dialog" id="reading-dialog" aria-labelledby="dialog-title">
+    <form id="reading-form" method="dialog">
+      <div class="dialog-topline">
+        <span class="eyebrow">LOCAL DEMO DATA</span>
+        <button class="dialog-close" type="button" id="close-dialog" aria-label="Close dialog">×</button>
+      </div>
+      <h2 id="dialog-title">Add a reading</h2>
+      <p class="dialog-copy">Add a fictional measurement to this browser preview. Nothing is uploaded or sent to a service.</p>
+      <label class="field-label" for="reading-name">Marker</label>
+      <input id="reading-name" name="name" maxlength="32" placeholder="e.g. Resting pulse" required>
+      <div class="field-row">
+        <div>
+          <label class="field-label" for="reading-value">Value</label>
+          <input id="reading-value" name="value" inputmode="decimal" maxlength="12" placeholder="e.g. 72" required>
+        </div>
+        <div>
+          <label class="field-label" for="reading-unit">Unit</label>
+          <input id="reading-unit" name="unit" maxlength="12" placeholder="bpm">
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <button class="button-quiet" type="button" id="cancel-reading">Cancel</button>
+        <button class="button-primary" type="submit">Add to demo</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">JavaScript is required to render the interactive signal board.</p></noscript>
+</body>
+</html>

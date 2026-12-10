@@ -21,7 +21,7 @@ visual systems and purposeful motion.
 
 <img src="https://img.shields.io/badge/Version-v0.1.1-BAFC66?style=flat-square&labelColor=111111" alt="Version v0.1.1">
 <img src="https://img.shields.io/badge/Components-466-BAFC66?style=flat-square&labelColor=111111" alt="466 registered components">
-<img src="https://img.shields.io/badge/Dashboards-23-BAFC66?style=flat-square&labelColor=111111" alt="23 dashboards">
+<img src="https://img.shields.io/badge/Dashboards-24-BAFC66?style=flat-square&labelColor=111111" alt="24 dashboards">
 <img src="https://img.shields.io/badge/Tests-Automated-BAFC66?style=flat-square&labelColor=111111" alt="Automated tests">
 <img src="https://img.shields.io/badge/Status-Alpha-222222?style=flat-square&labelColor=111111" alt="Alpha status">
 
@@ -88,7 +88,7 @@ possible.
 | System | Description |
 | :--- | :--- |
 | Component Registry | 466 registered interface components |
-| Dashboard Library | 23 complete visual systems |
+| Dashboard Library | 24 complete visual systems |
 | Collections | Independent groups of related components |
 | Component Explorer | Search, filters and live previews |
 | Motion | Native transitions and microinteractions |
@@ -232,8 +232,9 @@ demonstration data.
 - [x] Dashboard library
 - [x] Visual identity
 - [x] Component Explorer
-- [ ] Source Studio validation
-- [ ] Developer CLI
+- [x] Source Studio browser validation (desktop and mobile Chrome)
+- [x] Developer CLI v0.1.0 and automated export/inspection tests
+- [x] Documentation Center browser validation (desktop and mobile Chrome)
 - [ ] Dependency and portability review
 - [ ] Licensing and attribution review
 - [x] Confirm owner-generated Geniq showcase image and public redistribution

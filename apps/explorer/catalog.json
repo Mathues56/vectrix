@@ -3,7 +3,7 @@
   "name": "Vectrix",
   "counts": {
     "component": 466,
-    "dashboard": 23,
+    "dashboard": 24,
     "collection": 1
   },
   "warnings": [],
@@ -14987,6 +14987,27 @@
       "validation": {
         "browserTested": false,
         "approved": true
+      }
+    },
+    {
+      "id": "dashboard:024-kalium-vitals-signal-matrix",
+      "name": "Kalium Vitals Signal Matrix",
+      "type": "dashboard",
+      "category": "dashboard",
+      "version": "1.0.0",
+      "status": "registered",
+      "preview": "dashboards/024-kalium-vitals-signal-matrix/index.html",
+      "sources": {
+        "html": "dashboards/024-kalium-vitals-signal-matrix/index.html",
+        "css": "dashboards/024-kalium-vitals-signal-matrix/styles.css",
+        "javascript": "dashboards/024-kalium-vitals-signal-matrix/script.js"
+      },
+      "origin": {},
+      "validation": {
+        "staticReview": true,
+        "browserTested": false,
+        "visualParity": false,
+        "approved": false
       }
     },
     {

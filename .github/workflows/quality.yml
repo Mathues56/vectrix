@@ -6,6 +6,7 @@ on:
       - main
       - 'foundation/**'
       - 'feature/dashboard-023-fluxgrid-market-intelligence'
+      - 'feature/dashboard-024-signal-matrix-board'
   pull_request:
     branches:
       - main
@@ -161,6 +162,9 @@ jobs:
       - name: Browser smoke Explorer Source Studio (Chrome, no dependency installs)
         run: python scripts/browser_smoke_explorer.py
 
+      - name: Browser smoke Documentation Center (Chrome, no dependency installs)
+        run: python scripts/browser_smoke_docs.py
+
       - name: Verify catalog is reproducible
         run: |
           python scripts/build_catalog.py
@@ -169,3 +173,9 @@ jobs:
       - name: Validate catalog structure
         run: |
           python -c "import json; from pathlib import Path; d = json.loads(Path('apps/explorer/catalog.json').read_text(encoding='utf-8-sig')); ids = [x['id'] for x in d['items']]; assert ids; assert len(ids) == len(set(ids)); print('Catalog entries:', len(ids))"
+
+      - name: Dashboard 024 static contract
+        run: python -m unittest discover -s tests/dashboard -v
+
+      - name: Dashboard 024 browser checks (Chrome, no dependency installs)
+        run: python -m unittest tests.dashboard.test_dashboard_024_browser -v
