@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025-2026 Vectrix Contributors
+Copyright (c) 2025-2026 Matheus Soares
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -42,10 +42,7 @@ visual asset. Its creator has confirmed public display and redistribution with
 the Vectrix repository. It is inventoried in `ATTRIBUTIONS.md` and is not an
 unlicensed third-party design reference.
 
-The copyright notice above uses the collective label `Vectrix Contributors`
-because no individual copyright holder has been confirmed. This is a known,
-documented limitation, not a statement that ownership has been resolved. The
-repository is publicly readable, but the licensing is not yet complete: the
-copyright-holder line and the status of any other non-original material must be
-resolved before this license can be treated as a fully validated grant. See
-ATTRIBUTIONS.md for the remaining open items.
+The copyright-holder line identifies Matheus Soares as the project's
+copyright holder, as confirmed by the repository owner. This identification
+does not change the separate license terms or ownership of third-party
+material. See `ATTRIBUTIONS.md` for provenance and attribution details.
