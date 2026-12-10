@@ -248,6 +248,23 @@ def add_component(args):
 
     manifest, directory = load_manifest(entry)
 
+    licensing = manifest.get("licensing", {})
+
+    if not (
+        isinstance(licensing, dict)
+        and licensing.get("status") == "verified"
+        and licensing.get("redistributionAllowed") is True
+        and isinstance(licensing.get("license"), str)
+        and licensing.get("license").strip()
+    ):
+        raise PermissionError(
+            "Export blocked: this component has no verified license "
+            "and explicit redistribution permission. It remains available "
+            "for inspection in the catalog. Add a verified licensing "
+            "record to component.json only after confirming the source "
+            "license or obtaining permission."
+        )
+
     identifier = entry["id"]
 
     if (
