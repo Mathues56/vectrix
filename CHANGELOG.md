@@ -6,8 +6,8 @@ All notable project changes will be documented here.
 
 ### Added
 
-- Initial component registry with 416 registered entries.
-- Dashboard library containing 20 visual systems.
+- Initial component registry with 466 registered entries.
+- Dashboard library containing 23 visual systems.
 - Travel Amber Edition component collection.
 - Vectrix visual identity.
 - Architecture and component specifications.
@@ -22,6 +22,13 @@ All notable project changes will be documented here.
 
 ### Changed
 
+- Public readiness pass: documentation now states that the repository is
+  public and Alpha, and separates repository visibility from a stable release.
+- Removed the unverified raster showcase reference (`geniq-showcase.png`) from
+  the tree and from README rendering; no unconfirmed asset is displayed.
+- Roadmap and governance no longer describe the repository as private.
+- Released tags `v0.1.0` and `v0.1.1` are documented as Alpha engineering
+  snapshots, not production releases.
 - Geniq anatomical viewer components now ship the original
   `geniq-brain.svg` inside each component directory, so the registry
   validates with zero warnings and each viewer is self-contained.
@@ -37,14 +44,17 @@ All notable project changes will be documented here.
 - Documentation Center browser validation.
 - Export portability improvements.
 - Third-party attribution review (fonts, icons, map data).
-- Open-source governance contacts.
+- Copyright holder confirmation for the MIT notice line.
+- Open-source governance contacts (enforcement and security channels).
 
 ### Known Issues
 
 - Component browser and visual-parity validation remains pending.
-- The distribution rights of third-party runtime assets remain under
-  review.
+- The distribution rights of one edited raster reference
+  (`branding/showcase/geniq-showcase.png`) remain unconfirmed; the file is
+  excluded from every package but still present in Git history.
 - Standalone wheel assembly remains blocked pending security and license
   approval.
 
-No stable public release has been published.
+No stable public release has been published; `v0.1.0` and `v0.1.1` are Alpha
+snapshots.

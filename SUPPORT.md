@@ -2,12 +2,14 @@
 
 ## Getting Started
 
-Consult the README, architecture specifications
-and Documentation Center.
+Vectrix is a public, Alpha-stage repository. Start with the README and the
+[architecture specification](./ARCHITECTURE.md), then browse the Explorer and
+the Documentation Center.
 
 ## Bug Reports
 
-Provide the following information:
+Use the public GitHub issue tracker with the bug report template. Provide the
+following information:
 
 - Component identifier
 - Expected behavior
@@ -19,16 +21,20 @@ Do not include sensitive information.
 
 ## Feature Requests
 
-Describe the problem, proposed improvement
-and affected interface systems.
+Use the public GitHub issue tracker with the feature request template.
+Describe the problem, the proposed improvement and the affected interface
+systems.
 
 ## Security Reports
 
-Follow the instructions in SECURITY.md.
+Do not open a public issue for a vulnerability. Follow the instructions in
+[SECURITY.md](./SECURITY.md).
 
 ## Support Status
 
-Vectrix is maintained as a development project.
+Vectrix is maintained as a development project in Alpha.
 
-No commercial support agreement or response-time
-guarantee is currently offered.
+- Issues are triaged on a best-effort basis; there is no response-time
+  guarantee.
+- No commercial support agreement is offered.
+- Registered components are not certified for production use.
