@@ -100,11 +100,14 @@ jobs:
         run: |
           python packages/cli/vectrix.py inspect travel-horizontal-calendar
 
-      - name: Test component export
+      - name: Enforce license gate for component export
         run: |
-          python packages/cli/vectrix.py add travel-horizontal-calendar --output "$RUNNER_TEMP/vectrix-export"
-
-          python -c "import os; from pathlib import Path; p = Path(os.environ['RUNNER_TEMP']) / 'vectrix-export' / 'travel-horizontal-calendar'; assert all((p / f).is_file() for f in ['index.html', 'styles.css', 'script.js', 'component.json', 'README.md']); print('Export integrity: PASS')"
+          if python packages/cli/vectrix.py add travel-horizontal-calendar --output "$RUNNER_TEMP/vectrix-export"; then
+            echo "ERROR: unverified component export unexpectedly succeeded"
+            exit 1
+          fi
+          test ! -e "$RUNNER_TEMP/vectrix-export/travel-horizontal-calendar"
+          echo "Unverified component export blocked: PASS"
 
   explorer:
 
