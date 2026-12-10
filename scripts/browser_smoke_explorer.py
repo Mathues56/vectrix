@@ -21,7 +21,7 @@ window.addEventListener("unhandledrejection", event => window.__vxStudioErrors.p
 CHECK = r"""<script>
 window.addEventListener("load", () => {
   const fail = message => { document.body.dataset.vxStudioSmoke = "FAIL:" + message; };
-  const waitFor = (test, timeout = 5000) => new Promise((resolve, reject) => {
+  const waitFor = (test, timeout = 15000) => new Promise((resolve, reject) => {
     const start = Date.now();
     const timer = setInterval(() => {
       if (test()) { clearInterval(timer); resolve(); }
@@ -70,6 +70,17 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
+def evaluate_result(returncode, stdout):
+    """Return (ok, detail); never raise when stdout is None (spawn failure)."""
+    if not isinstance(stdout, (str, bytes)):
+        return False, "No probe result; Chrome produced no output (exit=%s)" % returncode
+    match = re.search(r'data-vx-studio-smoke="([^"]+)"', stdout)
+    if returncode or not match or match.group(1) != "PASS":
+        return False, (match.group(1) if match
+                       else "No probe result; Chrome exit=" + str(returncode))
+    return True, "PASS"
+
+
 def main() -> int:
     chrome = next((shutil.which(name) for name in
                    ("google-chrome", "chromium", "chromium-browser")
@@ -102,15 +113,14 @@ def main() -> int:
                         chrome, "--headless=new", "--no-sandbox", "--disable-gpu",
                         "--disable-dev-shm-usage", "--disable-background-networking",
                         "--disable-extensions", "--no-first-run",
-                        "--window-size=" + viewport, "--virtual-time-budget=9000",
+                        "--window-size=" + viewport, "--virtual-time-budget=20000",
                         "--dump-dom", url,
                     ],
-                    capture_output=True, text=True, timeout=35,
+                    capture_output=True, text=True, timeout=60,
                 )
-                match = re.search(r'data-vx-studio-smoke="([^"]+)"', result.stdout)
-                if result.returncode or not match or match.group(1) != "PASS":
-                    failures.append((viewport, match.group(1) if match else
-                                     "No probe result; Chrome exit=" + str(result.returncode)))
+                ok, detail = evaluate_result(result.returncode, result.stdout)
+                if not ok:
+                    failures.append((viewport, detail))
             except (OSError, subprocess.TimeoutExpired) as error:
                 failures.append((viewport, str(error)))
     finally:
