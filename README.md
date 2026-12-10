@@ -232,8 +232,9 @@ demonstration data.
 - [x] Dashboard library
 - [x] Visual identity
 - [x] Component Explorer
-- [ ] Source Studio validation
-- [ ] Developer CLI
+- [x] Source Studio browser validation (desktop and mobile Chrome)
+- [x] Developer CLI v0.1.0 and automated export/inspection tests
+- [ ] Documentation Center browser validation
 - [ ] Dependency and portability review
 - [ ] Licensing and attribution review
 - [x] Confirm owner-generated Geniq showcase image and public redistribution
