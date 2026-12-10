@@ -29,7 +29,7 @@
 - [ ] Dependency integrity review
 - [ ] Original asset verification
 - [ ] Third-party attribution review
-- [ ] Confirmed copyright holder
+- [x] Confirmed copyright holder
 - [ ] Standalone resource assembly approval
 - [ ] Enable GitHub private vulnerability reporting and publish a security contact
 - [ ] Stable public release (validated, supported distribution)
