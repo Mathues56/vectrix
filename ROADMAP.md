@@ -22,7 +22,7 @@
 
 ## Release Preparation
 
-- [x] Static quality gate (416 components, zero warnings)
+- [x] Static quality gate (466 components, zero warnings)
 - [x] Repository security audit
 - [x] Continuous integration (quality and distribution workflows)
 - [x] MIT license scope statement
@@ -31,7 +31,12 @@
 - [ ] Third-party attribution review
 - [ ] Confirmed copyright holder
 - [ ] Standalone resource assembly approval
-- [ ] Public release
+- [ ] Enable GitHub private vulnerability reporting and publish a security contact
+- [ ] Stable public release (validated, supported distribution)
+
+The repository is public. The remaining items gate a **stable public release**,
+not repository visibility. A public repository and a tagged Alpha snapshot are
+not the same as a validated production distribution.
 
 ## Future Exploration
 
