@@ -56,8 +56,7 @@ establish ownership of the original.
 
 | Item | Why it cannot be resolved by engineering | Current handling |
 | :--- | :--- | :--- |
-| Copyright holder for the MIT notice | Requires an affirmative ownership/identity statement from the owner, including any legal-representation question. | LICENSE keeps the collective `Vectrix Contributors` label and states that licensing is incomplete. |
-| Provenance of specific dashboards/components | Some implementations are labelled as adapted from supplied React/design references. Original authorship of every one of the 466 registry entries has not been independently verified. | Treated as first-party only where the repository history and structure support it; this document does not assert blanket originality. |
+| Provenance of specific dashboards/components | Some implementations are labelled as adapted from supplied React/design references. Original authorship of every one of the 466 registry entries has not been independently verified. | Review remains open; no blanket originality claim is made for all 466 entries. |
 | Public community contacts | No dedicated conduct/security contact is published. | CODE_OF_CONDUCT.md and SECURITY.md say the channel is pending. |
 
 ## Git History Note — `geniq-showcase.png`
@@ -74,10 +73,16 @@ rewrite, force-push, or coordinated commit-SHA replacement is required.
 
 ## Distribution Requirements
 
+The MIT copyright notice now identifies **Matheus Soares**, as confirmed by
+the project owner. This resolves the identity field in the notice only; it
+does not independently establish authorship of every registered component.
+
 Before a stable public release:
 
-- Confirm the legal copyright holder for the MIT license line. This is the one
-  item that cannot be resolved by engineering; it must come from the owner.
+- Complete the provenance review for all 466 registry entries and adapted
+  dashboard/reference material. Do not claim blanket originality without
+  evidence.
+- Complete dependency integrity and portability validation.
 - Keep `licenses/` and `THIRD_PARTY_NOTICES.md` shipped with any build that
   includes or references the third-party resources above.
 
