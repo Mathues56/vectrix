@@ -42,7 +42,7 @@
       description: "Set up Vectrix locally using Git and Python.",
       sections: [
         ["Requirements", "Git and Python 3. Node.js is used for JavaScript syntax validation."],
-        ["Clone the repository", "Repository access is required during private development.",
+        ["Clone the repository", "The Vectrix repository is public; clone it without requesting repository access.",
           "git clone https://github.com/Mathues56/vectrix.git\ncd vectrix"],
         ["Generate the catalog", "Build the searchable component inventory.",
           "python scripts/build_catalog.py"]
@@ -154,7 +154,7 @@
       sections: [
         ["Demonstration data", "Do not include real credentials, private records or personal customer information."],
         ["Dependencies", "Review external scripts, fonts, images and network requests."],
-        ["Disclosure policy", "The formal security reporting process must be established before public release."]
+        ["Disclosure policy", "GitHub private vulnerability reporting is currently disabled. Do not post exploit details in public issues. Contact the maintainer through the GitHub profile linked on the repository and request a private channel. Enable private reporting before a stable release."]
       ]
     },
 
