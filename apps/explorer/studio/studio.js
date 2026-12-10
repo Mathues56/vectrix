@@ -247,6 +247,22 @@
     }
   );
 
+  archiveButton.hidden = true;
+
+  fetch("./studio/archives.json", { cache: "no-store" })
+    .then(response => {
+      if (!response.ok) throw new Error("Archive index unavailable");
+      return response.json();
+    })
+    .then(archives => {
+      archiveButton.hidden = !archives ||
+        typeof archives !== "object" ||
+        Object.keys(archives).length === 0;
+    })
+    .catch(() => {
+      archiveButton.hidden = true;
+    });
+
   const observer = new MutationObserver(updateSource);
 
   function observe() {
