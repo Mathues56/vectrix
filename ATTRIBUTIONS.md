@@ -28,8 +28,8 @@ establish ownership of the original.
 | Vectrix SVG branding | First-party artwork | `branding/logos`, `branding/icons`, `branding/banners` | MIT |
 | Vectrix showcase SVGs | First-party artwork | `branding/showcase/*.svg` | MIT |
 | Geniq anatomical SVG | First-party illustration | `dashboards/016-.../geniq-brain.svg` + component copies | MIT |
-| Component source files | First-party implementation | `components/registry/**` | MIT |
-| Dashboard implementations | First-party implementation | `dashboards/**` | MIT |
+| Component source files | Mixed / provenance not yet verified entry-by-entry | `components/registry/**` | Per-component license metadata required; unknown-license entries are not covered by the project MIT grant |
+| Dashboard implementations | Mixed / provenance review required | `dashboards/**` | MIT only for confirmed first-party portions; third-party/adapted portions retain their original terms |
 | Collection implementations | First-party implementation | `collections/**` | MIT |
 | Python toolkit and CLI | First-party implementation | `src/`, `packages/cli/`, `scripts/` | MIT |
 | Inline icon set | First-party artwork | `data-icon` maps in scripts | MIT (see notices) |
@@ -43,8 +43,12 @@ establish ownership of the original.
 
 ## Licensing Summary
 
-- **MIT-ready (subject to holder confirmation):** original source,
-  documentation and original artwork.
+- **MIT-covered:** only material demonstrably authored by the project and
+  identified as first-party. The copyright notice names Matheus Soares.
+- **Unknown or unverified license:** components may remain visible in the
+  public Vectrix catalog for inspection, but are not relicensed under MIT and
+  must not be redistributed, bundled, or exported as MIT-licensed material
+  until their source and applicable license/permission are verified.
 - **Noticed:** Manrope, IBM Plex Mono and Inter (OFL-1.1); D3.js and
   topojson-client (ISC); world-atlas (public domain). Full texts in
   `licenses/` and notices in `THIRD_PARTY_NOTICES.md`.
@@ -56,7 +60,7 @@ establish ownership of the original.
 
 | Item | Why it cannot be resolved by engineering | Current handling |
 | :--- | :--- | :--- |
-| Provenance of specific dashboards/components | Some implementations are labelled as adapted from supplied React/design references. Original authorship of every one of the 466 registry entries has not been independently verified. | Review remains open; no blanket originality claim is made for all 466 entries. |
+| Provenance of specific dashboards/components | Some implementations are labelled as adapted from supplied React/design references. Original authorship and license of every one of the 466 registry entries have not been independently verified. | Keep entries visible for inspection; treat unknown-license entries as not cleared for redistribution/export and do not apply the project MIT license to them. |
 | Public community contacts | No dedicated conduct/security contact is published. | CODE_OF_CONDUCT.md and SECURITY.md say the channel is pending. |
 
 ## Git History Note — `geniq-showcase.png`
@@ -79,12 +83,14 @@ does not independently establish authorship of every registered component.
 
 Before a stable public release:
 
-- Complete the provenance review for all 466 registry entries and adapted
-  dashboard/reference material. Do not claim blanket originality without
-  evidence.
+- Complete the provenance and license review for all 466 registry entries
+  and adapted dashboard/reference material. Unknown-license entries may
+  remain visible for inspection but must be excluded from redistribution,
+  bundling and export until rights are verified.
 - Complete dependency integrity and portability validation.
 - Keep `licenses/` and `THIRD_PARTY_NOTICES.md` shipped with any build that
   includes or references the third-party resources above.
 
-No third-party permission is implied by the MIT license except for the
-first-party material listed as MIT-ready.
+No third-party permission is implied by the MIT license. Public visibility
+in this repository is not a grant of permission to copy, modify, bundle,
+export or redistribute material whose license is unknown.
