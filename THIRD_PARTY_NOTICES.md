@@ -27,16 +27,28 @@ accompany any redistribution of the font files.
 
 ## IBM Plex Mono
 
-- **Kind:** monospace font referenced by component typography.
+- **Kind:** monospace font, loaded from Google Fonts.
 - **Used for:** monospace accents in components (e.g. `014-*` typography
-  declarations) and the brand token file.
+  declarations), the `011-*` components and the brand token file.
 - **License:** SIL Open Font License, Version 1.1.
 - **Copyright:** Copyright © 2017 IBM Corp. with Reserved Font Name "Plex".
 - **Full text:** `licenses/IBM-Plex-Mono-OFL.txt`.
-- **Note:** This font is only declared in CSS `font-family` lists with a
-  local fallback (`Consolas`, `monospace`). It is not loaded over the network;
-  if a host machine has it installed it is used, otherwise the fallback
-  applies. No font binary is redistributed by Vectrix.
+- **Note:** this font **is** requested over the network through Google Fonts
+  `@import` rules in component stylesheets, with `Consolas`/`monospace` as the
+  fallback while it loads. No font binary is redistributed inside the
+  repository.
+
+## Inter
+
+- **Kind:** sans-serif font, loaded from Google Fonts.
+- **Used for:** the `011-*` registry components, which declare
+  `family=Inter` in their stylesheets.
+- **License:** SIL Open Font License, Version 1.1.
+- **Copyright:** Copyright 2016 The Inter Project Authors
+  (https://github.com/rsms/inter).
+- **Redistribution:** requested at runtime from Google Fonts; no font binary is
+  redistributed inside the repository. A dedicated OFL text is not yet stored
+  in `licenses/`; add it before shipping a build that bundles the font files.
 
 ## Inline SVG icon set
 
@@ -83,13 +95,16 @@ accompany any redistribution of the font files.
 
 ### `branding/showcase/geniq-showcase.png`
 
-- **Kind:** edited design reference image (PNG, 1448×1086).
+- **Kind:** edited design reference image (PNG, 1448×1086, 1,602,908 bytes).
 - **Status:** redistribution rights unconfirmed. **Excluded from public
-  distribution pending confirmation.** The file remains in the repository for
-  development continuity.
-- **README usage:** displayed as an illustrative reference, explicitly labeled
-  "Edited design reference. Not a runtime screenshot."
-- **Recommended resolution:** replace the README reference with an original
-  Vectrix SVG illustration, or remove the image from the public package while
-  keeping the source file. No replacement is fabricated here because the
-  rights status determines the appropriate action.
+  distribution pending confirmation.** The file is still tracked in the
+  repository and reachable in Git history (added in `21b3eb5`).
+- **README usage:** the image is **no longer referenced by README.md**. It is
+  not displayed in any public documentation page.
+- **Packaging:** `branding/` is outside the distribution `ALLOWED_ROOTS`, so no
+  package includes it. This does not remove it from the public repository or
+  its history.
+- **Recommended resolution:** obtain redistribution permission from the
+  rights holder, or purge the file from history during an owner-approved
+  history rewrite. Until one of those happens, the rights status stays open.
+  See ATTRIBUTIONS.md for the history-removal notes.
