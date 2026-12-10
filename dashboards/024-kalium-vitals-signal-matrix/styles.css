@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap");
+500;600&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap");
 
 :root {
   color-scheme: light;
@@ -117,6 +117,8 @@ h1 em { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; lette
 .card-measurements { grid-column: span 7; min-height: 260px; }
 .chart-area { position: relative; margin-top: auto; padding-top: 22px; }
 .chart-area svg { display: block; width: 100%; overflow: visible; }
+.tick-row { display: flex; height: 34px; align-items: flex-end; justify-content: space-between; margin-top: -1px; }
+.tick-row i { display: block; width: 1px; transform-origin: bottom; background: rgba(255,255,255,.72); }
 .chart-labels { display: flex; justify-content: space-between; margin-top: 3px; color: rgba(255,255,255,.63); font-size: 11px; }
 .orbit-chart { width: 100%; min-height: 145px; }
 .measurement-layout { display: flex; align-items: center; gap: 26px; margin-top: 24px; }
