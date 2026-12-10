@@ -14990,22 +14990,6 @@
       }
     },
     {
-      "id": "collection:travel-amber-edition",
-      "name": "Travel Amber Edition",
-      "type": "collection",
-      "category": "collection",
-      "version": "unknown",
-      "status": "registered",
-      "preview": "collections/travel-amber-edition/index.html",
-      "sources": {
-        "html": "collections/travel-amber-edition/index.html",
-        "css": "collections/travel-amber-edition/styles.css",
-        "javascript": "collections/travel-amber-edition/script.js"
-      },
-      "origin": {},
-      "validation": {}
-    },
-    {
       "id": "dashboard:024-kalium-vitals-signal-matrix",
       "name": "Kalium Vitals Signal Matrix",
       "type": "dashboard",
@@ -15025,6 +15009,22 @@
         "visualParity": false,
         "approved": false
       }
+    },
+    {
+      "id": "collection:travel-amber-edition",
+      "name": "Travel Amber Edition",
+      "type": "collection",
+      "category": "collection",
+      "version": "unknown",
+      "status": "registered",
+      "preview": "collections/travel-amber-edition/index.html",
+      "sources": {
+        "html": "collections/travel-amber-edition/index.html",
+        "css": "collections/travel-amber-edition/styles.css",
+        "javascript": "collections/travel-amber-edition/script.js"
+      },
+      "origin": {},
+      "validation": {}
     }
   ]
 }
