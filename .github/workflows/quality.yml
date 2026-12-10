@@ -158,6 +158,9 @@ jobs:
       - name: Browser smoke preview groups (Chrome, no dependency installs)
         run: python scripts/browser_smoke.py
 
+      - name: Browser smoke Explorer Source Studio (Chrome, no dependency installs)
+        run: python scripts/browser_smoke_explorer.py
+
       - name: Verify catalog is reproducible
         run: |
           python scripts/build_catalog.py
