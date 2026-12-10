@@ -1,4 +1,4 @@
-""""Headless Chrome smoke tests for the Vectrix Documentation Center."""
+"""Headless Chrome smoke tests for the Vectrix Documentation Center."""
 from __future__ import annotations
 
 import re
