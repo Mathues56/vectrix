@@ -21,7 +21,7 @@ visual systems and purposeful motion.
 
 <img src="https://img.shields.io/badge/Version-v0.1.1-BAFC66?style=flat-square&labelColor=111111" alt="Version v0.1.1">
 <img src="https://img.shields.io/badge/Components-466-BAFC66?style=flat-square&labelColor=111111" alt="466 registered components">
-<img src="https://img.shields.io/badge/Dashboards-23-BAFC66?style=flat-square&labelColor=111111" alt="23 dashboards">
+<img src="https://img.shields.io/badge/Dashboards-24-BAFC66?style=flat-square&labelColor=111111" alt="24 dashboards">
 <img src="https://img.shields.io/badge/Tests-Automated-BAFC66?style=flat-square&labelColor=111111" alt="Automated tests">
 <img src="https://img.shields.io/badge/Status-Alpha-222222?style=flat-square&labelColor=111111" alt="Alpha status">
 
@@ -98,7 +98,7 @@ possible.
 | System | Description |
 | :--- | :--- |
 | Component Registry | 466 registered interface components |
-| Dashboard Library | 23 complete visual systems |
+| Dashboard Library | 24 complete visual systems |
 | Collections | Independent groups of related components |
 | Component Explorer | Search, filters and live previews |
 | Motion | Native transitions and microinteractions |
