@@ -136,6 +136,7 @@ jobs:
           node --check apps/docs/script.js
           node --check apps/explorer/studio/studio.js
           node --check apps/explorer/studio/highlighter.js
+          python -m unittest discover -s tests/explorer -v
 
       - name: Validate documentation
         run: |
