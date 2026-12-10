@@ -117,7 +117,7 @@ This is a setup guide only. The separate React app was not generated, these pack
 - This is not a clinical product, medical record, diagnostic system or training recommendation.
 - External video URLs from the supplied component have been removed. The dashboard uses native CSS gradient backgrounds and SVG visuals, so no third-party video redistribution terms apply to this implementation.
 - Embedded raster poster/image payloads from the React source were not copied into this native port; the equivalent areas use native CSS/SVG treatments to keep the repository lighter.
-- External video asset redistribution terms have not been independently verified. Review those terms before any public package or production distribution.
+- No external video files are included; decorative card backgrounds use native CSS gradients and SVG visuals.
 - No analytics provider, wearable, storage service, booking provider, upload endpoint or health-data integration is connected.
 
 ## Validation status
