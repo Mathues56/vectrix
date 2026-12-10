@@ -53,12 +53,9 @@
   ];
   const longestNight = Math.max.apply(null, NIGHTS.map((night) => night.deep + night.light + night.rem));
 
-  const VIDEO = {
-    cell: "https://cdn.21st.dev/assets/mirror/c1/c145eadf6bbfebfff25a470c09fd88a0e8500915d7d2d7bf47c1c21eabe2a64a.mp4",
-    mind: "https://cdn.21st.dev/assets/mirror/f3/f31521246c51aa8dfdc7a890dcf7000c0c0d3410b5b08d1a733815f82a407fde.mp4",
-    panel: "https://cdn.21st.dev/assets/mirror/22/2274919f627490545f546697fae6716ca395c6d5c784ac0e69cd859503f8c9b8.mp4",
-    night: "https://cdn.21st.dev/assets/mirror/04/04672faf4210cb771e4b80385c87bda9e69eaf11144d639f5152efe1004f0eb2.mp4"
-  };
+  // Remote video assets are intentionally disabled in the VECTRIX port.
+  // Each card uses its native CSS gradient treatment instead.
+  const VIDEO = Object.freeze({});
 
   function escapeHTML(value) {
     return String(value).replace(/[&<>"']/g, function (char) {
