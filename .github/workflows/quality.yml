@@ -85,8 +85,10 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Validate CLI syntax
-        run: python -m py_compile packages/cli/vectrix.py
+      - name: Validate CLI syntax and export policy tests
+        run: |
+          python -m py_compile packages/cli/vectrix.py
+          python -m unittest discover -s tests/cli -v
 
       - name: Verify CLI commands
         run: |
