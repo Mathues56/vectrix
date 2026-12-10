@@ -234,7 +234,7 @@ demonstration data.
 - [x] Component Explorer
 - [x] Source Studio browser validation (desktop and mobile Chrome)
 - [x] Developer CLI v0.1.0 and automated export/inspection tests
-- [ ] Documentation Center browser validation
+- [x] Documentation Center browser validation (desktop and mobile Chrome)
 - [ ] Dependency and portability review
 - [ ] Licensing and attribution review
 - [x] Confirm owner-generated Geniq showcase image and public redistribution
