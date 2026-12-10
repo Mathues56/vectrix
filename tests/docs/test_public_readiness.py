@@ -1,0 +1,88 @@
+"""Guard the public-readiness documentation invariants.
+
+These checks keep the repository from regressing to stale visibility claims or
+re-introducing unconfirmed assets. They do not validate browser behaviour or
+legal ownership; see GOVERNANCE.md for what is and is not automated.
+"""
+from __future__ import annotations
+
+import json
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+# Documents that describe project visibility to an external reader.
+PUBLIC_DOCS = (
+    "README.md",
+    "ROADMAP.md",
+    "GOVERNANCE.md",
+    "SUPPORT.md",
+    "SECURITY.md",
+    "ATTRIBUTIONS.md",
+    "LICENSE",
+)
+
+STALE_PATTERNS = (
+    r"repository remains private",
+    r"remains in private development",
+    r"repo(sitory)? access is required",
+    r"repository is (?:currently )?private",
+    r"until the repository is public",
+)
+
+
+class PublicReadinessTests(unittest.TestCase):
+    def test_no_stale_private_claims(self):
+        problems = []
+        for name in PUBLIC_DOCS:
+            text = (ROOT / name).read_text(encoding="utf-8-sig").lower()
+            for pattern in STALE_PATTERNS:
+                if re.search(pattern, text):
+                    problems.append((name, pattern))
+        self.assertEqual([], problems, "stale private-development claims remain")
+
+    def test_readme_states_public_and_alpha(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8-sig")
+        self.assertIn("Alpha", readme)
+        lower = readme.lower()
+        self.assertIn("repository is public", lower)
+
+    def test_license_does_not_claim_resolved_ownership(self):
+        license_text = (ROOT / "LICENSE").read_text(encoding="utf-8-sig")
+        # The holder label must remain the collective placeholder, never a
+        # fabricated individual name.
+        self.assertIn("Vectrix Contributors", license_text)
+        self.assertIn("no individual copyright holder has been confirmed",
+                      license_text)
+
+    def test_unconfirmed_asset_is_not_shipped(self):
+        self.assertFalse(
+            (ROOT / "branding" / "showcase" / "geniq-showcase.png").exists(),
+            "unconfirmed raster asset must not be in the current tree",
+        )
+        readme = (ROOT / "README.md").read_text(encoding="utf-8-sig")
+        self.assertNotRegex(
+            readme,
+            r"<img[^>]*geniq-showcase\.png",
+            "README must not embed the unconfirmed raster asset",
+        )
+
+    def test_catalog_counts_are_reproducible(self):
+        catalog = json.loads(
+            (ROOT / "apps" / "explorer" / "catalog.json").read_text(
+                encoding="utf-8-sig"
+            )
+        )
+        counts = catalog["counts"]
+        self.assertEqual(len(catalog["items"]), sum(counts.values()))
+        dashboards = [
+            p for p in (ROOT / "dashboards").iterdir()
+            if p.is_dir() and (p / "index.html").is_file()
+        ]
+        self.assertEqual(counts["dashboard"], len(dashboards))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -37,24 +37,17 @@ visual systems and purposeful motion.
 
 ## Featured Dashboard
 
-<div align="center">
-  <img src="./branding/showcase/geniq-showcase.png"
-       width="100%"
-       alt="Geniq Healthcare Interface Showcase">
-</div>
-
 ### Geniq Health Intelligence
 
 Healthcare interface concept featuring anatomical visualization,
 interactive charts, vital metrics and modular interface systems.
 
-Edited design reference. Not a runtime screenshot.
+[Explore the dashboard implementation](./dashboards/016-geniq-health-intelligence/)
 
-[Explore dashboard implementation](./dashboards/016-geniq-health-intelligence/)
-
-> Visual presentation only. The showcase image is not part of any component
-> or distribution package, and public redistribution rights still require
-> confirmation. See ATTRIBUTIONS.md.
+> No screenshot is embedded in this README. The project ships only
+> first-party SVG artwork; the previous edited raster reference was removed
+> because its redistribution rights were never confirmed. See
+> ATTRIBUTIONS.md for the current asset inventory.
 
 ## Showcase
 
@@ -135,7 +128,8 @@ and JavaScript.
 
 ## Quick Start
 
-Repository access is required during private development.
+This repository is public. You can clone it, read the source and run the
+previews locally without any repository access request:
 
 Clone the repository:
 
@@ -218,16 +212,22 @@ registry generation.
 
 ## Project Status
 
-Vectrix is under active development.
+Vectrix is in **Alpha**. The code is public and can be read, cloned and run
+locally, but there is no stable release channel:
 
-Registered components are not automatically certified
-as production-ready.
+- The repository being public does **not** mean the code is validated for
+  production use.
+- The latest tag, `v0.1.1`, is an engineering snapshot of an early foundation,
+  not a production release.
+- Registered components are not automatically certified as production-ready.
+- The project is undergoing dependency, portability, accessibility, security
+  and licensing review.
+- The MIT grant in `LICENSE` is limited to first-party material whose ownership
+  is confirmed. The copyright holder line is still under review and the
+  repository is not yet cleared as a legal release. See ATTRIBUTIONS.md.
 
-The project is undergoing dependency, portability,
-accessibility, security and licensing review.
-
-All example financial, medical and travel information
-is illustrative demonstration data.
+All example financial, medical and travel information is fictional
+demonstration data.
 
 ## Roadmap
 
@@ -239,20 +239,34 @@ is illustrative demonstration data.
 - [ ] Developer CLI
 - [ ] Dependency and portability review
 - [ ] Licensing and attribution review
-- [ ] Public release
+- [ ] Resolve unconfirmed asset rights (showcase references)
+- [ ] Confirmed copyright holder for the MIT notice
+- [ ] Stable public release (tagged, supported release)
+
+The repository is already public; "stable public release" above refers to a
+supported, validated distribution, which has not been published.
+
+See [ROADMAP.md](./ROADMAP.md) for the full list.
 
 ## Licensing
 
-The project is offered under the MIT license in `LICENSE`,
-applied only to first-party material whose ownership is
-confirmed.
+The project offers the MIT license in `LICENSE`, applied only to first-party
+material whose ownership is confirmed.
 
-Third-party resources (fonts, icon sets, map data and
-libraries loaded at runtime) keep their own licenses and are
-inventoried in ATTRIBUTIONS.md.
+Third-party resources (fonts, icon sets, map data and libraries loaded at
+runtime) keep their own licenses and are inventoried in ATTRIBUTIONS.md and
+THIRD_PARTY_NOTICES.md.
 
-The project remains in private development until the
-remaining attribution and ownership items are resolved.
+Two ownership items are still open and are not resolved by this repository:
+
+- The copyright holder line in `LICENSE` still reads `Vectrix Contributors`
+  because no individual holder has been confirmed.
+- One edited raster reference (`branding/showcase/geniq-showcase.png`) has
+  unconfirmed redistribution rights. It has been deleted from the current tree
+  and is excluded from every package, but it remains present in Git history;
+  see ATTRIBUTIONS.md for the removal plan.
+
+The code is public, but these items block treating the licensing as complete.
 
 ---
 

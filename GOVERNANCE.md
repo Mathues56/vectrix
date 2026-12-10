@@ -47,5 +47,7 @@ component manifests are honest indicators of manual work still pending.
 
 ## Project Status
 
-Vectrix remains in private development while
-public release requirements are being established.
+The repository is public. Vectrix is in Alpha: the source is available for
+reading, cloning and local use, while public-release requirements are still
+being established. A public repository is not the same as a stable release, and
+registration is not production approval.

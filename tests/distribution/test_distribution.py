@@ -193,6 +193,17 @@ class DistributionTests(unittest.TestCase):
             "outside-distribution-scope",
         )
 
+    def test_19a_unconfirmed_showcase_asset_excluded(self):
+        # Guards the public-readiness policy: the unverified raster reference
+        # must never enter a distribution package, even if it is restored to
+        # the working tree. branding/ sits outside every allowed root.
+        record, reason = distribution.inspect_file(
+            "branding/showcase/geniq-showcase.png"
+        )
+
+        self.assertIsNone(record)
+        self.assertEqual(reason, "outside-distribution-scope")
+
     def test_20_duplicate_paths(self):
         manifest = self.root / "manifest.json"
         report = self.root / "integrity.json"
