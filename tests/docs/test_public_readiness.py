@@ -1,8 +1,9 @@
 """Guard the public-readiness documentation invariants.
 
-These checks keep the repository from regressing to stale visibility claims or
-re-introducing unconfirmed assets. They do not validate browser behaviour or
-legal ownership; see GOVERNANCE.md for what is and is not automated.
+These checks keep the repository from regressing to stale visibility claims
+or misclassifying owner-generated showcase artwork. They do not validate
+browser behaviour or legal ownership; see GOVERNANCE.md for what is and is
+not automated.
 """
 from __future__ import annotations
 
@@ -57,17 +58,24 @@ class PublicReadinessTests(unittest.TestCase):
         self.assertIn("no individual copyright holder has been confirmed",
                       license_text)
 
-    def test_unconfirmed_asset_is_not_shipped(self):
-        self.assertFalse(
-            (ROOT / "branding" / "showcase" / "geniq-showcase.png").exists(),
-            "unconfirmed raster asset must not be in the current tree",
+    def test_owner_generated_showcase_asset_is_documented_and_displayed(self):
+        image = ROOT / "branding" / "showcase" / "geniq-showcase.png"
+        self.assertTrue(
+            image.is_file(),
+            "owner-generated Geniq showcase image must remain in the source tree",
         )
+
         readme = (ROOT / "README.md").read_text(encoding="utf-8-sig")
-        self.assertNotRegex(
+        self.assertRegex(
             readme,
-            r"<img[^>]*geniq-showcase\.png",
-            "README must not embed the unconfirmed raster asset",
+            r'<img[^>]*src="\./branding/showcase/geniq-showcase\.png"',
+            "README must display the Geniq showcase image",
         )
+
+        attributions = (ROOT / "ATTRIBUTIONS.md").read_text(encoding="utf-8-sig")
+        self.assertIn("First-party generated visual asset", attributions)
+        self.assertIn("public display and redistribution confirmed by creator",
+                      attributions.lower())
 
     def test_catalog_counts_are_reproducible(self):
         catalog = json.loads(
