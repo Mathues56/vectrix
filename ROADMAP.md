@@ -15,9 +15,9 @@
 - [x] Developer CLI v0.1.0
 - [x] CLI automated tests (export, inspection, runtime resolution)
 - [x] Documentation Center implementation
+- [x] Documentation Center browser validation (desktop and mobile Chrome smoke coverage)
 - [x] Source Studio implementation
 - [x] Source Studio browser validation (desktop and mobile Chrome smoke coverage)
-- [ ] Documentation Center browser validation
 - [ ] Export portability improvements
 
 ## Release Preparation
