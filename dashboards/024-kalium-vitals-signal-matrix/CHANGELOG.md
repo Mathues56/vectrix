@@ -8,5 +8,5 @@
 - Added responsive breakpoints, keyboard-operable view tabs and reduced-motion handling.
 - Added local-only reading entry and local file selection feedback.
 - Labeled wearable sync as a simulation and left booking disabled without a destination.
-- Preserved CSS fallbacks for optional third-party video backgrounds.
+- Removed external video assets; affected cards use native CSS gradient backgrounds and SVG visuals.
 - Browser QA, external asset-rights review, visual approval and merge remain pending.
