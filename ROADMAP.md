@@ -16,7 +16,7 @@
 - [x] CLI automated tests (export, inspection, runtime resolution)
 - [x] Documentation Center implementation
 - [x] Source Studio implementation
-- [ ] Source Studio browser validation
+- [x] Source Studio browser validation (desktop and mobile Chrome smoke coverage)
 - [ ] Documentation Center browser validation
 - [ ] Export portability improvements
 
