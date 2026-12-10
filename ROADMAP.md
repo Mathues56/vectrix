@@ -27,7 +27,8 @@
 - [x] Continuous integration (quality and distribution workflows)
 - [x] MIT license scope statement
 - [ ] Dependency integrity review
-- [ ] Original asset verification
+- [ ] Provenance and license verification for all 466 registry entries
+- [ ] Exclude unknown-license material from bundle/export/redistribution until cleared
 - [ ] Third-party attribution review
 - [x] Confirmed copyright holder
 - [ ] Standalone resource assembly approval
