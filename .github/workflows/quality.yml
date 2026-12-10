@@ -136,13 +136,16 @@ jobs:
           node --check apps/explorer/studio/studio.js
           node --check apps/explorer/studio/highlighter.js
 
-      - name: Validate docs and extraction audit
+      - name: Validate documentation
         run: |
-          python -m py_compile scripts/validate_docs.py scripts/audit_extractions.py
+          python -m py_compile scripts/validate_docs.py scripts/audit_extractions.py scripts/security_scan.py
           python -m unittest discover -s tests/docs -v
           python -m unittest discover -s tests/audit -v
           python scripts/validate_docs.py
           python scripts/audit_extractions.py
+
+      - name: Scan tracked files and history for credentials
+        run: python scripts/security_scan.py
 
       - name: Validate standalone component previews
         run: |
