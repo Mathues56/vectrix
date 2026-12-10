@@ -122,16 +122,26 @@ This is a setup guide only. The separate React app was not generated, these pack
 
 ## Validation status
 
-- Source structure and manifest/catalog paths: reviewed.
-- Desktop/mobile layout rules: implemented at wide, tablet and narrow breakpoints.
-- Keyboard view navigation: implemented.
-- Reduced-motion handling: implemented.
-- Local add-reading interaction: implemented.
-- File selection: local filename only; no upload.
-- Wearable sync: simulation only.
-- GitHub Actions Vectrix Quality Gate #36: passed all three jobs, including Registry and Source Integrity, Developer Tools, and Explorer and Documentation.
-- The automated browser smoke suite passed for its configured preview groups, but does not directly exercise dashboard 024.
-- Dashboard-specific visual and interaction review: still required before merge.
+- Source structure and catalog paths: reviewed (static tests).
+- Static contract checks (`tests/dashboard/test_dashboard_024_static.py`):
+  entry points local, no external assets/video, three views registered,
+  tabpanel/dialog semantics, labelled fields, privacy boundaries, safety copy,
+  responsive and reduced-motion rules.
+- Real headless-Chrome checks (`tests/dashboard/test_dashboard_024_browser.py`)
+  at 1440×900 and 390×844: page renders without console errors, no horizontal
+  overflow, view switching and keyboard arrow/Home navigation work, the reading
+  dialog opens/closes and adds a marker, local file selection reports no
+  upload, and the wearable sync is labelled as simulated.
+- Reduced-motion handling: implemented and covered by CSS assertions.
+- Visual parity and design-fidelity review: still required; the automated
+  checks do not judge aesthetics.
 - Visual approval and promotion to main: pending.
 
-This folder is deliberately self-contained. No existing dashboard, Registry component, CLI, distribution engine, Quality Gate, workflow, licensing file or main-branch file was changed.
+Run the checks (Chrome/Chromium required for the browser tests):
+
+    python -m unittest discover -s tests/dashboard -v
+
+If Chrome is not on `PATH`, point at it explicitly, for example
+`VECTRIX_CHROME=/path/to/chrome`.
+
+This folder is deliberately self-contained. No existing dashboard, Registry component, CLI, distribution engine, Quality Gate, licensing file or main-branch file was changed.

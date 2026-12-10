@@ -53,10 +53,6 @@
   ];
   const longestNight = Math.max.apply(null, NIGHTS.map((night) => night.deep + night.light + night.rem));
 
-  // Remote video assets are intentionally disabled in the VECTRIX port.
-  // Each card uses its native CSS gradient treatment instead.
-  const VIDEO = Object.freeze({});
-
   function escapeHTML(value) {
     return String(value).replace(/[&<>"']/g, function (char) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[char];
@@ -92,11 +88,6 @@
 
   function roundLink(dark) {
     return '<span class="round-link" aria-hidden="true">' + arrowIcon() + "</span>";
-  }
-
-  function videoBed(src) {
-    if (reduceMotion || !src) return "";
-    return '<video class="video-bed" muted loop playsinline autoplay preload="none" aria-hidden="true"><source src="' + escapeHTML(src) + '" type="video/mp4"></video><span class="video-tint" aria-hidden="true"></span>';
   }
 
   function cardHead(kicker, title, subtitle, right, light) {
@@ -139,7 +130,7 @@
     const curves = paths.map(function (path, i) {
       return '<path d="' + path + '" stroke="rgba(255,255,255,' + [".86",".62",".44"][i] + ')" stroke-width="' + [1.6,1.5,1.4][i] + '" stroke-linecap="round"/>';
     }).join("");
-    return card("card-variability mesh-sand", videoBed(VIDEO.cell) + cardHead("Nervous system", "Heart rate variability", "Seven readings from last night.", roundLink(true)) +
+    return card("card-variability mesh-sand", cardHead("Nervous system", "Heart rate variability", "Seven readings from last night.", roundLink(true)) +
       '<div class="metric-line">' + dotNumber("68", "lg", "#fff") + '<span class="metric-unit">ms</span><span class="metric-unit" style="margin-left:auto;color:#fff;font:400 20px \'Hanken Grotesk\'">Normal</span></div>' +
       '<div class="chart-area"><svg viewBox="0 0 520 200" fill="none" aria-hidden="true">' + curves +
       '<line x1="18" y1="166" x2="501" y2="107" stroke="rgba(255,255,255,.18)"/><circle cx="501" cy="107" r="7" fill="#c3dd1f"/></svg><div class="chart-labels"><span>Good above 50 ms</span><span>Last night</span></div></div>', .12);
@@ -166,7 +157,7 @@
     const curves = paths.map(function (path, i) {
       return '<path d="' + path + '" stroke="rgba(255,255,255,' + [".88",".6",".4"][i] + ')" stroke-width="' + [1.7,1.5,1.4][i] + '" stroke-linecap="round" stroke-linejoin="round"/>';
     }).join("");
-    return card("card-recovery mesh-clay", videoBed(VIDEO.mind) + cardHead("Response", "Recovery after a hard session", "Until your heart rate is back at its resting range.", '<span class="card-chip"><i class="signal-dot"></i>Fast</span>') +
+    return card("card-recovery mesh-clay", cardHead("Response", "Recovery after a hard session", "Until your heart rate is back at its resting range.", '<span class="card-chip"><i class="signal-dot"></i>Fast</span>') +
       '<div class="metric-line">' + dotNumber("4.2", "lg", "#fff") + '<span class="metric-unit">hours</span></div>' +
       '<div class="chart-area"><svg viewBox="0 0 560 150" fill="none" aria-hidden="true"><g transform="scale(1,.8)">' + curves + '</g><circle cx="40" cy="109" r="7" fill="#c3dd1f"/><circle cx="263" cy="112" r="5" fill="#fff"/><circle cx="378" cy="113" r="6" fill="#fff"/><circle cx="490" cy="114" r="6" fill="#fff"/></svg>' +
       '<div class="chart-labels"><span>Fast</span><span>Normal</span><span>Slow</span><span>Critical</span></div></div>', .24);
@@ -199,10 +190,10 @@
 
   function renderPanel() {
     const markerRows = MARKERS.map(rangeRow).join("");
-    return card("panel-summary mesh-mist", videoBed(VIDEO.panel) + cardHead("Quarterly panel", "Forty two markers, one draw", "Illustrative panel summary. No clinical report is connected.", '<span class="card-chip"><i class="signal-dot"></i>Complete</span>') +
+    return card("panel-summary mesh-mist", cardHead("Quarterly panel", "Forty two markers, one draw", "Illustrative panel summary. No clinical report is connected.", '<span class="card-chip"><i class="signal-dot"></i>Complete</span>') +
       '<div class="metric-line" style="margin-top:auto;padding-top:38px">' + dotNumber("42", "xl", "#fff") + '<span class="metric-unit">markers</span></div>' +
       '<div class="pill-row" style="margin-top:18px"><span class="pill">Metabolic</span><span class="pill">Iron</span><span class="pill">Thyroid</span><span class="pill">Lipids</span></div>', .05) +
-      card("panel-inflammation mesh-cool", videoBed(VIDEO.cell) + cardHead("Inflammation", "hs-CRP over three years", "Trend shown for visual demonstration only.", roundLink(true)) +
+      card("panel-inflammation mesh-cool", cardHead("Inflammation", "hs-CRP over three years", "Trend shown for visual demonstration only.", roundLink(true)) +
       '<div class="metric-line" style="margin-top:auto">' + dotNumber("0.6", "lg", "#fff") + '<span class="metric-unit">mg/L</span></div>' +
       '<svg viewBox="0 0 520 90" style="width:100%;margin-top:16px" fill="none" aria-hidden="true"><path d="M10 68C60 66 96 63 140 64C186 65 214 22 246 26C280 30 300 66 344 68C392 70 452 62 510 60" stroke="rgba(255,255,255,.9)" stroke-width="1.8" stroke-linecap="round"/><circle cx="510" cy="60" r="6" fill="#c3dd1f"/></svg>' +
       '<div class="chart-labels"><span>2023</span><span>2024</span><span>2025</span><span>Today</span></div>', .1) +
@@ -223,17 +214,17 @@
   }
 
   function renderRecovery() {
-    return card("panel-summary mesh-mist", videoBed(VIDEO.night) + cardHead("Last night", "Seven hours, twenty four minutes", "Sleep stages shown from fictional wearable data.", '<span class="card-chip"><i class="signal-dot"></i>Rested</span>') +
+    return card("panel-summary mesh-mist", cardHead("Last night", "Seven hours, twenty four minutes", "Sleep stages shown from fictional wearable data.", '<span class="card-chip"><i class="signal-dot"></i>Rested</span>') +
       '<div class="metric-line" style="margin-top:auto;padding-top:40px">' + dotNumber("7.4", "xl", "#fff") + '<span class="metric-unit">hours</span></div>' +
       '<div class="pill-row" style="margin-top:16px"><span class="pill">88 min deep</span><span class="pill">110 min REM</span><span class="pill">1 wake</span></div>', .05) +
-      card("panel-inflammation mesh-sand", videoBed(VIDEO.mind) + cardHead("Today", "Readiness", "Combined score from sample sleep, pulse and activity data.", roundLink(true)) +
+      card("panel-inflammation mesh-sand", cardHead("Today", "Readiness", "Combined score from sample sleep, pulse and activity data.", roundLink(true)) +
       '<div class="readiness-layout"><div class="readiness-copy">' + dotNumber("82", "lg", "#fff") +
       '<p>Illustrative readiness score. This is not a training or medical recommendation.</p></div><div class="readiness-ring" role="img" aria-label="82 percent readiness score"><span>82%</span></div></div>', .1) +
       card("sleep-card card-light", '<div class="card-head"><div class="card-head-copy"><div class="kicker">Seven nights</div><h2 class="card-title">Sleep stages</h2><p class="card-subtitle">Deep, light and REM phases across the example week.</p></div>' + roundLink(false) + '</div>' +
       '<div class="sleep-bars">' + sleepBars() + '</div><div class="legend"><span><i></i>Deep</span><span><i class="legend-light"></i>Light</span><span><i class="legend-rem"></i>REM</span></div>', .15) +
-      card("focus-card mesh-clay", videoBed(VIDEO.mind) + cardHead("Focus", "Clear hours per day", "From the short check-in answered each morning.", '<span class="card-chip">Steady</span>') +
+      card("focus-card mesh-clay", cardHead("Focus", "Clear hours per day", "From the short check-in answered each morning.", '<span class="card-chip">Steady</span>') +
       '<div class="focus-number">' + dotNumber("5.8", "lg", "#fff") + '<span class="metric-unit">hours</span></div><p class="metric-caption">Sample average across the last seven days.</p>', .2) +
-      card("next-step mesh-gold", videoBed(VIDEO.cell) + '<div class="next-step-copy">' + cardHead("Next step", "Book the follow-up panel", "A placeholder action for a future booking integration.") +
+      card("next-step mesh-gold", '<div class="next-step-copy">' + cardHead("Next step", "Book the follow-up panel", "A placeholder action for a future booking integration.") +
       '</div><button class="next-step-button" type="button" disabled aria-disabled="true" title="No booking destination is configured">Booking link not configured ' + arrowIcon() + "</button>", .25);
   }
 
@@ -269,14 +260,10 @@
       tab.setAttribute("aria-selected", active ? "true" : "false");
       tab.tabIndex = active ? 0 : -1;
     });
+    const activeTab = tabs.find(function (tab) { return tab.dataset.view === view; });
+    if (activeTab) board.setAttribute("aria-labelledby", activeTab.id);
     board.innerHTML = view === "panel" ? renderPanel() : (view === "recovery" ? renderRecovery() : renderOverview());
     observeCards();
-    board.querySelectorAll("video").forEach(function (video) {
-      if (!reduceMotion) {
-        const playback = video.play();
-        if (playback && typeof playback.catch === "function") playback.catch(function () {});
-      }
-    });
   }
 
   tabs.forEach(function (tab, index) {
@@ -346,13 +333,21 @@
     }, 850);
   });
 
-  document.getElementById("upload-report").addEventListener("click", function () {
-    document.getElementById("report-file").click();
+  // The upload card is rendered inside #board-grid, so its controls do not
+  // exist when this script first runs. Delegate from the persistent board
+  // element instead of binding to elements that are re-created on every view.
+  board.addEventListener("click", function (event) {
+    const trigger = event.target.closest("#upload-report");
+    if (!trigger) return;
+    const input = trigger.parentElement.querySelector("#report-file");
+    if (input) input.click();
   });
-  document.getElementById("report-file").addEventListener("change", function (event) {
+  board.addEventListener("change", function (event) {
+    if (!event.target.matches("#report-file")) return;
     const file = event.target.files && event.target.files[0];
     if (!file) return;
-    document.getElementById("file-status").textContent = file.name + " · selected locally";
+    const status = event.target.parentElement.querySelector("#file-status");
+    if (status) status.textContent = file.name + " · selected locally";
     showToast("File selected in this preview. No upload was performed.");
   });
 
