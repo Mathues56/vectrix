@@ -26,7 +26,7 @@ Then visit:
 - Add a reading to the local example dataset through the dialog. The value stays in page memory and is not persisted.
 - Select a report file to display its filename locally. The file is not uploaded, parsed or transmitted.
 - Trigger a clearly labelled simulated wearable sync. No device or provider is connected.
-- Respect prefers-reduced-motion; video backgrounds are not loaded when reduced motion is enabled.
+- Respect prefers-reduced-motion; the dashboard uses native CSS/SVG visuals and does not request external video assets.
 - Follow-up booking remains disabled until a real destination is supplied.
 
 ## VECTRIX integration decision
@@ -115,7 +115,7 @@ This is a setup guide only. The separate React app was not generated, these pack
 
 - All member details, totals, biomarker values, sleep metrics, readiness values and chart points are fictional interface-demo data.
 - This is not a clinical product, medical record, diagnostic system or training recommendation.
-- The original supplied video URLs are retained as optional decorative backgrounds. The cards have CSS gradient fallbacks.
+- External video URLs from the supplied component have been removed. The dashboard uses native CSS gradient backgrounds and SVG visuals, so no third-party video redistribution terms apply to this implementation.
 - Embedded raster poster/image payloads from the React source were not copied into this native port; the equivalent areas use native CSS/SVG treatments to keep the repository lighter.
 - External video asset redistribution terms have not been independently verified. Review those terms before any public package or production distribution.
 - No analytics provider, wearable, storage service, booking provider, upload endpoint or health-data integration is connected.
@@ -129,7 +129,9 @@ This is a setup guide only. The separate React app was not generated, these pack
 - Local add-reading interaction: implemented.
 - File selection: local filename only; no upload.
 - Wearable sync: simulation only.
-- Browser visual QA, browser interaction QA, screenshot comparison and VECTRIX Quality Gate: pending.
+- GitHub Actions Vectrix Quality Gate #36: passed all three jobs, including Registry and Source Integrity, Developer Tools, and Explorer and Documentation.
+- The automated browser smoke suite passed for its configured preview groups, but does not directly exercise dashboard 024.
+- Dashboard-specific visual and interaction review: still required before merge.
 - Visual approval and promotion to main: pending.
 
 This folder is deliberately self-contained. No existing dashboard, Registry component, CLI, distribution engine, Quality Gate, workflow, licensing file or main-branch file was changed.
