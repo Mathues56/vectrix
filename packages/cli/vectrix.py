@@ -312,8 +312,14 @@ def required_notice_files(licensing):
                 "does not declare a notice file"
             )
 
+        declared_path = ROOT / notice
+        if declared_path.is_symlink():
+            raise ValueError(
+                f"Required third-party notice cannot be a symlink: {notice}"
+            )
+
         source = safe_path(ROOT, notice)
-        if source.is_symlink() or not source.is_file():
+        if not source.is_file():
             raise FileNotFoundError(
                 f"Required third-party notice is missing or unsafe: {notice}"
             )
