@@ -29,6 +29,10 @@ Each component should provide:
 - JavaScript behavior when required
 - Component manifest
 - Usage documentation
+- A `licensing` record in the manifest (status, license, redistribution flag,
+  copyright, provenance evidence), maintained by `scripts/audit_licensing.py`
+  and `scripts/apply_licensing_manifests.py`. See
+  `docs/governance/licensing-policy.md`.
 
 ## Dependencies
 

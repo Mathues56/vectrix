@@ -255,11 +255,14 @@ runtime) keep their own licenses and are inventoried in ATTRIBUTIONS.md and
 THIRD_PARTY_NOTICES.md.
 
 The MIT copyright notice identifies **Matheus Soares** for confirmed first-party
-material. Components whose source or license has not been verified may remain
-visible in the catalog for inspection, but are not automatically covered by
-MIT and are not cleared for bundling, export or redistribution. Public
-availability does not grant reuse rights. See ATTRIBUTIONS.md for the policy
-and remaining provenance, dependency, portability and security-contact gates.
+material. All 466 registry components have been audited entry by entry; each
+`component.json` carries a `licensing` record and the full inventory is in
+`reports/audits/licensing-authorship.json`. Components that embed unresolved
+third-party material (four `020-*` brand-mark packages) remain visible for
+inspection but are blocked from bundling, export and redistribution. Public
+availability does not grant reuse rights. See `ATTRIBUTIONS.md` and
+`docs/governance/licensing-policy.md` for the policy and the remaining
+dependency, portability and security-contact gates.
 
 ---
 

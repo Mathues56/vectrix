@@ -104,12 +104,17 @@ jobs:
 
       - name: Enforce license gate for component export
         run: |
-          if python packages/cli/vectrix.py add travel-horizontal-calendar --output "$RUNNER_TEMP/vectrix-export"; then
-            echo "ERROR: unverified component export unexpectedly succeeded"
+          # A component with unresolved third-party material must stay blocked.
+          if python packages/cli/vectrix.py add 020-merchant-icon --output "$RUNNER_TEMP/vectrix-blocked"; then
+            echo "ERROR: unresolved-material component export unexpectedly succeeded"
             exit 1
           fi
-          test ! -e "$RUNNER_TEMP/vectrix-export/travel-horizontal-calendar"
-          echo "Unverified component export blocked: PASS"
+          test ! -e "$RUNNER_TEMP/vectrix-blocked/020-merchant-icon"
+
+          # A first-party component with an audited license must export.
+          python packages/cli/vectrix.py add 001-asset-performance --output "$RUNNER_TEMP/vectrix-cleared"
+          test -f "$RUNNER_TEMP/vectrix-cleared/001-asset-performance/component.json"
+          echo "Component license gate: PASS"
 
   explorer:
 
@@ -145,11 +150,17 @@ jobs:
 
       - name: Validate documentation
         run: |
-          python -m py_compile scripts/validate_docs.py scripts/audit_extractions.py scripts/security_scan.py
+          python -m py_compile scripts/validate_docs.py scripts/audit_extractions.py scripts/security_scan.py scripts/audit_licensing.py scripts/apply_licensing_manifests.py
           python -m unittest discover -s tests/docs -v
           python -m unittest discover -s tests/audit -v
           python scripts/validate_docs.py
           python scripts/audit_extractions.py
+
+      - name: Audit component licensing and authorship
+        run: |
+          python scripts/audit_licensing.py
+          git diff --exit-code -- reports/audits/licensing-authorship.json
+          python scripts/apply_licensing_manifests.py --check
 
       - name: Scan tracked files and history for credentials
         run: python scripts/security_scan.py
