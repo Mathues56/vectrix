@@ -27,6 +27,9 @@ All notable project changes will be documented here.
 - Removed the unverified raster showcase reference (`geniq-showcase.png`) from
   the tree and from README rendering; no unconfirmed asset is displayed.
 - Roadmap and governance no longer describe the repository as private.
+- Copyright holder confirmed as **Matheus Soares** and recorded in `LICENSE`,
+  `ATTRIBUTIONS.md` and the README. This fixes the notice identity only; it
+  does not establish authorship or licensing of individual components.
 - Released tags `v0.1.0` and `v0.1.1` are documented as Alpha engineering
   snapshots, not production releases.
 - Geniq anatomical viewer components now ship the original
@@ -44,7 +47,8 @@ All notable project changes will be documented here.
 - Documentation Center browser validation.
 - Export portability improvements.
 - Third-party attribution review (fonts, icons, map data).
-- Copyright holder confirmation for the MIT notice line.
+- Per-component provenance and licensing review (all registry entries remain
+  export-blocked until verified).
 - Open-source governance contacts (enforcement and security channels).
 
 ### Known Issues

@@ -51,6 +51,21 @@ document.body.dataset.vxSmoke=errors.length?"FAIL:"+errors.join("|"):"PASS";
 </script>"""
 
 
+def evaluate_result(returncode, stdout):
+    """Return (ok, detail) for one Chrome run.
+
+    A missing/None stdout (spawn failure, timeout truncation) must be reported
+    as a clean failure, never raise a TypeError inside the smoke loop.
+    """
+    if not isinstance(stdout, (str, bytes)):
+        return False, "No probe result; Chrome produced no output (exit=%s)" % returncode
+    match = re.search(r'data-vx-smoke="([^"]+)"', stdout)
+    if returncode or not match or match.group(1) != "PASS":
+        return False, (match.group(1) if match
+                       else "No probe result; Chrome exit=" + str(returncode))
+    return True, "PASS"
+
+
 def main() -> int:
     chrome = next((shutil.which(n) for n in ("google-chrome", "chromium", "chromium-browser")
                    if shutil.which(n)), None)
@@ -77,10 +92,9 @@ def main() -> int:
                         "--window-size=" + viewport, "--virtual-time-budget=3000",
                         "--dump-dom", file.as_uri()
                     ], capture_output=True, text=True, timeout=30)
-                    match = re.search(r'data-vx-smoke="([^"]+)"', result.stdout)
-                    if result.returncode or not match or match.group(1) != "PASS":
-                        failures.append((name, viewport, match.group(1) if match else
-                                         "No probe result; Chrome exit=" + str(result.returncode)))
+                    ok, detail = evaluate_result(result.returncode, result.stdout)
+                    if not ok:
+                        failures.append((name, viewport, detail))
             except (OSError, subprocess.TimeoutExpired) as exc:
                 failures.append((name, "browser", str(exc)))
             finally:

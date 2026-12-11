@@ -50,13 +50,40 @@ class PublicReadinessTests(unittest.TestCase):
         lower = readme.lower()
         self.assertIn("repository is public", lower)
 
-    def test_license_does_not_claim_resolved_ownership(self):
+    def test_license_holder_policy(self):
         license_text = (ROOT / "LICENSE").read_text(encoding="utf-8-sig")
-        # The holder label must remain the collective placeholder, never a
-        # fabricated individual name.
-        self.assertIn("Vectrix Contributors", license_text)
-        self.assertIn("no individual copyright holder has been confirmed",
-                      license_text)
+        # The holder has been confirmed by the project owner. The guard must
+        # accept a concrete, owner-confirmed notice; if the collective
+        # placeholder is ever restored, it must say so explicitly. It must
+        # never require a stale "unconfirmed" claim once a holder is confirmed.
+        if "Vectrix Contributors" in license_text:
+            self.assertIn("no individual copyright holder has been confirmed",
+                          license_text)
+        else:
+            self.assertRegex(
+                license_text,
+                r"Copyright \(c\) \d{4}(?:-\d{4})? \S",
+                "LICENSE must retain a concrete copyright notice line",
+            )
+            self.assertIn("confirmed by the repository owner", license_text)
+
+    def test_confirmed_holder_is_consistent_across_documents(self):
+        # The owner-confirmed holder must not drift between the notice and the
+        # documents that describe it. This catches a partial rename (e.g. one
+        # file updated, another left with a different or placeholder name).
+        license_text = (ROOT / "LICENSE").read_text(encoding="utf-8-sig")
+        if "Vectrix Contributors" in license_text:
+            self.skipTest("collective placeholder in use; nothing to cross-check")
+        holder = re.search(
+            r"Copyright \(c\) \d{4}(?:-\d{4})? (.+)", license_text
+        ).group(1).strip()
+        self.assertTrue(holder)
+        for name in ("README.md", "ATTRIBUTIONS.md"):
+            text = (ROOT / name).read_text(encoding="utf-8-sig")
+            self.assertIn(holder, text,
+                          f"{name} does not mention the confirmed holder")
+        # A superseded draft holder name must not remain in the live documents.
+        self.assertNotIn("Matheus Schneiders", license_text)
 
     def test_owner_generated_showcase_asset_is_documented_and_displayed(self):
         image = ROOT / "branding" / "showcase" / "geniq-showcase.png"
