@@ -9,6 +9,7 @@ on:
   pull_request:
     branches:
       - main
+      - audit/licensing-authorship-review
   workflow_dispatch:
 
 permissions:
