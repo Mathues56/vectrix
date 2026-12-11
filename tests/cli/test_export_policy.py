@@ -108,6 +108,30 @@ class ExportGateIntegrationTests(unittest.TestCase):
             self.assertTrue(exported.is_dir())
             self.assertTrue((exported / "component.json").is_file())
 
+    def test_dependency_component_exports_declared_notice(self):
+        with tempfile.TemporaryDirectory() as out:
+            result = run_cli(
+                "add", "006-geographic-supplier-map", "--output", out
+            )
+            self.assertEqual(0, result.returncode,
+                             result.stdout + result.stderr)
+            exported = Path(out) / "006-geographic-supplier-map"
+            notice = exported / "THIRD_PARTY_NOTICES.md"
+            self.assertTrue(notice.is_file())
+            self.assertIn("D3.js", notice.read_text(encoding="utf-8"))
+
+    def test_dependency_export_fails_when_notice_is_missing(self):
+        with tempfile.TemporaryDirectory() as root:
+            with patch.object(cli, "ROOT", Path(root)):
+                with self.assertRaises(FileNotFoundError):
+                    cli.required_notice_files({
+                        "status": "first-party-with-third-party-dependencies",
+                        "thirdParty": [{
+                            "name": "Example dependency",
+                            "notice": "licenses/missing-notice.txt",
+                        }],
+                    })
+
 
 class ManifestLicensingConsistencyTests(unittest.TestCase):
     """Every registered manifest carries a coherent licensing record."""

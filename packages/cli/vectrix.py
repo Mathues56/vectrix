@@ -291,6 +291,46 @@ def inspect_component(args):
             print(f"   {file.name}")
 
 
+def required_notice_files(licensing):
+    """Resolve and validate every notice declared by third-party dependencies."""
+    if licensing.get("status") != "first-party-with-third-party-dependencies":
+        return []
+
+    dependencies = licensing.get("thirdParty")
+    if not isinstance(dependencies, list) or not dependencies:
+        raise ValueError("Third-party dependencies are not itemized")
+
+    notices = {}
+    for index, dependency in enumerate(dependencies):
+        if not isinstance(dependency, dict):
+            raise ValueError(f"Invalid third-party dependency record at index {index}")
+
+        notice = dependency.get("notice")
+        if not isinstance(notice, str) or not notice.strip():
+            raise ValueError(
+                f"Third-party dependency {dependency.get('name', index)!r} "
+                "does not declare a notice file"
+            )
+
+        declared_path = ROOT / notice
+        if declared_path.is_symlink():
+            raise ValueError(
+                f"Required third-party notice cannot be a symlink: {notice}"
+            )
+
+        source = safe_path(ROOT, notice)
+        if not source.is_file():
+            raise FileNotFoundError(
+                f"Required third-party notice is missing or unsafe: {notice}"
+            )
+        if not source.resolve().is_relative_to(ROOT.resolve()):
+            raise ValueError(f"Third-party notice escapes repository: {notice}")
+
+        notices[source] = Path(notice)
+
+    return sorted(notices.items(), key=lambda item: item[1].as_posix())
+
+
 def add_component(args):
 
     entry = find_component(args.identifier)
@@ -365,6 +405,8 @@ def add_component(args):
 
     try:
 
+        copied = set()
+
         for file, relative in files:
 
             target = safe_path(destination, str(relative))
@@ -374,7 +416,31 @@ def add_component(args):
                 exist_ok=True
             )
 
+            if target.exists():
+                raise FileExistsError(
+                    f"Export path collision: {relative}"
+                )
+
             shutil.copy2(file, target)
+            copied.add(relative.as_posix())
+
+        # A dependency-enabled component is exportable only when every
+        # declared notice is present in the resulting package.
+        for source, relative in required_notice_files(licensing):
+
+            target = safe_path(destination, relative.as_posix())
+
+            if relative.as_posix() in copied or target.exists():
+                raise FileExistsError(
+                    f"Required notice collides with component file: {relative}"
+                )
+
+            target.parent.mkdir(
+                parents=True,
+                exist_ok=True
+            )
+            shutil.copy2(source, target)
+            copied.add(relative.as_posix())
 
     except Exception:
 
@@ -385,6 +451,7 @@ def add_component(args):
 
     print(f" EXPORTED: {identifier}")
     print(f" Files: {len(files)}")
+    print(f" Notices: {len(required_notice_files(licensing))}")
     print(f" Location: {destination}")
 
     print()
