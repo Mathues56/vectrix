@@ -73,5 +73,42 @@
     "visualParity": false,
     "approved": false
   },
-  "status": "extracted"
+  "status": "extracted",
+  "licensing": {
+    "status": "first-party-with-third-party-dependencies",
+    "license": "MIT",
+    "redistributionAllowed": true,
+    "copyright": "Copyright (c) 2025-2026 Matheus Soares",
+    "provenance": {
+      "basis": "Authored source is first-party under the owner authorship declaration. Listed third-party resources keep their own licenses and must ship with their notices.",
+      "evidence": [
+        "reports/audits/licensing-authorship.json",
+        "THIRD_PARTY_NOTICES.md",
+        "docs/governance/licensing-policy.md"
+      ]
+    },
+    "thirdParty": [
+      {
+        "name": "D3.js",
+        "kind": "library",
+        "license": "ISC",
+        "embedded": false,
+        "notice": "THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "name": "topojson-client",
+        "kind": "library",
+        "license": "ISC",
+        "embedded": false,
+        "notice": "THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "name": "world-atlas data",
+        "kind": "data",
+        "license": "Public domain (Natural Earth)",
+        "embedded": false,
+        "notice": "THIRD_PARTY_NOTICES.md"
+      }
+    ]
+  }
 }

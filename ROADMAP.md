@@ -26,10 +26,11 @@
 - [x] Repository security audit
 - [x] Continuous integration (quality and distribution workflows)
 - [x] MIT license scope statement
-- [ ] Dependency integrity review
-- [ ] Provenance and license verification for all 466 registry entries
-- [ ] Exclude unknown-license material from bundle/export/redistribution until cleared
-- [ ] Third-party attribution review
+- [x] Dependency integrity review (runtime libraries itemized per component)
+- [x] Provenance and license verification for all 466 registry entries (see `reports/audits/licensing-authorship.json`)
+- [x] Exclude unresolved third-party material from bundle/export/redistribution (export gate)
+- [ ] Replace or license the four `020-*` brand-mark components, then clear them
+- [x] Third-party attribution review
 - [x] Confirmed copyright holder
 - [ ] Standalone resource assembly approval
 - [ ] Enable GitHub private vulnerability reporting and publish a security contact

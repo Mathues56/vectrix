@@ -58,6 +58,55 @@ def load_registry():
     return entries
 
 
+# Statuses that clear a component for redistribution, given a concrete license
+# and an explicit redistribution flag. Mirrors docs/governance/licensing-policy.md.
+EXPORTABLE_STATUSES = frozenset({
+    "first-party",
+    "first-party-with-third-party-dependencies",
+})
+
+
+def export_decision(licensing):
+    """Return (allowed: bool, reason: str) for a manifest's licensing record.
+
+    This is the single source of truth for the export gate. It requires an
+    explicit, audited licensing record: a clearing status, a concrete license
+    string, and redistributionAllowed == True. Any missing or unresolved
+    material keeps the component blocked.
+    """
+
+    if not isinstance(licensing, dict):
+        return False, "no licensing record"
+
+    status = licensing.get("status")
+    license_ = licensing.get("license")
+    allowed = licensing.get("redistributionAllowed")
+
+    if status == "third-party-material-unresolved":
+        return False, licensing.get("blockedReason") or (
+            "unresolved third-party material"
+        )
+
+    if status == "unverified":
+        return False, "component is not classified"
+
+    if status not in EXPORTABLE_STATUSES:
+        return False, f"unrecognized licensing status: {status!r}"
+
+    if allowed is not True:
+        return False, "redistribution is not permitted"
+
+    if not isinstance(license_, str) or not license_.strip():
+        return False, "no concrete license"
+
+    if status == "first-party-with-third-party-dependencies":
+        third_party = licensing.get("thirdParty")
+        if not isinstance(third_party, list) or not third_party:
+            return False, "third-party dependencies are not itemized"
+
+    return True, "cleared"
+
+
 def safe_path(base, value):
 
     if not isinstance(value, str) or not value:
@@ -250,19 +299,14 @@ def add_component(args):
 
     licensing = manifest.get("licensing", {})
 
-    if not (
-        isinstance(licensing, dict)
-        and licensing.get("status") == "verified"
-        and licensing.get("redistributionAllowed") is True
-        and isinstance(licensing.get("license"), str)
-        and licensing.get("license").strip()
-    ):
+    allowed, reason = export_decision(licensing)
+
+    if not allowed:
         raise PermissionError(
-            "Export blocked: this component has no verified license "
-            "and explicit redistribution permission. It remains available "
-            "for inspection in the catalog. Add a verified licensing "
-            "record to component.json only after confirming the source "
-            "license or obtaining permission."
+            "Export blocked: this component is not cleared for "
+            f"redistribution ({reason}). It remains available for "
+            "inspection in the catalog. See "
+            "docs/governance/licensing-policy.md."
         )
 
     identifier = entry["id"]

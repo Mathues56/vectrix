@@ -53,5 +53,28 @@
     "visualParity": false,
     "approved": false
   },
-  "status": "extracted"
+  "status": "extracted",
+  "licensing": {
+    "status": "third-party-material-unresolved",
+    "license": null,
+    "redistributionAllowed": false,
+    "copyright": "Copyright (c) 2025-2026 Matheus Soares",
+    "provenance": {
+      "basis": "The package embeds material whose redistribution rights are not established. It remains visible for inspection but is not cleared for export, bundling or redistribution.",
+      "evidence": [
+        "reports/audits/licensing-authorship.json",
+        "docs/governance/licensing-policy.md"
+      ]
+    },
+    "thirdParty": [
+      {
+        "name": "Redrawn third-party brand marks (Amazon, Apple Card, Dribbble, Master Card, Sketch, Spotify, Visa Card)",
+        "kind": "trademark/logo fixture",
+        "license": "unresolved",
+        "embedded": true,
+        "notice": "unresolved — kept blocked"
+      }
+    ],
+    "blockedReason": "Unresolved third-party material: Redrawn third-party brand marks (Amazon, Apple Card, Dribbble, Master Card, Sketch, Spotify, Visa Card). Confirm the source license or replace the material before clearing redistribution."
+  }
 }

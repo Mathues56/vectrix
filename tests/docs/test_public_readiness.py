@@ -50,13 +50,13 @@ class PublicReadinessTests(unittest.TestCase):
         lower = readme.lower()
         self.assertIn("repository is public", lower)
 
-    def test_license_does_not_claim_resolved_ownership(self):
+    def test_license_names_confirmed_holder_and_scope(self):
         license_text = (ROOT / "LICENSE").read_text(encoding="utf-8-sig")
-        # The holder label must remain the collective placeholder, never a
-        # fabricated individual name.
-        self.assertIn("Vectrix Contributors", license_text)
-        self.assertIn("no individual copyright holder has been confirmed",
-                      license_text)
+        # The holder is now confirmed by the repository owner; the notice must
+        # name that holder and must not relicense third-party material.
+        self.assertIn("Matheus Soares", license_text)
+        self.assertIn("It does NOT apply to third-party material", license_text)
+        self.assertIn("THIRD_PARTY_NOTICES.md", license_text)
 
     def test_owner_generated_showcase_asset_is_documented_and_displayed(self):
         image = ROOT / "branding" / "showcase" / "geniq-showcase.png"

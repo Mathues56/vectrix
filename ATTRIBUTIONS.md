@@ -28,7 +28,7 @@ establish ownership of the original.
 | Vectrix SVG branding | First-party artwork | `branding/logos`, `branding/icons`, `branding/banners` | MIT |
 | Vectrix showcase SVGs | First-party artwork | `branding/showcase/*.svg` | MIT |
 | Geniq anatomical SVG | First-party illustration | `dashboards/016-.../geniq-brain.svg` + component copies | MIT |
-| Component source files | Mixed / provenance not yet verified entry-by-entry | `components/registry/**` | Per-component license metadata required; unknown-license entries are not covered by the project MIT grant |
+| Component source files | Reviewed per entry (see audit) | `components/registry/**` | Per-component `licensing` record; see `docs/governance/licensing-policy.md` and `reports/audits/licensing-authorship.json` |
 | Dashboard implementations | Mixed / provenance review required | `dashboards/**` | MIT only for confirmed first-party portions; third-party/adapted portions retain their original terms |
 | Collection implementations | First-party implementation | `collections/**` | MIT |
 | Python toolkit and CLI | First-party implementation | `src/`, `packages/cli/`, `scripts/` | MIT |
@@ -43,12 +43,26 @@ establish ownership of the original.
 
 ## Licensing Summary
 
-- **MIT-covered:** only material demonstrably authored by the project and
-  identified as first-party. The copyright notice names Matheus Soares.
-- **Unknown or unverified license:** components may remain visible in the
-  public Vectrix catalog for inspection, but are not relicensed under MIT and
-  must not be redistributed, bundled, or exported as MIT-licensed material
-  until their source and applicable license/permission are verified.
+The 466 registered components have been reviewed entry by entry. The full
+inventory, per-item evidence and categories are in
+`reports/audits/licensing-authorship.json`; the governing rules are in
+`docs/governance/licensing-policy.md`.
+
+- **First-party (459 components):** authored by the project owner per the
+  ownership declaration, with no third-party code, library or embedded artwork
+  found in the package. Under MIT, redistributable.
+- **First-party with third-party dependencies (3 components:** the `006-*` map
+  components**):** the authored source is first-party MIT, but the packages
+  load D3.js, topojson-client and world-atlas at runtime. Those keep their own
+  licenses (ISC / public domain) and must ship with their notices;
+  redistributable on that condition.
+- **Unresolved third-party material (4 components:** `020-floating-transaction-card`,
+  `020-global-search`, `020-merchant-icon`, `020-transaction-list`**):** these
+  embed redrawn real-world brand marks (Spotify, Amazon, Dribbble, Sketch,
+  Master Card, Visa, Apple Card) as demo merchant icons. Redrawing a trademark
+  does not establish redistribution rights, so they remain visible for
+  inspection but **blocked** from export and bundling until the marks are
+  replaced or permission is obtained.
 - **Noticed:** Manrope, IBM Plex Mono and Inter (OFL-1.1); D3.js and
   topojson-client (ISC); world-atlas (public domain). Full texts in
   `licenses/` and notices in `THIRD_PARTY_NOTICES.md`.
@@ -60,7 +74,7 @@ establish ownership of the original.
 
 | Item | Why it cannot be resolved by engineering | Current handling |
 | :--- | :--- | :--- |
-| Provenance of specific dashboards/components | Some implementations are labelled as adapted from supplied React/design references. Original authorship and license of every one of the 466 registry entries have not been independently verified. | Keep entries visible for inspection; treat unknown-license entries as not cleared for redistribution/export and do not apply the project MIT license to them. |
+| Redrawn brand marks in four 020 components | Replacing or licensing recognizable third-party trademarks requires a decision from the owner. | Kept visible for inspection; licensing record is `third-party-material-unresolved`, redistribution blocked. |
 | Public community contacts | No dedicated conduct/security contact is published. | CODE_OF_CONDUCT.md and SECURITY.md say the channel is pending. |
 
 ## Git History Note — `geniq-showcase.png`
@@ -78,19 +92,22 @@ rewrite, force-push, or coordinated commit-SHA replacement is required.
 ## Distribution Requirements
 
 The MIT copyright notice now identifies **Matheus Soares**, as confirmed by
-the project owner. This resolves the identity field in the notice only; it
-does not independently establish authorship of every registered component.
+the project owner. Authorship of the 466 components rests on that ownership
+declaration, checked entry by entry by
+`scripts/audit_licensing.py` and recorded in each `component.json`.
 
 Before a stable public release:
 
-- Complete the provenance and license review for all 466 registry entries
-  and adapted dashboard/reference material. Unknown-license entries may
-  remain visible for inspection but must be excluded from redistribution,
-  bundling and export until rights are verified.
+- Keep the four `third-party-material-unresolved` components blocked from
+  export and bundling until their brand marks are replaced or cleared. All
+  other components carry an audited `licensing` record and are cleared for
+  export under the stated conditions.
 - Complete dependency integrity and portability validation.
 - Keep `licenses/` and `THIRD_PARTY_NOTICES.md` shipped with any build that
   includes or references the third-party resources above.
 
 No third-party permission is implied by the MIT license. Public visibility
 in this repository is not a grant of permission to copy, modify, bundle,
-export or redistribute material whose license is unknown.
+export or redistribute material whose license is unknown. The unresolved
+brand-mark components are exactly the material whose redistribution rights are
+not established; everything else is classified and, where applicable, noticed.

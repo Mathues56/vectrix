@@ -228,6 +228,100 @@
       ],
       "additionalProperties": false
     },
+    "licensing": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "first-party",
+            "first-party-with-third-party-dependencies",
+            "third-party-material-unresolved",
+            "unverified"
+          ]
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redistributionAllowed": {
+          "type": "boolean"
+        },
+        "copyright": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "type": "object",
+          "properties": {
+            "basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "basis",
+            "evidence"
+          ],
+          "additionalProperties": false
+        },
+        "thirdParty": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "minLength": 1
+              },
+              "license": {
+                "type": "string",
+                "minLength": 1
+              },
+              "embedded": {
+                "type": "boolean"
+              },
+              "notice": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "name",
+              "kind",
+              "license",
+              "embedded",
+              "notice"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "blockedReason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "license",
+        "redistributionAllowed",
+        "copyright",
+        "provenance"
+      ],
+      "additionalProperties": false
+    },
     "status": {
       "enum": [
         "extracted",

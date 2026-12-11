@@ -78,5 +78,19 @@
     "visualParity": false,
     "approved": false
   },
-  "status": "extracted"
+  "status": "extracted",
+  "licensing": {
+    "status": "first-party",
+    "license": "MIT",
+    "redistributionAllowed": true,
+    "copyright": "Copyright (c) 2025-2026 Matheus Soares",
+    "provenance": {
+      "basis": "Owner authorship declaration: created by the project owner; no third-party code, library or artwork found in the package.",
+      "evidence": [
+        "reports/audits/licensing-authorship.json",
+        "ATTRIBUTIONS.md",
+        "docs/governance/licensing-policy.md"
+      ]
+    }
+  }
 }
